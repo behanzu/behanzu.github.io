@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-11-29 09:01:36 UTC",
+    "timestamp_utc": "2026-11-29 09:02:44 UTC",
     "total_channels": 13,
     "active_channels": 8,
     "disabled_channels": 4,
@@ -10,14 +10,14 @@
     "error_channels": 3,
     "health_rate_percent": 62.5,
     "total_uploaded_videos": 948,
-    "total_views_tracked": 204772322,
+    "total_views_tracked": 204772323,
     "total_subscribers": 132697,
     "total_pending_retries": 2,
     "underperforming_channels": 0,
     "content_depleted_channels": 0,
     "content_low_channels": 2,
     "content_alerts_count": 2,
-    "gh_pages_synced_at": "2026-11-29 09:02:27 UTC"
+    "gh_pages_synced_at": "2026-11-29 09:02:54 UTC"
   },
   "channels": [
     {
@@ -816,7 +816,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 99660965,
-      "last_run_date": "2026-11-29 08:31:36",
+      "last_run_date": "2026-11-29 09:02:25",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1036,7 +1036,7 @@
           "youtube_id": "eDbLy0ic0sw",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 9578,
+          "view_count": 9588,
           "title": "Spicy Desi Food Compilation 🍲🌶️ | ASMR Cooking #desifood #spicyfood #asmrfood",
           "created_at": "2026-11-20 05:21:53",
           "rowid": 156
@@ -1326,7 +1326,7 @@
           "youtube_id": "aftCjrT1p7o",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 42898,
+          "view_count": 42932,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-10 02:57:24",
           "rowid": 127
@@ -1356,7 +1356,7 @@
           "youtube_id": "25QmRz8IqSg",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 3651,
+          "view_count": 3659,
           "title": "Crispy Homemade Churros & Creamy Tapioca Pudding | Satisfying Dessert ASMR 🍫🍮 #churros #dessert",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 124
@@ -1406,7 +1406,7 @@
           "youtube_id": "2orFJfDTnWI",
           "status": "uploaded",
           "upload_date": "2026-11-06",
-          "view_count": 4639,
+          "view_count": 4650,
           "title": "Crispy Golden Churros Dipped in Rich Chocolate 🍫 #churros #dessert #asmrfood #recipe",
           "created_at": "2026-11-06 05:32:42",
           "rowid": 119
@@ -2058,7 +2058,7 @@
           "youtube_id": "ao0cYkxgsVQ",
           "status": "uploaded",
           "upload_date": "2026-10-17",
-          "view_count": 642,
+          "view_count": 645,
           "title": "Homemade Rainbow Fruit Popsicles 🌈 #popsicles #rainbowfood #dessert #summerrecipes #foodart",
           "created_at": "2026-10-17 02:23:03",
           "rowid": 68
@@ -4572,7 +4572,7 @@
           "youtube_id": "PeFKYGo3C1w",
           "status": "uploaded",
           "upload_date": "2026-11-29",
-          "view_count": 1039,
+          "view_count": 1054,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-29 07:30:47",
           "rowid": 120
@@ -4592,7 +4592,7 @@
           "youtube_id": "2IAx9i5oG2s",
           "status": "uploaded",
           "upload_date": "2026-11-28",
-          "view_count": 4991,
+          "view_count": 5000,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-28 07:34:24",
           "rowid": 118
@@ -5850,7 +5850,7 @@
       "total_uploaded": 13,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 225823,
+      "total_views": 225824,
       "last_run_date": "2026-11-29 08:00:23",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: HNUW45bP_vo",
@@ -6001,7 +6001,7 @@
           "youtube_id": "HNUW45bP_vo",
           "status": "uploaded",
           "upload_date": "2026-11-29",
-          "view_count": 9,
+          "view_count": 10,
           "title": "From Slimy Doorbell Sound to SPLAT 🤢🟢",
           "created_at": "2026-11-29 08:00:23",
           "rowid": 13
@@ -7157,11 +7157,11 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-11-29 09:01:36 UTC",
+    "timestamp": "2026-11-29 09:02:44 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
-    "action_required_count": 6,
+    "action_required_count": 7,
     "channels": [
       {
         "channel_id": "channel_1",
@@ -7225,7 +7225,7 @@
         "profile_code": "CH3",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "monitoring",
+        "status": "action_required",
         "token_status": "valid",
         "last_upload_date": "2026-11-20",
         "uploads_today": 0,
@@ -7233,18 +7233,18 @@
         "missed_posting": true,
         "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
         "auto_heal_log": null,
-        "user_action_needed": false,
-        "action_title": null,
-        "action_description": null,
-        "action_button_type": null,
+        "user_action_needed": true,
+        "action_title": "Content Depleted: Quote 4 Quotes",
+        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
+        "action_button_type": "update_source",
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
-          "stock_status": "low_stock",
-          "remaining_unposted": 1,
+          "stock_status": "depleted",
+          "remaining_unposted": 0,
           "total_available": 23,
-          "days_buffer": 0.5,
-          "alert_message": "Only 1 unposted videos remaining in Google Drive (~0.5 days left). Add more videos soon."
+          "days_buffer": 0.0,
+          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
       },
       {
@@ -7553,6 +7553,34 @@
           "stock_status": "depleted",
           "remaining_unposted": 0,
           "total_available": 51,
+          "days_buffer": 0.0,
+          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+        }
+      },
+      {
+        "channel_id": "channel_3",
+        "name": "Quote 4 Quotes",
+        "profile_code": "CH3",
+        "source_type": "gdrive",
+        "source_target": "N/A",
+        "status": "action_required",
+        "token_status": "valid",
+        "last_upload_date": "2026-11-20",
+        "uploads_today": 0,
+        "uploads_yesterday": 0,
+        "missed_posting": true,
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
+        "user_action_needed": true,
+        "action_title": "Content Depleted: Quote 4 Quotes",
+        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
+        "action_button_type": "update_source",
+        "content_inventory": {
+          "source_type": "gdrive",
+          "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
+          "stock_status": "depleted",
+          "remaining_unposted": 0,
+          "total_available": 23,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
