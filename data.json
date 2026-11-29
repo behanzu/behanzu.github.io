@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-11-29 09:02:44 UTC",
+    "timestamp_utc": "2026-11-29 09:03:53 UTC",
     "total_channels": 13,
     "active_channels": 8,
     "disabled_channels": 4,
@@ -10,14 +10,14 @@
     "error_channels": 3,
     "health_rate_percent": 62.5,
     "total_uploaded_videos": 948,
-    "total_views_tracked": 204772323,
+    "total_views_tracked": 204772442,
     "total_subscribers": 132697,
     "total_pending_retries": 2,
     "underperforming_channels": 0,
     "content_depleted_channels": 0,
     "content_low_channels": 2,
     "content_alerts_count": 2,
-    "gh_pages_synced_at": "2026-11-29 09:02:54 UTC"
+    "gh_pages_synced_at": "2026-11-29 09:04:14 UTC"
   },
   "channels": [
     {
@@ -1146,7 +1146,7 @@
           "youtube_id": "10V6KDjPqgg",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 3929,
+          "view_count": 3932,
           "title": "Rich & Creamy Clam Chowder & Easy Homemade Chili | Cozy Comfort Food ASMR 🥣🍲 #clamchowder",
           "created_at": "2026-11-16 04:53:53",
           "rowid": 145
@@ -1286,7 +1286,7 @@
           "youtube_id": "8XnPOtroI3c",
           "status": "uploaded",
           "upload_date": "2026-11-11",
-          "view_count": 1841603,
+          "view_count": 1841642,
           "title": "😂 This Baby IMPRESSED His Father! 😤👶 | Funniest Baby Plan",
           "created_at": "2026-11-11 07:00:31",
           "rowid": 131
@@ -1538,7 +1538,7 @@
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 3180156,
-      "last_run_date": "2026-11-29 08:31:52",
+      "last_run_date": "2026-11-29 09:02:43",
       "last_run_status": "failed",
       "last_run_message": "Failed to download any unposted candidate videos for slot 1.",
       "daily_sheet_10_days": [
@@ -2245,7 +2245,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11965091,
-      "last_run_date": "2026-11-29 08:32:00",
+      "last_run_date": "2026-11-29 09:02:52",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -4572,7 +4572,7 @@
           "youtube_id": "PeFKYGo3C1w",
           "status": "uploaded",
           "upload_date": "2026-11-29",
-          "view_count": 1054,
+          "view_count": 1055,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-29 07:30:47",
           "rowid": 120
@@ -5130,7 +5130,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 57505543,
-      "last_run_date": "2026-11-29 08:32:50",
+      "last_run_date": "2026-11-29 09:03:30",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
       "daily_sheet_10_days": [
@@ -6900,7 +6900,7 @@
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 689733,
+      "total_views": 689852,
       "last_run_date": "2026-11-29 08:34:11",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
@@ -7060,7 +7060,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 603589,
+          "view_count": 603709,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7080,7 +7080,7 @@
           "youtube_id": "6DsU3Q5MXy0",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 1456,
+          "view_count": 1455,
           "title": "What If You Swallowed A Spoonful Of A Neutron Star",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 7
@@ -7157,11 +7157,11 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-11-29 09:02:44 UTC",
+    "timestamp": "2026-11-29 09:03:53 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
-    "action_required_count": 7,
+    "action_required_count": 6,
     "channels": [
       {
         "channel_id": "channel_1",
@@ -7225,7 +7225,7 @@
         "profile_code": "CH3",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "action_required",
+        "status": "monitoring",
         "token_status": "valid",
         "last_upload_date": "2026-11-20",
         "uploads_today": 0,
@@ -7233,18 +7233,18 @@
         "missed_posting": true,
         "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
         "auto_heal_log": null,
-        "user_action_needed": true,
-        "action_title": "Content Depleted: Quote 4 Quotes",
-        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
-        "action_button_type": "update_source",
+        "user_action_needed": false,
+        "action_title": null,
+        "action_description": null,
+        "action_button_type": null,
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
+          "stock_status": "low_stock",
+          "remaining_unposted": 1,
           "total_available": 23,
-          "days_buffer": 0.0,
-          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+          "days_buffer": 0.5,
+          "alert_message": "Only 1 unposted videos remaining in Google Drive (~0.5 days left). Add more videos soon."
         }
       },
       {
@@ -7553,34 +7553,6 @@
           "stock_status": "depleted",
           "remaining_unposted": 0,
           "total_available": 51,
-          "days_buffer": 0.0,
-          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
-        }
-      },
-      {
-        "channel_id": "channel_3",
-        "name": "Quote 4 Quotes",
-        "profile_code": "CH3",
-        "source_type": "gdrive",
-        "source_target": "N/A",
-        "status": "action_required",
-        "token_status": "valid",
-        "last_upload_date": "2026-11-20",
-        "uploads_today": 0,
-        "uploads_yesterday": 0,
-        "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
-        "user_action_needed": true,
-        "action_title": "Content Depleted: Quote 4 Quotes",
-        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
-        "action_button_type": "update_source",
-        "content_inventory": {
-          "source_type": "gdrive",
-          "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 23,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
