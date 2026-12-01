@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-01 17:47:22 UTC",
+    "timestamp_utc": "2026-12-01 17:58:11 UTC",
     "total_channels": 13,
-    "active_channels": 6,
-    "disabled_channels": 6,
-    "idle_channels": 6,
-    "today_completed_channels": 3,
+    "active_channels": 7,
+    "disabled_channels": 5,
+    "idle_channels": 5,
+    "today_completed_channels": 4,
     "token_warnings": 0,
     "error_channels": 2,
-    "health_rate_percent": 66.7,
-    "total_uploaded_videos": 961,
-    "total_views_tracked": 207767993,
+    "health_rate_percent": 71.4,
+    "total_uploaded_videos": 963,
+    "total_views_tracked": 207768189,
     "total_subscribers": 134588,
     "total_pending_retries": 0,
     "underperforming_channels": 0,
     "content_depleted_channels": 0,
     "content_low_channels": 2,
     "content_alerts_count": 2,
-    "gh_pages_synced_at": "2026-12-01 17:48:47 UTC"
+    "gh_pages_synced_at": "2026-12-01 18:00:24 UTC"
   },
   "channels": [
     {
@@ -1151,7 +1151,7 @@
           "youtube_id": "zXyJOMXqjR0",
           "status": "uploaded",
           "upload_date": "2026-11-15",
-          "view_count": 3861,
+          "view_count": 3863,
           "title": "Paneer Butter Masala, Tomato Rice, Soya Balls & Onion Pakoda | Spicy Desi Food ASMR 🍲🧅",
           "created_at": "2026-11-15 15:41:58",
           "rowid": 142
@@ -1291,7 +1291,7 @@
           "youtube_id": "EG2mGZN9qSw",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 327764,
+          "view_count": 327850,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 03:58:13",
           "rowid": 128
@@ -2881,7 +2881,7 @@
       "youtube_handle": "@luvthuggaas",
       "youtube_channel_url": "https://www.youtube.com/@luvthuggaas",
       "subscribers_count": 483,
-      "published_videos_count": 76,
+      "published_videos_count": 78,
       "live_youtube_views": 605,
       "owner_email": "khadijaammar284@gmail.com",
       "channel_created_at": "Sep 01, 2026",
@@ -2892,16 +2892,16 @@
       "content_inventory": {
         "source_type": "tiktok",
         "source_url": "https://www.tiktok.com/@fishing_tiktoks",
-        "stock_status": "depleted",
-        "remaining_unposted": 0,
-        "total_available": 0,
-        "days_buffer": 0,
-        "alert_message": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL."
+        "stock_status": "healthy",
+        "remaining_unposted": null,
+        "total_available": null,
+        "days_buffer": null,
+        "alert_message": null
       },
       "is_monetized": false,
       "monetized_date": null,
       "enabled": true,
-      "status": "idle",
+      "status": "active",
       "idle_since": null,
       "days_idle": null,
       "is_idle_expired": false,
@@ -2921,15 +2921,15 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "no_content",
-      "slot2_today": "no_content",
-      "total_uploaded": 164,
+      "slot1_today": "success",
+      "slot2_today": "success",
+      "total_uploaded": 166,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38577,
-      "last_run_date": "2026-12-01 17:20:05",
-      "last_run_status": "no_content",
-      "last_run_message": "No unposted videos found for channel source channel_5.",
+      "last_run_date": "2026-12-01 17:48:45",
+      "last_run_status": "success",
+      "last_run_message": "Uploaded YouTube ID: jSzpt9dp6Bs",
       "daily_sheet_10_days": [
         {
           "date": "2026-11-22",
@@ -3006,9 +3006,9 @@
         {
           "date": "2026-12-01",
           "short_date": "Dec 01",
-          "slot1": "no_content",
-          "slot2": "no_content",
-          "uploads_count": 1,
+          "slot1": "success",
+          "slot2": "success",
+          "uploads_count": 3,
           "views_gained": 0
         }
       ],
@@ -3066,11 +3066,31 @@
           "short_date": "Dec 01",
           "day_name": "Tue",
           "is_today": true,
-          "uploads_count": 1,
+          "uploads_count": 3,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "7138218098678582571",
+          "youtube_id": "jSzpt9dp6Bs",
+          "status": "uploaded",
+          "upload_date": "2026-12-01",
+          "view_count": 0,
+          "title": "What do you think? 😳 #Shorts #Fishing #Viral",
+          "created_at": "2026-12-01 17:48:45",
+          "rowid": 166
+        },
+        {
+          "tiktok_id": "7325461481632566574",
+          "youtube_id": "usHTxwQcGTA",
+          "status": "uploaded",
+          "upload_date": "2026-12-01",
+          "view_count": 0,
+          "title": "CORN VS HOMINY which bait is better? Do you agree with these results? #Shorts #Fishing #Viral",
+          "created_at": "2026-12-01 17:46:37",
+          "rowid": 165
+        },
         {
           "tiktok_id": "yt_dqDuoQOJWtE",
           "youtube_id": "dqDuoQOJWtE",
@@ -3550,26 +3570,6 @@
           "title": "😂 This Baby IMPRESSED His Father! 😤👶 | Funniest Baby Plan",
           "created_at": "2026-11-11 07:01:02",
           "rowid": 117
-        },
-        {
-          "tiktok_id": "yt_yG6QAC5h9vw",
-          "youtube_id": "yG6QAC5h9vw",
-          "status": "uploaded",
-          "upload_date": "2026-11-11",
-          "view_count": 4,
-          "title": "Karen on the water alert 🙄😂 they really tried to act like it was his fault too #Shorts #Fishing",
-          "created_at": "2026-11-11 03:09:43",
-          "rowid": 116
-        },
-        {
-          "tiktok_id": "yt_WZyydGohwKs",
-          "youtube_id": "WZyydGohwKs",
-          "status": "uploaded",
-          "upload_date": "2026-11-10",
-          "view_count": 10,
-          "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
-          "created_at": "2026-11-10 04:00:48",
-          "rowid": 115
         }
       ],
       "pending_retry_items": [],
@@ -3578,8 +3578,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 02, 2026",
-      "overall_status": "idle",
-      "idle_reason": "inventory_depleted"
+      "overall_status": "completed_today"
     },
     {
       "channel_id": "channel_14",
@@ -3660,7 +3659,7 @@
       "total_uploaded": 82,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1068998,
+      "total_views": 1069028,
       "last_run_date": "2026-12-01 17:25:15",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: l1vyP3QamLU",
@@ -3940,7 +3939,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 427056,
+          "view_count": 427086,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4538,7 +4537,7 @@
           "youtube_id": "bk0LD98VU28",
           "status": "uploaded",
           "upload_date": "2026-12-01",
-          "view_count": 0,
+          "view_count": 4,
           "title": "Cute Baby Bunny Blanket Burrito #Shorts #CuteBunny #Pets",
           "created_at": "2026-12-01 17:29:18",
           "rowid": 124
@@ -4548,7 +4547,7 @@
           "youtube_id": "wzPvjREMg_Q",
           "status": "uploaded",
           "upload_date": "2026-12-01",
-          "view_count": 3816,
+          "view_count": 3827,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-01 17:06:39",
           "rowid": 123
@@ -4558,7 +4557,7 @@
           "youtube_id": "7bRlMiJ8BVs",
           "status": "uploaded",
           "upload_date": "2026-11-30",
-          "view_count": 14339,
+          "view_count": 14470,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-30 06:24:00",
           "rowid": 122
@@ -4598,7 +4597,7 @@
           "youtube_id": "2IAx9i5oG2s",
           "status": "uploaded",
           "upload_date": "2026-11-28",
-          "view_count": 6396,
+          "view_count": 6402,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-28 07:34:24",
           "rowid": 118
@@ -4628,7 +4627,7 @@
           "youtube_id": "SnTY5WullMI",
           "status": "uploaded",
           "upload_date": "2026-11-28",
-          "view_count": 11893,
+          "view_count": 11917,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-28 07:34:24",
           "rowid": 115
@@ -4658,7 +4657,7 @@
           "youtube_id": "lXeNd6KDGWI",
           "status": "uploaded",
           "upload_date": "2026-11-24",
-          "view_count": 3233,
+          "view_count": 3236,
           "title": "Cute Bunny Happy Hopscotch Fun #Shorts #CuteBunny #Pets",
           "created_at": "2026-11-24 06:13:54",
           "rowid": 112
@@ -5815,7 +5814,7 @@
       "total_uploaded": 14,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 229164,
+      "total_views": 229277,
       "last_run_date": "2026-12-01 17:36:44",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: FrWB2HINnKA",
@@ -5965,7 +5964,7 @@
           "youtube_id": "FrWB2HINnKA",
           "status": "uploaded",
           "upload_date": "2026-12-01",
-          "view_count": 3,
+          "view_count": 116,
           "title": "The Last Doorbell is a MAGNET 😱🧲",
           "created_at": "2026-12-01 17:36:44",
           "rowid": 14
@@ -6857,7 +6856,7 @@
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 714748,
+      "total_views": 714801,
       "last_run_date": "2026-12-01 17:37:37",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
@@ -7017,7 +7016,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 627769,
+          "view_count": 627823,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7077,7 +7076,7 @@
           "youtube_id": "MFf0TCyYo2k",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 8750,
+          "view_count": 8749,
           "title": "From Small City Car to a Giant Monster Truck",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 3
@@ -7114,7 +7113,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-01 17:47:22 UTC",
+    "timestamp": "2026-12-01 17:58:11 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
@@ -7241,8 +7240,8 @@
         "status": "healthy",
         "token_status": "valid",
         "last_upload_date": "2026-12-01",
-        "uploads_today": 2,
-        "uploads_yesterday": 2,
+        "uploads_today": 3,
+        "uploads_yesterday": 3,
         "missed_posting": false,
         "error_detail": null,
         "auto_heal_log": null,
