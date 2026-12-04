@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-04 19:38:24 UTC",
+    "timestamp_utc": "2026-12-04 19:49:07 UTC",
     "total_channels": 13,
     "active_channels": 6,
     "disabled_channels": 6,
@@ -10,14 +10,14 @@
     "error_channels": 2,
     "health_rate_percent": 66.7,
     "total_uploaded_videos": 983,
-    "total_views_tracked": 210436335,
-    "total_subscribers": 96957,
+    "total_views_tracked": 210437090,
+    "total_subscribers": 135083,
     "total_pending_retries": 1,
-    "underperforming_channels": 2,
+    "underperforming_channels": 1,
     "content_depleted_channels": 0,
     "content_low_channels": 1,
     "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-04 19:40:26 UTC"
+    "gh_pages_synced_at": "2026-12-04 19:49:56 UTC"
   },
   "channels": [
     {
@@ -73,7 +73,7 @@
       "total_uploaded": 139,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 4955472,
+      "total_views": 4955473,
       "last_run_date": "2026-12-04 15:00:22",
       "last_run_status": "skipped",
       "last_run_message": "Channel 'channel_1' already completed all 2 automated API uploads today (max: 2). Skipping slot 2.",
@@ -233,7 +233,7 @@
           "youtube_id": "w5Epu_42u5A",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 45,
+          "view_count": 46,
           "title": "This Black Cat's Secret City Suite Has a Pull-Out Bed 🐈 #shorts #blackcat #cathouse #catbed #fyp",
           "created_at": "2026-12-03 14:32:36",
           "rowid": 139
@@ -1051,7 +1051,7 @@
           "youtube_id": "biYXrDhSXIU",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 55165,
+          "view_count": 55186,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:19:39",
           "rowid": 152
@@ -1111,7 +1111,7 @@
           "youtube_id": "hbLLEpyMSeQ",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 3994,
+          "view_count": 4019,
           "title": "Pineapple Lemonade, Orange Mint Mocktail & Watermelon Drinks | Summer Re #cutebaby #babycostume",
           "created_at": "2026-11-16 04:53:53",
           "rowid": 146
@@ -1261,7 +1261,7 @@
           "youtube_id": "8XnPOtroI3c",
           "status": "uploaded",
           "upload_date": "2026-11-11",
-          "view_count": 1850642,
+          "view_count": 1850692,
           "title": "😂 This Baby IMPRESSED His Father! 😤👶 | Funniest Baby Plan",
           "created_at": "2026-11-11 07:00:31",
           "rowid": 131
@@ -1291,7 +1291,7 @@
           "youtube_id": "EG2mGZN9qSw",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 347635,
+          "view_count": 347810,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 03:58:13",
           "rowid": 128
@@ -3671,7 +3671,7 @@
       "total_uploaded": 84,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1077222,
+      "total_views": 1077258,
       "last_run_date": "2026-12-04 18:04:31",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: rKs6AIUsS7Y",
@@ -3971,7 +3971,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 433571,
+          "view_count": 433607,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4343,28 +4343,32 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
         "folder_title": "BUNNY PLANET",
-        "total_in_drive": 50,
-        "posted_count": 45,
-        "remaining_unposted": 5,
+        "total_in_drive": 60,
+        "posted_count": 51,
+        "remaining_unposted": 9,
         "videos_per_day": 1,
-        "days_buffer": 5.0,
-        "stock_status": "low_stock",
-        "stock_label": "LOW STOCK (5 videos left)",
+        "days_buffer": 9.0,
+        "stock_status": "healthy",
+        "stock_label": "HEALTHY (9 videos ready)",
         "unposted_videos": [
           "Sleepiest Flop Ever",
           "Popcorn Bunny",
           "Boop The Nose",
           "Blueberry Zoom",
-          "Daisy Chain Dance"
+          "Daisy Chain Dance",
+          "Corn Crunch",
+          "Blanket Burrito",
+          "Grape Escape",
+          "Sweet Dreams Bunny"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
         "stock_status": "healthy",
-        "remaining_unposted": 5,
-        "total_available": 50,
-        "days_buffer": 5.0,
+        "remaining_unposted": 9,
+        "total_available": 60,
+        "days_buffer": 9.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -4554,7 +4558,7 @@
           "youtube_id": "BPPGRpXV5EM",
           "status": "uploaded",
           "upload_date": "2026-12-04",
-          "view_count": 575,
+          "view_count": 589,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-04 13:56:35",
           "rowid": 128
@@ -4564,7 +4568,7 @@
           "youtube_id": "xO2dqRtg6gQ",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 86,
+          "view_count": 94,
           "title": "Cute Bunny Meadow Marathon Fun #Shorts #CuteBunny #Pets",
           "created_at": "2026-12-03 14:20:34",
           "rowid": 127
@@ -4604,7 +4608,7 @@
           "youtube_id": "wzPvjREMg_Q",
           "status": "uploaded",
           "upload_date": "2026-12-01",
-          "view_count": 11080,
+          "view_count": 11082,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-01 17:06:39",
           "rowid": 123
@@ -4614,7 +4618,7 @@
           "youtube_id": "7bRlMiJ8BVs",
           "status": "uploaded",
           "upload_date": "2026-11-30",
-          "view_count": 26743,
+          "view_count": 26747,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-30 06:24:00",
           "rowid": 122
@@ -4634,7 +4638,7 @@
           "youtube_id": "PeFKYGo3C1w",
           "status": "uploaded",
           "upload_date": "2026-11-29",
-          "view_count": 11252,
+          "view_count": 11254,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-29 07:30:47",
           "rowid": 120
@@ -5055,7 +5059,7 @@
       "source_title": "Facebook Profile 61595022507585 (Baby Viral)",
       "youtube_handle": "@KhizriWays",
       "youtube_channel_url": "https://www.youtube.com/@KhizriWays",
-      "subscribers_count": 0,
+      "subscribers_count": 39400,
       "published_videos_count": 0,
       "live_youtube_views": 0,
       "owner_email": "khizriways@gmail.com",
@@ -5102,7 +5106,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 58016650,
-      "last_run_date": "2026-12-04 19:08:39",
+      "last_run_date": "2026-12-04 19:39:44",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5749,10 +5753,8 @@
       ],
       "pending_retry_items": [],
       "days_linked": 23,
-      "is_underperforming": true,
-      "underperforming_reasons": [
-        "Subscribers: 0 (Target: 10+)"
-      ],
+      "is_underperforming": false,
+      "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
       "overall_status": "error"
@@ -5820,7 +5822,7 @@
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 245186,
+      "total_views": 245792,
       "last_run_date": "2026-12-04 13:58:42",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: iK3AAEzZw04",
@@ -5970,7 +5972,7 @@
           "youtube_id": "iK3AAEzZw04",
           "status": "uploaded",
           "upload_date": "2026-12-04",
-          "view_count": 6123,
+          "view_count": 6662,
           "title": "The Last Doorbell is GIANT 😱🔔",
           "created_at": "2026-12-04 13:58:42",
           "rowid": 16
@@ -5980,7 +5982,7 @@
           "youtube_id": "Ebu17_GNFxo",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 6017,
+          "view_count": 6045,
           "title": "The Last Doorbell is FROZEN 😱❄️",
           "created_at": "2026-12-03 14:22:14",
           "rowid": 15
@@ -6000,7 +6002,7 @@
           "youtube_id": "HNUW45bP_vo",
           "status": "uploaded",
           "upload_date": "2026-11-29",
-          "view_count": 2857,
+          "view_count": 2876,
           "title": "From Slimy Doorbell Sound to SPLAT 🤢🟢",
           "created_at": "2026-11-29 08:00:23",
           "rowid": 13
@@ -6080,7 +6082,7 @@
           "youtube_id": "Bz1S3vzqDc8",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 32434,
+          "view_count": 32454,
           "title": "From Gross Doorbell Sound to Final 🤢💥",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 5
@@ -6142,7 +6144,7 @@
       "source_title": "VEHICLE TRANSFORMATION VIDEOS",
       "youtube_handle": "@CyberMorphRides",
       "youtube_channel_url": "https://www.youtube.com/@CyberMorphRides",
-      "subscribers_count": 1300,
+      "subscribers_count": 0,
       "published_videos_count": 15,
       "live_youtube_views": 824571,
       "owner_email": "maridajolies@gmail.com",
@@ -6199,7 +6201,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 824582,
-      "last_run_date": "2026-12-04 19:09:02",
+      "last_run_date": "2026-12-04 19:40:08",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6516,8 +6518,10 @@
       ],
       "pending_retry_items": [],
       "days_linked": 19,
-      "is_underperforming": false,
-      "underperforming_reasons": [],
+      "is_underperforming": true,
+      "underperforming_reasons": [
+        "Subscribers: 0 (Target: 10+)"
+      ],
       "has_db": true,
       "linked_date": "Nov 16, 2026",
       "overall_status": "idle",
@@ -6530,7 +6534,7 @@
       "source_title": "Step By Fix - All Videos",
       "youtube_handle": "@StepByFix",
       "youtube_channel_url": "https://www.youtube.com/@StepByFix",
-      "subscribers_count": 0,
+      "subscribers_count": 26,
       "published_videos_count": 9,
       "live_youtube_views": 40295,
       "owner_email": "johnsamuelry@gmail.com",
@@ -6587,7 +6591,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 40295,
-      "last_run_date": "2026-12-04 19:09:10",
+      "last_run_date": "2026-12-04 19:40:17",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6824,10 +6828,8 @@
       ],
       "pending_retry_items": [],
       "days_linked": 15,
-      "is_underperforming": true,
-      "underperforming_reasons": [
-        "Subscribers: 0 (Target: 10+)"
-      ],
+      "is_underperforming": false,
+      "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
       "overall_status": "idle",
@@ -6885,8 +6887,8 @@
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 734152,
-      "last_run_date": "2026-12-04 19:09:17",
+      "total_views": 734264,
+      "last_run_date": "2026-12-04 19:40:24",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -7045,7 +7047,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 646838,
+          "view_count": 646950,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7142,7 +7144,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-04 19:38:24 UTC",
+    "timestamp": "2026-12-04 19:49:07 UTC",
     "total_channels": 13,
     "healthy_count": 4,
     "auto_healed_count": 0,
@@ -7338,9 +7340,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
           "stock_status": "healthy",
-          "remaining_unposted": 5,
-          "total_available": 50,
-          "days_buffer": 5.0,
+          "remaining_unposted": 9,
+          "total_available": 60,
+          "days_buffer": 9.0,
           "alert_message": null
         }
       },
