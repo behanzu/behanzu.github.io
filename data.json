@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-06 05:58:10 UTC",
+    "timestamp_utc": "2026-12-06 06:01:56 UTC",
     "total_channels": 13,
     "active_channels": 5,
     "disabled_channels": 7,
@@ -10,14 +10,14 @@
     "error_channels": 2,
     "health_rate_percent": 60.0,
     "total_uploaded_videos": 992,
-    "total_views_tracked": 211564188,
-    "total_subscribers": 97681,
+    "total_views_tracked": 211564194,
+    "total_subscribers": 96381,
     "total_pending_retries": 1,
-    "underperforming_channels": 2,
+    "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 1,
     "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-06 06:00:04 UTC"
+    "gh_pages_synced_at": "2026-12-06 06:06:16 UTC"
   },
   "channels": [
     {
@@ -1002,7 +1002,7 @@
           "youtube_id": "CWyA8Zksysk",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 59756,
+          "view_count": 59771,
           "title": "Cute Baby Copies His Grandpa 👶🧓😂",
           "created_at": "2026-11-20 06:36:33",
           "rowid": 158
@@ -1052,7 +1052,7 @@
           "youtube_id": "eO4QICa5Wbw",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 9558,
+          "view_count": 9561,
           "title": "Virgin Mojito, Cucumber Lime Mocktail, Peach Ice Tea & Lemonade | Refreshing ASMR 🍹🥒🍑 #mojito",
           "created_at": "2026-11-19 16:48:14",
           "rowid": 153
@@ -2231,7 +2231,7 @@
       "total_uploaded": 71,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 11967755,
+      "total_views": 11967756,
       "last_run_date": "2026-12-06 05:36:45",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
@@ -2381,7 +2381,7 @@
           "youtube_id": "hd62xx6_SO0",
           "status": "uploaded",
           "upload_date": "2026-12-06",
-          "view_count": 0,
+          "view_count": 1,
           "title": "This Anime Is Batsht Insane #Shorts #Anime #Viral",
           "created_at": "2026-12-06 05:36:06",
           "rowid": 71
@@ -3672,7 +3672,7 @@
       "total_uploaded": 85,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1079049,
+      "total_views": 1079054,
       "last_run_date": "2026-12-06 05:38:45",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: rOadVLGZs9U",
@@ -3982,7 +3982,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 435250,
+          "view_count": 435255,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4568,7 +4568,7 @@
           "youtube_id": "b3qtyn6gEf0",
           "status": "uploaded",
           "upload_date": "2026-12-06",
-          "view_count": 66,
+          "view_count": 68,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-06 05:36:05",
           "rowid": 130
@@ -4588,7 +4588,7 @@
           "youtube_id": "BPPGRpXV5EM",
           "status": "uploaded",
           "upload_date": "2026-12-04",
-          "view_count": 10689,
+          "view_count": 10743,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-04 13:56:35",
           "rowid": 128
@@ -4608,7 +4608,7 @@
           "youtube_id": "ZI6PXmbe9wI",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 7628,
+          "view_count": 7631,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-03 14:16:03",
           "rowid": 126
@@ -6146,7 +6146,7 @@
       "source_title": "VEHICLE TRANSFORMATION VIDEOS",
       "youtube_handle": "@CyberMorphRides",
       "youtube_channel_url": "https://www.youtube.com/@CyberMorphRides",
-      "subscribers_count": 1300,
+      "subscribers_count": 0,
       "published_videos_count": 15,
       "live_youtube_views": 824574,
       "owner_email": "maridajolies@gmail.com",
@@ -6520,8 +6520,10 @@
       ],
       "pending_retry_items": [],
       "days_linked": 20,
-      "is_underperforming": false,
-      "underperforming_reasons": [],
+      "is_underperforming": true,
+      "underperforming_reasons": [
+        "Subscribers: 0 (Target: 10+)"
+      ],
       "has_db": true,
       "linked_date": "Nov 16, 2026",
       "overall_status": "idle",
@@ -7146,7 +7148,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-06 05:58:10 UTC",
+    "timestamp": "2026-12-06 06:01:56 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
