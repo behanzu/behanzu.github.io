@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-08 06:54:05 UTC",
+    "timestamp_utc": "2026-12-08 06:57:55 UTC",
     "total_channels": 13,
     "active_channels": 6,
     "disabled_channels": 6,
@@ -10,14 +10,14 @@
     "error_channels": 2,
     "health_rate_percent": 66.7,
     "total_uploaded_videos": 1000,
-    "total_views_tracked": 212912051,
-    "total_subscribers": 97362,
+    "total_views_tracked": 212912075,
+    "total_subscribers": 97336,
     "total_pending_retries": 1,
-    "underperforming_channels": 2,
+    "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 1,
     "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-08 06:58:09 UTC"
+    "gh_pages_synced_at": "2026-12-08 06:58:47 UTC"
   },
   "channels": [
     {
@@ -1061,7 +1061,7 @@
           "youtube_id": "biYXrDhSXIU",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 57061,
+          "view_count": 57143,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:19:39",
           "rowid": 152
@@ -1301,7 +1301,7 @@
           "youtube_id": "EG2mGZN9qSw",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 370250,
+          "view_count": 370271,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 03:58:13",
           "rowid": 128
@@ -3671,7 +3671,7 @@
       "total_uploaded": 86,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1087903,
+      "total_views": 1087921,
       "last_run_date": "2026-12-08 05:14:26",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: YxtX-EfXmnQ",
@@ -3821,7 +3821,7 @@
           "youtube_id": "YxtX-EfXmnQ",
           "status": "uploaded",
           "upload_date": "2026-12-08",
-          "view_count": 219,
+          "view_count": 237,
           "title": "How Hummingbirds Hover Backwards #Shorts #Science #Facts",
           "created_at": "2026-12-08 05:14:26",
           "rowid": 86
@@ -6201,7 +6201,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 824586,
-      "last_run_date": "2026-12-08 06:27:02",
+      "last_run_date": "2026-12-08 06:57:53",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6534,7 +6534,7 @@
       "source_title": "Step By Fix - All Videos",
       "youtube_handle": "@StepByFix",
       "youtube_channel_url": "https://www.youtube.com/@StepByFix",
-      "subscribers_count": 26,
+      "subscribers_count": 0,
       "published_videos_count": 9,
       "live_youtube_views": 40298,
       "owner_email": "johnsamuelry@gmail.com",
@@ -6828,8 +6828,10 @@
       ],
       "pending_retry_items": [],
       "days_linked": 18,
-      "is_underperforming": false,
-      "underperforming_reasons": [],
+      "is_underperforming": true,
+      "underperforming_reasons": [
+        "Subscribers: 0 (Target: 10+)"
+      ],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
       "overall_status": "idle",
@@ -6887,7 +6889,7 @@
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 747480,
+      "total_views": 747486,
       "last_run_date": "2026-12-08 06:27:15",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
@@ -7047,7 +7049,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 659950,
+          "view_count": 659956,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7144,11 +7146,11 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-08 06:54:05 UTC",
+    "timestamp": "2026-12-08 06:57:55 UTC",
     "total_channels": 13,
     "healthy_count": 4,
     "auto_healed_count": 0,
-    "action_required_count": 7,
+    "action_required_count": 8,
     "channels": [
       {
         "channel_id": "channel_1",
@@ -7212,7 +7214,7 @@
         "profile_code": "CH3",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "monitoring",
+        "status": "action_required",
         "token_status": "valid",
         "last_upload_date": "2026-11-20",
         "uploads_today": 0,
@@ -7220,18 +7222,18 @@
         "missed_posting": true,
         "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
         "auto_heal_log": null,
-        "user_action_needed": false,
-        "action_title": null,
-        "action_description": null,
-        "action_button_type": null,
+        "user_action_needed": true,
+        "action_title": "Content Depleted: Quote 4 Quotes",
+        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
+        "action_button_type": "update_source",
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
-          "stock_status": "low_stock",
-          "remaining_unposted": 1,
+          "stock_status": "depleted",
+          "remaining_unposted": 0,
           "total_available": 23,
-          "days_buffer": 0.5,
-          "alert_message": "Only 1 unposted videos remaining in Google Drive (~0.5 days left). Add more videos soon."
+          "days_buffer": 0.0,
+          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
       },
       {
@@ -7540,6 +7542,34 @@
           "stock_status": "depleted",
           "remaining_unposted": 0,
           "total_available": 44,
+          "days_buffer": 0.0,
+          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+        }
+      },
+      {
+        "channel_id": "channel_3",
+        "name": "Quote 4 Quotes",
+        "profile_code": "CH3",
+        "source_type": "gdrive",
+        "source_target": "N/A",
+        "status": "action_required",
+        "token_status": "valid",
+        "last_upload_date": "2026-11-20",
+        "uploads_today": 0,
+        "uploads_yesterday": 0,
+        "missed_posting": true,
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
+        "user_action_needed": true,
+        "action_title": "Content Depleted: Quote 4 Quotes",
+        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
+        "action_button_type": "update_source",
+        "content_inventory": {
+          "source_type": "gdrive",
+          "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
+          "stock_status": "depleted",
+          "remaining_unposted": 0,
+          "total_available": 23,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
