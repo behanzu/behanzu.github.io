@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-09 17:12:48 UTC",
+    "timestamp_utc": "2026-12-09 17:37:34 UTC",
     "total_channels": 13,
     "active_channels": 5,
     "disabled_channels": 7,
     "idle_channels": 7,
     "today_completed_channels": 1,
     "token_warnings": 0,
-    "error_channels": 1,
-    "health_rate_percent": 80.0,
+    "error_channels": 2,
+    "health_rate_percent": 60.0,
     "total_uploaded_videos": 1004,
-    "total_views_tracked": 211683506,
-    "total_subscribers": 138467,
-    "total_pending_retries": 1,
+    "total_views_tracked": 211678975,
+    "total_subscribers": 99194,
+    "total_pending_retries": 3,
     "underperforming_channels": 1,
     "content_depleted_channels": 0,
     "content_low_channels": 1,
     "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-09 17:18:31 UTC"
+    "gh_pages_synced_at": "2026-12-09 17:42:54 UTC"
   },
   "channels": [
     {
@@ -29,7 +29,7 @@
       "youtube_channel_url": "https://www.youtube.com/@meelyansnmyhands",
       "subscribers_count": 2690,
       "published_videos_count": 79,
-      "live_youtube_views": 4955538,
+      "live_youtube_views": 4955596,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Apr 07, 2026",
       "source_type": "youtube",
@@ -72,8 +72,8 @@
       "slot2_today": "no_content",
       "total_uploaded": 141,
       "total_failed": 0,
-      "total_pending_retry": 0,
-      "total_views": 4956074,
+      "total_pending_retry": 1,
+      "total_views": 4956078,
       "last_run_date": "2026-12-09 16:58:19",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_1.",
@@ -218,6 +218,16 @@
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "YFTBddaEWH4",
+          "youtube_id": null,
+          "status": "pending_retry",
+          "upload_date": "2026-12-09",
+          "view_count": 14000,
+          "title": "This Curious Cat Finds the Perfect Little Hideaway 😺❤️#shorts #cutecats #funnycats #catvideos #fyp",
+          "created_at": "2026-12-09 17:33:31",
+          "rowid": 143
+        },
         {
           "tiktok_id": "posPEZuq07g",
           "youtube_id": "TuvKOoV-M0k",
@@ -703,23 +713,25 @@
           "youtube_id": "Q9FZM3-Pw7I",
           "status": "uploaded",
           "upload_date": "2026-10-20",
-          "view_count": 586,
+          "view_count": 590,
           "title": "When the instant camera captures absolute pure magic 📸 #wholesome #funnyvideos #aigenerated",
           "created_at": "2026-10-20 04:45:45",
           "rowid": 94
-        },
-        {
-          "tiktok_id": "yt_MbTPCRoeQPE",
-          "youtube_id": "MbTPCRoeQPE",
-          "status": "uploaded",
-          "upload_date": "2026-10-17",
-          "view_count": 1364,
-          "title": "When the baby finds the secret controller for his big brother 🤖 #aivideo #wholesome #funny",
-          "created_at": "2026-10-17 02:23:02",
-          "rowid": 93
         }
       ],
-      "pending_retry_items": [],
+      "pending_retry_items": [
+        {
+          "tiktok_id": "YFTBddaEWH4",
+          "youtube_id": null,
+          "status": "pending_retry",
+          "upload_date": "2026-12-09",
+          "view_count": 14000,
+          "title": "This Curious Cat Finds the Perfect Little Hideaway 😺❤️#shorts #cutecats #funnycats #catvideos #fyp",
+          "retry_count": 1,
+          "next_retry_date": "2026-12-10",
+          "created_at": "2026-12-09 17:33:31"
+        }
+      ],
       "days_linked": 37,
       "is_underperforming": false,
       "underperforming_reasons": [],
@@ -735,7 +747,7 @@
       "source_title": "COMPILED REELS (Cooking)",
       "youtube_handle": "@notachefofficialy",
       "youtube_channel_url": "https://www.youtube.com/@notachefofficialy",
-      "subscribers_count": 65900,
+      "subscribers_count": 66000,
       "published_videos_count": 136,
       "live_youtube_views": 104153653,
       "owner_email": "baarakhaaan@gmail.com",
@@ -1302,7 +1314,7 @@
           "youtube_id": "EG2mGZN9qSw",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 385305,
+          "view_count": 385593,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 03:58:13",
           "rowid": 128
@@ -2893,7 +2905,7 @@
       "source_title": "Fishing TikToks (@fishing_tiktoks)",
       "youtube_handle": "@luvthuggaas",
       "youtube_channel_url": "https://www.youtube.com/@luvthuggaas",
-      "subscribers_count": 489,
+      "subscribers_count": 490,
       "published_videos_count": 95,
       "live_youtube_views": 664,
       "owner_email": "khadijaammar284@gmail.com",
@@ -3601,7 +3613,7 @@
       "youtube_handle": "@curiotomy",
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3130,
-      "published_videos_count": 80,
+      "published_videos_count": 81,
       "live_youtube_views": 1091965,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
@@ -3611,13 +3623,13 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 73,
-        "posted_count": 49,
-        "remaining_unposted": 24,
+        "total_in_drive": 50,
+        "posted_count": 39,
+        "remaining_unposted": 11,
         "videos_per_day": 1,
-        "days_buffer": 24.0,
+        "days_buffer": 11.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (24 videos ready)",
+        "stock_label": "HEALTHY (11 videos ready)",
         "unposted_videos": [
           "How Mantis Shrimp Strike Faster Than A Bullet",
           "How Mimic Octopuses Shapeshift",
@@ -3629,20 +3641,16 @@
           "How Trap Jaw Ants Snap Mandibles At 140 MPH",
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid",
-          "Why Do You Blush When Embarrassed",
-          "Why Do You Get Butterflies In Your Stomach",
-          "Why Do You Get Goosebumps",
-          "Why Farmers Girdle Fruit Trees"
+          "How Wood Frogs Freeze Solid"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 24,
-        "total_available": 73,
-        "days_buffer": 24.0,
+        "remaining_unposted": 11,
+        "total_available": 50,
+        "days_buffer": 11.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -3672,7 +3680,7 @@
       "total_uploaded": 87,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1093843,
+      "total_views": 1093844,
       "last_run_date": "2026-12-09 17:10:03",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: GbHKO9z6v40",
@@ -3822,7 +3830,7 @@
           "youtube_id": "GbHKO9z6v40",
           "status": "uploaded",
           "upload_date": "2026-12-09",
-          "view_count": 0,
+          "view_count": 1,
           "title": "How Leafcutter Ants Cultivate Giant Fungal Cities #Shorts #Science #Facts",
           "created_at": "2026-12-09 17:10:03",
           "rowid": 87
@@ -4390,15 +4398,15 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 131,
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26373903,
-      "last_run_date": "2026-12-08 05:15:17",
-      "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: QQ4dJUTwmKY",
+      "last_run_date": "2026-12-09 17:11:22",
+      "last_run_status": "no_content",
+      "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
         {
           "date": "2026-11-30",
@@ -4475,7 +4483,7 @@
         {
           "date": "2026-12-09",
           "short_date": "Dec 09",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -4575,7 +4583,7 @@
           "youtube_id": "b3qtyn6gEf0",
           "status": "uploaded",
           "upload_date": "2026-12-06",
-          "view_count": 4382,
+          "view_count": 4390,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-06 05:36:05",
           "rowid": 130
@@ -4645,7 +4653,7 @@
           "youtube_id": "wzPvjREMg_Q",
           "status": "uploaded",
           "upload_date": "2026-12-01",
-          "view_count": 11780,
+          "view_count": 11783,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-01 17:06:39",
           "rowid": 123
@@ -4735,7 +4743,7 @@
           "youtube_id": "rnyvBx63v4k",
           "status": "uploaded",
           "upload_date": "2026-11-25",
-          "view_count": 8126,
+          "view_count": 8131,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-25 05:10:07",
           "rowid": 114
@@ -4745,7 +4753,7 @@
           "youtube_id": "O_f-KfVEh78",
           "status": "uploaded",
           "upload_date": "2026-11-25",
-          "view_count": 10934,
+          "view_count": 10935,
           "title": "Baby Donkey Surprise! Plushie Woke Up 🫏 #shorts #cutebaby #viral",
           "created_at": "2026-11-25 04:41:00",
           "rowid": 113
@@ -5056,9 +5064,9 @@
       "source_title": "Facebook Profile 61595022507585 (Baby Viral)",
       "youtube_handle": "@KhizriWays",
       "youtube_channel_url": "https://www.youtube.com/@KhizriWays",
-      "subscribers_count": 39400,
-      "published_videos_count": 0,
-      "live_youtube_views": 0,
+      "subscribers_count": 0,
+      "published_videos_count": 20,
+      "live_youtube_views": 3703,
       "owner_email": "khizriways@gmail.com",
       "channel_created_at": "Sep 28, 2015",
       "source_type": "facebook",
@@ -5097,13 +5105,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
-      "slot2_today": "not_run",
+      "slot1_today": "failed",
+      "slot2_today": "failed",
       "total_uploaded": 79,
       "total_failed": 0,
-      "total_pending_retry": 0,
+      "total_pending_retry": 1,
       "total_views": 58016658,
-      "last_run_date": "2026-12-08 06:57:22",
+      "last_run_date": "2026-12-09 17:17:05",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5182,8 +5190,8 @@
         {
           "date": "2026-12-09",
           "short_date": "Dec 09",
-          "slot1": "not_run",
-          "slot2": "not_run",
+          "slot1": "failed",
+          "slot2": "failed",
           "uploads_count": 0,
           "views_gained": 0
         }
@@ -5247,6 +5255,16 @@
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "1793356331735944",
+          "youtube_id": null,
+          "status": "pending_retry",
+          "upload_date": "2026-12-09",
+          "view_count": 0,
+          "title": "",
+          "created_at": "2026-12-09 17:14:23",
+          "rowid": 80
+        },
         {
           "tiktok_id": "yt_HSalu7ItivQ",
           "youtube_id": "HSalu7ItivQ",
@@ -5736,46 +5754,50 @@
           "title": "Kia Jado Ky Asrat Gher Ky Dosry Afrad Tek Bhi Pohnch Sekty Hen?#jado #blackmagic#jin#short #evileye",
           "created_at": "2026-11-12 08:27:18",
           "rowid": 31
-        },
-        {
-          "tiktok_id": "yt_Yhp3xcW23ek",
-          "youtube_id": "Yhp3xcW23ek",
-          "status": "uploaded",
-          "upload_date": "2026-11-12",
-          "view_count": 24057,
-          "title": "Aashiq Jinnaat ya Jadoo se Musallat Jinnaat?#jin #jinnat #spirituality #spiritual #jado#shorts#short",
-          "created_at": "2026-11-12 08:27:18",
-          "rowid": 30
         }
       ],
-      "pending_retry_items": [],
+      "pending_retry_items": [
+        {
+          "tiktok_id": "1793356331735944",
+          "youtube_id": null,
+          "status": "pending_retry",
+          "upload_date": "2026-12-09",
+          "view_count": 0,
+          "title": "",
+          "retry_count": 1,
+          "next_retry_date": "2026-12-10",
+          "created_at": "2026-12-09 17:14:23"
+        }
+      ],
       "days_linked": 27,
-      "is_underperforming": false,
-      "underperforming_reasons": [],
+      "is_underperforming": true,
+      "underperforming_reasons": [
+        "Subscribers: 0 (Target: 10+)"
+      ],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_21",
       "profile_code": "PF #15",
       "youtube_channel_name": "DreamyDings",
       "source_title": "DreamyDings - Bath 1 & 2",
-      "youtube_handle": "@dreamydings",
-      "youtube_channel_url": "https://www.youtube.com/@dreamydings",
+      "youtube_handle": "@DreamyDings",
+      "youtube_channel_url": "https://www.youtube.com/@DreamyDings",
       "subscribers_count": 78,
       "published_videos_count": 15,
-      "live_youtube_views": 284451,
+      "live_youtube_views": 280069,
       "owner_email": "tineminersy@gmail.com",
-      "channel_created_at": "Nov 05, 2026",
+      "channel_created_at": "Aug 2026",
       "source_type": "gdrive",
       "source_url": "https://drive.google.com/drive/folders/1mbDcJ-rYptz24Ym7Qjmj_wm3z5UE-v9U?usp=sharing",
       "bilibili_url": "",
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1mbDcJ-rYptz24Ym7Qjmj_wm3z5UE-v9U?usp=sharing",
         "folder_title": "DreamyDings - Bath 1 & 2",
-        "total_in_drive": 14,
-        "posted_count": 14,
+        "total_in_drive": 0,
+        "posted_count": 0,
         "remaining_unposted": 0,
         "videos_per_day": 1,
         "days_buffer": 0.0,
@@ -5814,13 +5836,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 284734,
-      "last_run_date": "2026-12-08 06:57:24",
+      "total_views": 280111,
+      "last_run_date": "2026-12-09 17:17:08",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -5899,7 +5921,7 @@
         {
           "date": "2026-12-09",
           "short_date": "Dec 09",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5969,7 +5991,7 @@
           "youtube_id": "iK3AAEzZw04",
           "status": "uploaded",
           "upload_date": "2026-12-04",
-          "view_count": 32318,
+          "view_count": 32000,
           "title": "The Last Doorbell is GIANT 😱🔔",
           "created_at": "2026-12-04 13:58:42",
           "rowid": 16
@@ -5979,7 +6001,7 @@
           "youtube_id": "Ebu17_GNFxo",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 16357,
+          "view_count": 16000,
           "title": "The Last Doorbell is FROZEN 😱❄️",
           "created_at": "2026-12-03 14:22:14",
           "rowid": 15
@@ -5989,7 +6011,7 @@
           "youtube_id": "FrWB2HINnKA",
           "status": "uploaded",
           "upload_date": "2026-12-01",
-          "view_count": 2806,
+          "view_count": 2800,
           "title": "The Last Doorbell is a MAGNET 😱🧲",
           "created_at": "2026-12-01 17:36:44",
           "rowid": 14
@@ -5999,7 +6021,7 @@
           "youtube_id": "HNUW45bP_vo",
           "status": "uploaded",
           "upload_date": "2026-11-29",
-          "view_count": 3091,
+          "view_count": 3000,
           "title": "From Slimy Doorbell Sound to SPLAT 🤢🟢",
           "created_at": "2026-11-29 08:00:23",
           "rowid": 13
@@ -6019,7 +6041,7 @@
           "youtube_id": "DU9yrWvt7sY",
           "status": "uploaded",
           "upload_date": "2026-11-24",
-          "view_count": 21424,
+          "view_count": 21000,
           "title": "From Old Doorbell Sound to DISCO 🪩🔔",
           "created_at": "2026-11-24 06:14:41",
           "rowid": 11
@@ -6049,7 +6071,7 @@
           "youtube_id": "RyLPDk7duVc",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 33974,
+          "view_count": 33000,
           "title": "From Mosquito Doorbell to ZAP 😭🦟",
           "created_at": "2026-11-17 18:43:45",
           "rowid": 8
@@ -6059,7 +6081,7 @@
           "youtube_id": "j-Nt1rWqBy8",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 4774,
+          "view_count": 4700,
           "title": "Doorbell Sound vs Piano 😳🎹",
           "created_at": "2026-11-16 04:59:54",
           "rowid": 7
@@ -6069,7 +6091,7 @@
           "youtube_id": "0FlulwwDjo4",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 9844,
+          "view_count": 9800,
           "title": "Don't Press the Red Doorbell 😨🔴",
           "created_at": "2026-11-14 05:21:24",
           "rowid": 6
@@ -6079,7 +6101,7 @@
           "youtube_id": "Bz1S3vzqDc8",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 32663,
+          "view_count": 32000,
           "title": "From Gross Doorbell Sound to Final 🤢💥",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 5
@@ -6089,7 +6111,7 @@
           "youtube_id": "fHuQAMEztvA",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 36158,
+          "view_count": 36000,
           "title": "From Old Doorbell Sound to Trap 😭🪤",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 4
@@ -6099,7 +6121,7 @@
           "youtube_id": "OMSfPBzXJgI",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 29973,
+          "view_count": 29000,
           "title": "Washing Machine vs Cute Doorbell Sounds 😳",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 3
@@ -6109,7 +6131,7 @@
           "youtube_id": "fGuOiGHPHHo",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 27040,
+          "view_count": 27000,
           "title": "The Last Doorbell is a STORM 😱⚡",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 2
@@ -6119,7 +6141,7 @@
           "youtube_id": "9ARZOaUinoo",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 33501,
+          "view_count": 33000,
           "title": "3D Printed Doorbell Song to Nightmare 😭🕷️",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 1
@@ -6192,13 +6214,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 824587,
-      "last_run_date": "2026-12-08 06:57:53",
+      "last_run_date": "2026-12-09 17:17:41",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6277,7 +6299,7 @@
         {
           "date": "2026-12-09",
           "short_date": "Dec 09",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6529,7 +6551,7 @@
       "source_title": "Step By Fix - All Videos",
       "youtube_handle": "@StepByFix",
       "youtube_channel_url": "https://www.youtube.com/@StepByFix",
-      "subscribers_count": 0,
+      "subscribers_count": 26,
       "published_videos_count": 9,
       "live_youtube_views": 40299,
       "owner_email": "johnsamuelry@gmail.com",
@@ -6580,13 +6602,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 40299,
-      "last_run_date": "2026-12-08 06:58:00",
+      "last_run_date": "2026-12-09 17:18:18",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6665,7 +6687,7 @@
         {
           "date": "2026-12-09",
           "short_date": "Dec 09",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6823,10 +6845,8 @@
       ],
       "pending_retry_items": [],
       "days_linked": 19,
-      "is_underperforming": true,
-      "underperforming_reasons": [
-        "Subscribers: 0 (Target: 10+)"
-      ],
+      "is_underperforming": false,
+      "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
       "overall_status": "idle",
@@ -6879,13 +6899,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 751951,
-      "last_run_date": "2026-12-08 06:58:07",
+      "total_views": 752038,
+      "last_run_date": "2026-12-09 17:18:29",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -6964,7 +6984,7 @@
         {
           "date": "2026-12-09",
           "short_date": "Dec 09",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -7044,7 +7064,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 664370,
+          "view_count": 664457,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7141,7 +7161,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-09 17:12:48 UTC",
+    "timestamp": "2026-12-09 17:37:34 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
@@ -7439,7 +7459,7 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "Auto-refresh failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "error_detail": "Auto-refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
         "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: CyberMorph Lab",
@@ -7665,7 +7685,7 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "Auto-refresh failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "error_detail": "Auto-refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
         "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: CyberMorph Lab",
