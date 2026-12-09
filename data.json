@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-09 17:06:40 UTC",
+    "timestamp_utc": "2026-12-09 17:12:48 UTC",
     "total_channels": 13,
-    "active_channels": 4,
-    "disabled_channels": 8,
-    "idle_channels": 8,
-    "today_completed_channels": 0,
+    "active_channels": 5,
+    "disabled_channels": 7,
+    "idle_channels": 7,
+    "today_completed_channels": 1,
     "token_warnings": 0,
     "error_channels": 1,
-    "health_rate_percent": 75.0,
-    "total_uploaded_videos": 1002,
-    "total_views_tracked": 211683462,
-    "total_subscribers": 137193,
+    "health_rate_percent": 80.0,
+    "total_uploaded_videos": 1004,
+    "total_views_tracked": 211683506,
+    "total_subscribers": 138467,
     "total_pending_retries": 1,
     "underperforming_channels": 1,
     "content_depleted_channels": 0,
     "content_low_channels": 1,
     "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-09 17:11:24 UTC"
+    "gh_pages_synced_at": "2026-12-09 17:17:10 UTC"
   },
   "channels": [
     {
@@ -1072,7 +1072,7 @@
           "youtube_id": "IU9yq_0O9gk",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 8959,
+          "view_count": 8962,
           "title": "The ultimate rich & creamy clam chowder recipe 🥣 #clamchowder #soup #comfortfood #recipe",
           "created_at": "2026-11-18 04:18:48",
           "rowid": 151
@@ -1302,7 +1302,7 @@
           "youtube_id": "EG2mGZN9qSw",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 385233,
+          "view_count": 385305,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 03:58:13",
           "rowid": 128
@@ -2894,7 +2894,7 @@
       "youtube_handle": "@luvthuggaas",
       "youtube_channel_url": "https://www.youtube.com/@luvthuggaas",
       "subscribers_count": 489,
-      "published_videos_count": 94,
+      "published_videos_count": 95,
       "live_youtube_views": 664,
       "owner_email": "khadijaammar284@gmail.com",
       "channel_created_at": "Sep 01, 2026",
@@ -2905,16 +2905,16 @@
       "content_inventory": {
         "source_type": "tiktok",
         "source_url": "https://www.tiktok.com/@fishing_tiktoks",
-        "stock_status": "depleted",
-        "remaining_unposted": 0,
-        "total_available": 0,
-        "days_buffer": 0,
-        "alert_message": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL."
+        "stock_status": "healthy",
+        "remaining_unposted": null,
+        "total_available": null,
+        "days_buffer": null,
+        "alert_message": null
       },
       "is_monetized": false,
       "monetized_date": null,
       "enabled": true,
-      "status": "idle",
+      "status": "active",
       "idle_since": null,
       "days_idle": null,
       "is_idle_expired": false,
@@ -2935,14 +2935,14 @@
         "is_expired": false
       },
       "slot1_today": "no_content",
-      "slot2_today": "not_run",
-      "total_uploaded": 182,
+      "slot2_today": "success",
+      "total_uploaded": 183,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38641,
-      "last_run_date": "2026-12-09 17:03:10",
-      "last_run_status": "no_content",
-      "last_run_message": "No unposted videos found for channel source channel_5.",
+      "last_run_date": "2026-12-09 17:06:01",
+      "last_run_status": "success",
+      "last_run_message": "Uploaded YouTube ID: IiCVwGU-l3Y",
       "daily_sheet_10_days": [
         {
           "date": "2026-11-30",
@@ -3020,8 +3020,8 @@
           "date": "2026-12-09",
           "short_date": "Dec 09",
           "slot1": "no_content",
-          "slot2": "not_run",
-          "uploads_count": 2,
+          "slot2": "success",
+          "uploads_count": 3,
           "views_gained": 0
         }
       ],
@@ -3079,11 +3079,21 @@
           "short_date": "Dec 09",
           "day_name": "Wed",
           "is_today": true,
-          "uploads_count": 2,
+          "uploads_count": 3,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "7144160293315235115",
+          "youtube_id": "IiCVwGU-l3Y",
+          "status": "uploaded",
+          "upload_date": "2026-12-09",
+          "view_count": 0,
+          "title": "He ate an asparagus 😂😅 #Shorts #Fishing #Viral",
+          "created_at": "2026-12-09 17:06:01",
+          "rowid": 183
+        },
         {
           "tiktok_id": "yt_if9aVEm3Hkc",
           "youtube_id": "if9aVEm3Hkc",
@@ -3573,16 +3583,6 @@
           "title": "Literally 10 feet away from the police 😭😭 whyyyyyy? #Shorts #Fishing #Viral",
           "created_at": "2026-11-16 04:55:12",
           "rowid": 134
-        },
-        {
-          "tiktok_id": "7418182515891916062",
-          "youtube_id": null,
-          "status": "uploaded",
-          "upload_date": "2026-11-16",
-          "view_count": 0,
-          "title": "When youve been reeling for over 30 minutes and still can’t see the fish’s head 😭😂 #fishing #fishinglife #fishingtiktoks #foruyou #fyppage #fypp",
-          "created_at": "2026-11-16 04:54:48",
-          "rowid": 133
         }
       ],
       "pending_retry_items": [],
@@ -3591,8 +3591,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 02, 2026",
-      "overall_status": "idle",
-      "idle_reason": "inventory_depleted"
+      "overall_status": "active"
     },
     {
       "channel_id": "channel_14",
@@ -3612,15 +3611,14 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 50,
-        "posted_count": 38,
-        "remaining_unposted": 12,
+        "total_in_drive": 73,
+        "posted_count": 49,
+        "remaining_unposted": 24,
         "videos_per_day": 1,
-        "days_buffer": 12.0,
+        "days_buffer": 24.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (12 videos ready)",
+        "stock_label": "HEALTHY (24 videos ready)",
         "unposted_videos": [
-          "How Leafcutter Ants Cultivate Giant Fungal Cities",
           "How Mantis Shrimp Strike Faster Than A Bullet",
           "How Mimic Octopuses Shapeshift",
           "How Owls Fly In Silence",
@@ -3631,16 +3629,20 @@
           "How Trap Jaw Ants Snap Mandibles At 140 MPH",
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid"
+          "How Wood Frogs Freeze Solid",
+          "Why Do You Blush When Embarrassed",
+          "Why Do You Get Butterflies In Your Stomach",
+          "Why Do You Get Goosebumps",
+          "Why Farmers Girdle Fruit Trees"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 12,
-        "total_available": 50,
-        "days_buffer": 12.0,
+        "remaining_unposted": 24,
+        "total_available": 73,
+        "days_buffer": 24.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -3665,15 +3667,15 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 86,
+      "total_uploaded": 87,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1093810,
-      "last_run_date": "2026-12-08 05:14:26",
+      "total_views": 1093843,
+      "last_run_date": "2026-12-09 17:10:03",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: YxtX-EfXmnQ",
+      "last_run_message": "Uploaded YouTube ID: GbHKO9z6v40",
       "daily_sheet_10_days": [
         {
           "date": "2026-11-30",
@@ -3750,9 +3752,9 @@
         {
           "date": "2026-12-09",
           "short_date": "Dec 09",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -3810,11 +3812,21 @@
           "short_date": "Dec 09",
           "day_name": "Wed",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "1m4Og0nmj7P024DtPKARw0ICdrkjPBfkD",
+          "youtube_id": "GbHKO9z6v40",
+          "status": "uploaded",
+          "upload_date": "2026-12-09",
+          "view_count": 0,
+          "title": "How Leafcutter Ants Cultivate Giant Fungal Cities #Shorts #Science #Facts",
+          "created_at": "2026-12-09 17:10:03",
+          "rowid": 87
+        },
         {
           "tiktok_id": "1j-ruBNl8lykYsiqHLKKJ8pvG2SCxhR_X",
           "youtube_id": "YxtX-EfXmnQ",
@@ -4110,7 +4122,7 @@
           "youtube_id": "Zx0uCBj8X_k",
           "status": "uploaded",
           "upload_date": "2026-10-29",
-          "view_count": 16972,
+          "view_count": 16977,
           "title": "Why Crocodiles Swallow Stones #Shorts #Science #Facts",
           "created_at": "2026-10-29 07:54:22",
           "rowid": 57
@@ -4130,7 +4142,7 @@
           "youtube_id": "l10oIS02XeY",
           "status": "uploaded",
           "upload_date": "2026-10-28",
-          "view_count": 2449,
+          "view_count": 2452,
           "title": "Why Chickens Swallow Stones #Shorts #Science #Facts",
           "created_at": "2026-10-28 02:26:34",
           "rowid": 55
@@ -4140,7 +4152,7 @@
           "youtube_id": "Sc0_CW6WIOM",
           "status": "uploaded",
           "upload_date": "2026-10-27",
-          "view_count": 170,
+          "view_count": 175,
           "title": "Why Can Geckos Regrow Tails Humans Cant #Shorts #Science #Facts",
           "created_at": "2026-10-27 16:34:56",
           "rowid": 54
@@ -4150,7 +4162,7 @@
           "youtube_id": "AvbDo7GQs-E",
           "status": "uploaded",
           "upload_date": "2026-10-27",
-          "view_count": 462,
+          "view_count": 464,
           "title": "Why Bury Rusty Nails Hydrangeas #Shorts #Science #Facts",
           "created_at": "2026-10-27 05:15:14",
           "rowid": 53
@@ -4160,7 +4172,7 @@
           "youtube_id": "xgkS-lhPUxI",
           "status": "uploaded",
           "upload_date": "2026-10-26",
-          "view_count": 65,
+          "view_count": 67,
           "title": "Why Ants Farm Aphids #Shorts #Science #Facts",
           "created_at": "2026-10-26 05:11:46",
           "rowid": 52
@@ -4170,7 +4182,7 @@
           "youtube_id": "bnKY7XSCvSQ",
           "status": "uploaded",
           "upload_date": "2026-10-25",
-          "view_count": 87,
+          "view_count": 90,
           "title": "How Wood Boring Beetles Destroy Timber #Shorts #Science #Facts",
           "created_at": "2026-10-25 05:36:51",
           "rowid": 51
@@ -4180,7 +4192,7 @@
           "youtube_id": "wUbrqJyppkg",
           "status": "uploaded",
           "upload_date": "2026-10-24",
-          "view_count": 66,
+          "view_count": 67,
           "title": "How Water Hose Leveling Works #Shorts #Science #Facts",
           "created_at": "2026-10-24 16:31:46",
           "rowid": 50
@@ -4190,7 +4202,7 @@
           "youtube_id": "y1Xf84GDmUM",
           "status": "uploaded",
           "upload_date": "2026-10-24",
-          "view_count": 1104,
+          "view_count": 1105,
           "title": "How Tree Grafting Works Multicitrus #Shorts #Science #Facts",
           "created_at": "2026-10-24 12:12:43",
           "rowid": 49
@@ -4230,7 +4242,7 @@
           "youtube_id": "VMg-vzWcNsQ",
           "status": "uploaded",
           "upload_date": "2026-10-20",
-          "view_count": 108,
+          "view_count": 109,
           "title": "How Potter Wasps Build Mud Jug Nests #Shorts #Science #Facts",
           "created_at": "2026-10-20 04:45:56",
           "rowid": 45
@@ -4250,7 +4262,7 @@
           "youtube_id": "0NEdIpnsmG0",
           "status": "uploaded",
           "upload_date": "2026-10-19",
-          "view_count": 112,
+          "view_count": 116,
           "title": "How Ladybugs Control Aphids #Shorts #Science #Facts",
           "created_at": "2026-10-19 04:28:25",
           "rowid": 43
@@ -4260,7 +4272,7 @@
           "youtube_id": "KvDf3SpG0U4",
           "status": "uploaded",
           "upload_date": "2026-10-17",
-          "view_count": 1340,
+          "view_count": 1342,
           "title": "How Fruit Flies Ruin Mangoes #Shorts #Science #Facts",
           "created_at": "2026-10-17 02:23:05",
           "rowid": 42
@@ -4280,7 +4292,7 @@
           "youtube_id": "m2HI6bI8YNg",
           "status": "uploaded",
           "upload_date": "2026-10-15",
-          "view_count": 1241,
+          "view_count": 1242,
           "title": "How Fog Harvesting Works #Shorts #Science #Facts",
           "created_at": "2026-10-15 13:28:59",
           "rowid": 40
@@ -4290,7 +4302,7 @@
           "youtube_id": "MUZemP7W0CQ",
           "status": "uploaded",
           "upload_date": "2026-10-14",
-          "view_count": 1201,
+          "view_count": 1204,
           "title": "How Emerald Jewel Wasps Control Cockroaches #Shorts #Science #Facts",
           "created_at": "2026-10-14 03:18:24",
           "rowid": 39
@@ -4304,16 +4316,6 @@
           "title": "How Femme Fatale Fireflies Hunt #Shorts #Science #Facts",
           "created_at": "2026-10-14 03:18:24",
           "rowid": 38
-        },
-        {
-          "tiktok_id": "yt_2A22_64Pq88",
-          "youtube_id": "2A22_64Pq88",
-          "status": "uploaded",
-          "upload_date": "2026-10-14",
-          "view_count": 1356,
-          "title": "How Fire Ants Form Living Rafts #Shorts #Science #Facts",
-          "created_at": "2026-10-14 03:18:24",
-          "rowid": 37
         }
       ],
       "pending_retry_items": [],
@@ -4322,7 +4324,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 17, 2026",
-      "overall_status": "active"
+      "overall_status": "completed_today"
     },
     {
       "channel_id": "channel_15",
@@ -4843,7 +4845,7 @@
           "youtube_id": "0gipNOK-ejc",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 47591,
+          "view_count": 47600,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-19 16:48:15",
           "rowid": 103
@@ -4853,7 +4855,7 @@
           "youtube_id": "vFG0GNOE59o",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 50695,
+          "view_count": 50703,
           "title": "Baby Zebra Surprise! Rug Came Alive 🦓 #shorts #cutebaby #viral",
           "created_at": "2026-11-19 16:48:15",
           "rowid": 102
@@ -4863,7 +4865,7 @@
           "youtube_id": "SsUeNe44Q70",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 7659,
+          "view_count": 7660,
           "title": "Baby Giraffe Surprise! Not The Only One 🦒 #shorts #cutebaby #viral",
           "created_at": "2026-11-18 06:33:21",
           "rowid": 101
@@ -4873,7 +4875,7 @@
           "youtube_id": "ki0GvAdW4Cs",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 10151,
+          "view_count": 10159,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:24:00",
           "rowid": 100
@@ -4883,7 +4885,7 @@
           "youtube_id": "Tlo-ibji8es",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 17197,
+          "view_count": 17201,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-18 05:09:38",
           "rowid": 99
@@ -4893,7 +4895,7 @@
           "youtube_id": "jWvwSUv13zo",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 5418,
+          "view_count": 5421,
           "title": "Cute Baby Bunny Spinach Sprint #Shorts #CuteBunny #Pets",
           "created_at": "2026-11-17 18:41:31",
           "rowid": 98
@@ -4903,7 +4905,7 @@
           "youtube_id": "ykfoso1onGU",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 29416,
+          "view_count": 29417,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 97
@@ -4913,7 +4915,7 @@
           "youtube_id": "u9ckHv6GXRs",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 52816,
+          "view_count": 52825,
           "title": "Baby Fox Surprise! Sofa Nap Giggled 🦊 #shorts #cutebaby #viral",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 96
@@ -4933,7 +4935,7 @@
           "youtube_id": "A881ouKT80Y",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 4641,
+          "view_count": 4642,
           "title": "Cute Baby Bunny Lullaby Lop #Shorts #CuteBunny #Pets",
           "created_at": "2026-11-16 04:58:29",
           "rowid": 94
@@ -4953,7 +4955,7 @@
           "youtube_id": "hykdnxhpCvU",
           "status": "uploaded",
           "upload_date": "2026-11-15",
-          "view_count": 12539,
+          "view_count": 12540,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-15 15:41:58",
           "rowid": 92
@@ -4963,7 +4965,7 @@
           "youtube_id": "RkTXKvPcUOM",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 36582,
+          "view_count": 36583,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-14 05:10:02",
           "rowid": 91
@@ -4973,7 +4975,7 @@
           "youtube_id": "W-zyIPweCNE",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 3947,
+          "view_count": 3948,
           "title": "Cute Bunny Carrot Rocket Fun #Shorts #CuteBunny #Pets",
           "created_at": "2026-11-14 04:35:13",
           "rowid": 90
@@ -4993,7 +4995,7 @@
           "youtube_id": "zNeHfsuzew0",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 6090,
+          "view_count": 6095,
           "title": "Baby Koala Surprise! Would Not Let Go 🐨 #shorts #cutebaby #viral",
           "created_at": "2026-11-14 04:23:11",
           "rowid": 88
@@ -5003,7 +5005,7 @@
           "youtube_id": "rn-wgKISqU4",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 6841,
+          "view_count": 6847,
           "title": "Baby Bunny Surprise! Crib Napped 🐰 #shorts #cutebaby #viral",
           "created_at": "2026-11-12 06:37:34",
           "rowid": 87
@@ -5013,7 +5015,7 @@
           "youtube_id": "QR1F2IBhgME",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 3104,
+          "view_count": 3107,
           "title": "Sweet Baby Bunny Cuddle Bug #Shorts #CuteBunny #CutePets",
           "created_at": "2026-11-12 06:16:34",
           "rowid": 86
@@ -5033,7 +5035,7 @@
           "youtube_id": "SLv4vZUAVZw",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 3990,
+          "view_count": 4002,
           "title": "😂 The Baby TOOK His Job Seriously! 😤👶 | Funniest Baby Instructions",
           "created_at": "2026-11-12 03:48:22",
           "rowid": 84
@@ -5055,8 +5057,8 @@
       "youtube_handle": "@KhizriWays",
       "youtube_channel_url": "https://www.youtube.com/@KhizriWays",
       "subscribers_count": 39400,
-      "published_videos_count": 20,
-      "live_youtube_views": 3703,
+      "published_videos_count": 0,
+      "live_youtube_views": 0,
       "owner_email": "khizriways@gmail.com",
       "channel_created_at": "Sep 28, 2015",
       "source_type": "facebook",
@@ -6139,7 +6141,7 @@
       "source_title": "VEHICLE TRANSFORMATION VIDEOS",
       "youtube_handle": "@CyberMorphRides",
       "youtube_channel_url": "https://www.youtube.com/@CyberMorphRides",
-      "subscribers_count": 0,
+      "subscribers_count": 1300,
       "published_videos_count": 15,
       "live_youtube_views": 824576,
       "owner_email": "maridajolies@gmail.com",
@@ -6513,10 +6515,8 @@
       ],
       "pending_retry_items": [],
       "days_linked": 23,
-      "is_underperforming": true,
-      "underperforming_reasons": [
-        "Subscribers: 0 (Target: 10+)"
-      ],
+      "is_underperforming": false,
+      "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Nov 16, 2026",
       "overall_status": "idle",
@@ -6529,7 +6529,7 @@
       "source_title": "Step By Fix - All Videos",
       "youtube_handle": "@StepByFix",
       "youtube_channel_url": "https://www.youtube.com/@StepByFix",
-      "subscribers_count": 26,
+      "subscribers_count": 0,
       "published_videos_count": 9,
       "live_youtube_views": 40299,
       "owner_email": "johnsamuelry@gmail.com",
@@ -6823,8 +6823,10 @@
       ],
       "pending_retry_items": [],
       "days_linked": 19,
-      "is_underperforming": false,
-      "underperforming_reasons": [],
+      "is_underperforming": true,
+      "underperforming_reasons": [
+        "Subscribers: 0 (Target: 10+)"
+      ],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
       "overall_status": "idle",
@@ -6882,7 +6884,7 @@
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 751940,
+      "total_views": 751951,
       "last_run_date": "2026-12-08 06:58:07",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
@@ -7042,7 +7044,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 664359,
+          "view_count": 664370,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7139,11 +7141,11 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-09 17:06:40 UTC",
+    "timestamp": "2026-12-09 17:12:48 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
-    "action_required_count": 9,
+    "action_required_count": 8,
     "channels": [
       {
         "channel_id": "channel_1",
@@ -7196,7 +7198,7 @@
           "source_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 0,
+          "total_available": 44,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7207,7 +7209,7 @@
         "profile_code": "CH3",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "action_required",
+        "status": "monitoring",
         "token_status": "valid",
         "last_upload_date": "2026-11-20",
         "uploads_today": 0,
@@ -7215,18 +7217,18 @@
         "missed_posting": true,
         "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
         "auto_heal_log": null,
-        "user_action_needed": true,
-        "action_title": "Content Depleted: Quote 4 Quotes",
-        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
-        "action_button_type": "update_source",
+        "user_action_needed": false,
+        "action_title": null,
+        "action_description": null,
+        "action_button_type": null,
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 0,
-          "days_buffer": 0.0,
-          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+          "stock_status": "low_stock",
+          "remaining_unposted": 1,
+          "total_available": 23,
+          "days_buffer": 0.5,
+          "alert_message": "Only 1 unposted videos remaining in Google Drive (~0.5 days left). Add more videos soon."
         }
       },
       {
@@ -7293,8 +7295,8 @@
         "source_target": "N/A",
         "status": "healthy",
         "token_status": "valid",
-        "last_upload_date": "2026-12-08",
-        "uploads_today": 0,
+        "last_upload_date": "2026-12-09",
+        "uploads_today": 1,
         "uploads_yesterday": 1,
         "missed_posting": false,
         "error_detail": null,
@@ -7307,9 +7309,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "healthy",
-          "remaining_unposted": 25,
-          "total_available": 73,
-          "days_buffer": 25.0,
+          "remaining_unposted": 11,
+          "total_available": 50,
+          "days_buffer": 11.0,
           "alert_message": null
         }
       },
@@ -7437,7 +7439,7 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "Auto-refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+        "error_detail": "Auto-refresh failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: CyberMorph Lab",
@@ -7562,35 +7564,7 @@
           "source_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 0,
-          "days_buffer": 0.0,
-          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
-        }
-      },
-      {
-        "channel_id": "channel_3",
-        "name": "Quote 4 Quotes",
-        "profile_code": "CH3",
-        "source_type": "gdrive",
-        "source_target": "N/A",
-        "status": "action_required",
-        "token_status": "valid",
-        "last_upload_date": "2026-11-20",
-        "uploads_today": 0,
-        "uploads_yesterday": 0,
-        "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
-        "user_action_needed": true,
-        "action_title": "Content Depleted: Quote 4 Quotes",
-        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
-        "action_button_type": "update_source",
-        "content_inventory": {
-          "source_type": "gdrive",
-          "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 0,
+          "total_available": 44,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7691,7 +7665,7 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "Auto-refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+        "error_detail": "Auto-refresh failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: CyberMorph Lab",
