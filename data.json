@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-11 09:56:20 UTC",
+    "timestamp_utc": "2026-12-11 10:16:41 UTC",
     "total_channels": 13,
     "active_channels": 6,
     "disabled_channels": 6,
     "idle_channels": 6,
-    "today_completed_channels": 0,
+    "today_completed_channels": 1,
     "token_warnings": 0,
-    "error_channels": 1,
-    "health_rate_percent": 83.3,
-    "total_uploaded_videos": 1010,
-    "total_views_tracked": 211533902,
+    "error_channels": 2,
+    "health_rate_percent": 66.7,
+    "total_uploaded_videos": 1011,
+    "total_views_tracked": 211533979,
     "total_subscribers": 139024,
     "total_pending_retries": 4,
     "underperforming_channels": 2,
     "content_depleted_channels": 0,
     "content_low_channels": 1,
     "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-11 10:00:05 UTC"
+    "gh_pages_synced_at": "2026-12-11 10:21:10 UTC"
   },
   "channels": [
     {
@@ -1084,7 +1084,7 @@
           "youtube_id": "biYXrDhSXIU",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 59035,
+          "view_count": 59058,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:19:39",
           "rowid": 152
@@ -1124,7 +1124,7 @@
           "youtube_id": "7XwPJahtAHw",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 5659,
+          "view_count": 5683,
           "title": "Shrimp Tacos & Loaded Skillet Nachos | Ultimate Cheese Pull ASMR 🌮🧀 V #cutebaby #babycostume",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 148
@@ -1214,7 +1214,7 @@
           "youtube_id": "jo_fcUcZMc8",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 3247,
+          "view_count": 3257,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-14 04:23:11",
           "rowid": 139
@@ -1254,7 +1254,7 @@
           "youtube_id": "msG8JF1x-Bs",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 3956,
+          "view_count": 3969,
           "title": "Juicy Chicken Skewers, Soya Balls, Okra Fry & Tomato Garlic Chutney | Desi ASMR 🍢🌶️ #desifood",
           "created_at": "2026-11-12 06:24:32",
           "rowid": 135
@@ -1324,7 +1324,7 @@
           "youtube_id": "EG2mGZN9qSw",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 401321,
+          "view_count": 401421,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 03:58:13",
           "rowid": 128
@@ -3623,7 +3623,7 @@
       "youtube_handle": "@curiotomy",
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3150,
-      "published_videos_count": 81,
+      "published_videos_count": 82,
       "live_youtube_views": 1099371,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
@@ -3633,15 +3633,14 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 73,
-        "posted_count": 49,
-        "remaining_unposted": 24,
+        "total_in_drive": 50,
+        "posted_count": 40,
+        "remaining_unposted": 10,
         "videos_per_day": 1,
-        "days_buffer": 24.0,
+        "days_buffer": 10.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (24 videos ready)",
+        "stock_label": "HEALTHY (10 videos ready)",
         "unposted_videos": [
-          "How Mantis Shrimp Strike Faster Than A Bullet",
           "How Mimic Octopuses Shapeshift",
           "How Owls Fly In Silence",
           "How Pistol Shrimp Create Sun Temperatures",
@@ -3651,20 +3650,16 @@
           "How Trap Jaw Ants Snap Mandibles At 140 MPH",
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid",
-          "Why Do You Blush When Embarrassed",
-          "Why Do You Get Butterflies In Your Stomach",
-          "Why Do You Get Goosebumps",
-          "Why Farmers Girdle Fruit Trees"
+          "How Wood Frogs Freeze Solid"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 24,
-        "total_available": 73,
-        "days_buffer": 24.0,
+        "remaining_unposted": 10,
+        "total_available": 50,
+        "days_buffer": 10.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -3689,15 +3684,15 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 87,
+      "total_uploaded": 88,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1100987,
-      "last_run_date": "2026-12-09 17:10:03",
+      "total_views": 1101040,
+      "last_run_date": "2026-12-11 09:54:53",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: GbHKO9z6v40",
+      "last_run_message": "Uploaded YouTube ID: tGKrpqJZdaY",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-02",
@@ -3774,9 +3769,9 @@
         {
           "date": "2026-12-11",
           "short_date": "Dec 11",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -3834,11 +3829,21 @@
           "short_date": "Dec 11",
           "day_name": "Fri",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "1Jsxy6_dUL_UAli-Y0YrhEEah89cMMGf_",
+          "youtube_id": "tGKrpqJZdaY",
+          "status": "uploaded",
+          "upload_date": "2026-12-11",
+          "view_count": 2,
+          "title": "How Mantis Shrimp Strike Faster Than a Bullet #Shorts #Science #Facts",
+          "created_at": "2026-12-11 09:54:53",
+          "rowid": 88
+        },
         {
           "tiktok_id": "1m4Og0nmj7P024DtPKARw0ICdrkjPBfkD",
           "youtube_id": "GbHKO9z6v40",
@@ -4024,7 +4029,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 452629,
+          "view_count": 452680,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4328,16 +4333,6 @@
           "title": "How Emerald Jewel Wasps Control Cockroaches #Shorts #Science #Facts",
           "created_at": "2026-10-14 03:18:24",
           "rowid": 39
-        },
-        {
-          "tiktok_id": "yt_8iqlc5vU20M",
-          "youtube_id": "8iqlc5vU20M",
-          "status": "uploaded",
-          "upload_date": "2026-10-14",
-          "view_count": 166,
-          "title": "How Femme Fatale Fireflies Hunt #Shorts #Science #Facts",
-          "created_at": "2026-10-14 03:18:24",
-          "rowid": 38
         }
       ],
       "pending_retry_items": [],
@@ -4346,7 +4341,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 17, 2026",
-      "overall_status": "active"
+      "overall_status": "completed_today"
     },
     {
       "channel_id": "channel_15",
@@ -4385,9 +4380,9 @@
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
         "stock_status": "healthy",
-        "remaining_unposted": 7,
-        "total_available": 60,
-        "days_buffer": 7.0,
+        "remaining_unposted": 5,
+        "total_available": 50,
+        "days_buffer": 5.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -4412,13 +4407,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 131,
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26377544,
-      "last_run_date": "2026-12-09 17:11:22",
+      "last_run_date": "2026-12-11 09:55:36",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4497,7 +4492,7 @@
         {
           "date": "2026-12-11",
           "short_date": "Dec 11",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5119,13 +5114,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "failed",
       "slot2_today": "not_run",
       "total_uploaded": 79,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 58016658,
-      "last_run_date": "2026-12-09 17:17:05",
+      "last_run_date": "2026-12-11 09:56:43",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5204,7 +5199,7 @@
         {
           "date": "2026-12-11",
           "short_date": "Dec 11",
-          "slot1": "not_run",
+          "slot1": "failed",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5788,7 +5783,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_21",
@@ -5848,13 +5843,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 285215,
-      "last_run_date": "2026-12-09 17:17:08",
+      "last_run_date": "2026-12-11 09:56:46",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -5933,7 +5928,7 @@
         {
           "date": "2026-12-11",
           "short_date": "Dec 11",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6226,13 +6221,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-09 17:17:41",
+      "last_run_date": "2026-12-11 09:57:40",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6311,7 +6306,7 @@
         {
           "date": "2026-12-11",
           "short_date": "Dec 11",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6616,13 +6611,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-09 17:18:18",
+      "last_run_date": "2026-12-11 09:57:51",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6701,7 +6696,7 @@
         {
           "date": "2026-12-11",
           "short_date": "Dec 11",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6915,13 +6910,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 755118,
-      "last_run_date": "2026-12-09 17:18:29",
+      "total_views": 755142,
+      "last_run_date": "2026-12-11 09:57:57",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -7000,7 +6995,7 @@
         {
           "date": "2026-12-11",
           "short_date": "Dec 11",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -7080,7 +7075,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 667500,
+          "view_count": 667524,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7177,7 +7172,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-11 09:56:20 UTC",
+    "timestamp": "2026-12-11 10:16:41 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7345,9 +7340,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "healthy",
-          "remaining_unposted": 23,
-          "total_available": 73,
-          "days_buffer": 23.0,
+          "remaining_unposted": 10,
+          "total_available": 50,
+          "days_buffer": 10.0,
           "alert_message": null
         }
       },
@@ -7373,9 +7368,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
           "stock_status": "healthy",
-          "remaining_unposted": 7,
-          "total_available": 60,
-          "days_buffer": 7.0,
+          "remaining_unposted": 5,
+          "total_available": 50,
+          "days_buffer": 5.0,
           "alert_message": null
         }
       },
