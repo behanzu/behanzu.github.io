@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-13 19:02:22 UTC",
+    "timestamp_utc": "2026-12-13 19:28:13 UTC",
     "total_channels": 13,
-    "active_channels": 7,
-    "disabled_channels": 5,
-    "idle_channels": 5,
+    "active_channels": 6,
+    "disabled_channels": 6,
+    "idle_channels": 6,
     "today_completed_channels": 3,
     "token_warnings": 0,
     "error_channels": 2,
-    "health_rate_percent": 71.4,
+    "health_rate_percent": 66.7,
     "total_uploaded_videos": 1019,
-    "total_views_tracked": 211106214,
-    "total_subscribers": 100034,
-    "total_pending_retries": 2,
+    "total_views_tracked": 211106337,
+    "total_subscribers": 98718,
+    "total_pending_retries": 3,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
-    "content_low_channels": 2,
-    "content_alerts_count": 2,
-    "gh_pages_synced_at": "2026-12-13 19:07:17 UTC"
+    "content_low_channels": 1,
+    "content_alerts_count": 1,
+    "gh_pages_synced_at": "2026-12-13 19:30:27 UTC"
   },
   "channels": [
     {
@@ -745,8 +745,8 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
         "folder_title": "COMPILED REELS",
-        "total_in_drive": 33,
-        "posted_count": 33,
+        "total_in_drive": 23,
+        "posted_count": 23,
         "remaining_unposted": 0,
         "videos_per_day": 2,
         "days_buffer": 0.0,
@@ -759,7 +759,7 @@
         "source_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
         "stock_status": "depleted",
         "remaining_unposted": 0,
-        "total_available": 33,
+        "total_available": 23,
         "days_buffer": 0.0,
         "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
       },
@@ -1464,30 +1464,28 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
         "folder_title": "TINY FIRST MOMENTS",
-        "total_in_drive": 23,
-        "posted_count": 22,
-        "remaining_unposted": 1,
+        "total_in_drive": 0,
+        "posted_count": 0,
+        "remaining_unposted": 0,
         "videos_per_day": 2,
-        "days_buffer": 0.5,
-        "stock_status": "low_stock",
-        "stock_label": "LOW STOCK (1 videos left)",
-        "unposted_videos": [
-          "The moment this baby hears her parent's voice for the first time  #wholesome #emotional"
-        ]
+        "days_buffer": 0.0,
+        "stock_status": "depleted",
+        "stock_label": "EMPTY (0 videos left!)",
+        "unposted_videos": []
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
-        "stock_status": "low_stock",
-        "remaining_unposted": 1,
-        "total_available": 23,
-        "days_buffer": 0.5,
-        "alert_message": "Only 1 unposted videos remaining in Google Drive (~0.5 days left). Add more videos soon."
+        "stock_status": "depleted",
+        "remaining_unposted": 0,
+        "total_available": 0,
+        "days_buffer": 0.0,
+        "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
       },
       "is_monetized": false,
       "monetized_date": null,
       "enabled": true,
-      "status": "active",
+      "status": "idle",
       "idle_since": null,
       "days_idle": null,
       "is_idle_expired": false,
@@ -2176,7 +2174,8 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Oct 05, 2026",
-      "overall_status": "error"
+      "overall_status": "idle",
+      "idle_reason": "inventory_depleted"
     },
     {
       "channel_id": "channel_4",
@@ -2231,7 +2230,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11969174,
-      "last_run_date": "2026-12-13 18:29:49",
+      "last_run_date": "2026-12-13 19:00:15",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -3671,7 +3670,7 @@
       "total_uploaded": 89,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1120996,
+      "total_views": 1121119,
       "last_run_date": "2026-12-13 18:33:10",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: tcz1OaxVGlg",
@@ -3821,7 +3820,7 @@
           "youtube_id": "tcz1OaxVGlg",
           "status": "uploaded",
           "upload_date": "2026-12-13",
-          "view_count": 3,
+          "view_count": 4,
           "title": "How Mimic Octopuses Shapeshift #Shorts #Science #Facts",
           "created_at": "2026-12-13 18:33:10",
           "rowid": 89
@@ -4021,7 +4020,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 471321,
+          "view_count": 471443,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4343,20 +4342,19 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
         "folder_title": "BUNNY PLANET",
-        "total_in_drive": 60,
-        "posted_count": 53,
-        "remaining_unposted": 7,
+        "total_in_drive": 41,
+        "posted_count": 35,
+        "remaining_unposted": 6,
         "videos_per_day": 1,
-        "days_buffer": 7.0,
+        "days_buffer": 6.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (7 videos ready)",
+        "stock_label": "HEALTHY (6 videos ready)",
         "unposted_videos": [
           "Sleepiest Flop Ever",
           "Popcorn Bunny",
           "Boop The Nose",
           "Blueberry Zoom",
           "Daisy Chain Dance",
-          "Corn Crunch",
           "Blanket Burrito"
         ]
       },
@@ -4364,9 +4362,9 @@
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
         "stock_status": "healthy",
-        "remaining_unposted": 7,
-        "total_available": 52,
-        "days_buffer": 7.0,
+        "remaining_unposted": 6,
+        "total_available": 41,
+        "days_buffer": 6.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -4397,7 +4395,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26380704,
-      "last_run_date": "2026-12-13 18:34:20",
+      "last_run_date": "2026-12-13 19:04:57",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -5104,7 +5102,7 @@
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56553981,
-      "last_run_date": "2026-12-13 18:35:35",
+      "last_run_date": "2026-12-13 19:06:17",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5835,7 +5833,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 286023,
-      "last_run_date": "2026-12-13 18:35:37",
+      "last_run_date": "2026-12-13 19:06:19",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -6156,7 +6154,7 @@
       "source_title": "VEHICLE TRANSFORMATION VIDEOS",
       "youtube_handle": "@CyberMorphRides",
       "youtube_channel_url": "https://www.youtube.com/@CyberMorphRides",
-      "subscribers_count": 1290,
+      "subscribers_count": 0,
       "published_videos_count": 15,
       "live_youtube_views": 0,
       "owner_email": "maridajolies@gmail.com",
@@ -6213,7 +6211,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-13 18:36:05",
+      "last_run_date": "2026-12-13 19:06:48",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6532,7 +6530,8 @@
       "days_linked": 28,
       "is_underperforming": true,
       "underperforming_reasons": [
-        "Views: 11 (Target: 10,000+)"
+        "Views: 11 (Target: 10,000+)",
+        "Subscribers: 0 (Target: 10+)"
       ],
       "has_db": true,
       "linked_date": "Nov 16, 2026",
@@ -6546,7 +6545,7 @@
       "source_title": "Step By Fix - All Videos",
       "youtube_handle": "@StepByFix",
       "youtube_channel_url": "https://www.youtube.com/@StepByFix",
-      "subscribers_count": 26,
+      "subscribers_count": 0,
       "published_videos_count": 9,
       "live_youtube_views": 0,
       "owner_email": "johnsamuelry@gmail.com",
@@ -6599,15 +6598,15 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "no_content",
+      "slot1_today": "failed",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 0,
-      "total_pending_retry": 0,
+      "total_pending_retry": 1,
       "total_views": 0,
-      "last_run_date": "2026-12-13 18:36:12",
-      "last_run_status": "no_content",
-      "last_run_message": "No unposted videos found for channel source channel_23.",
+      "last_run_date": "2026-12-13 19:07:14",
+      "last_run_status": "failed",
+      "last_run_message": "Failed to download any unposted candidate videos for slot 1.",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-04",
@@ -6684,7 +6683,7 @@
         {
           "date": "2026-12-13",
           "short_date": "Dec 13",
-          "slot1": "no_content",
+          "slot1": "failed",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6749,6 +6748,16 @@
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh",
+          "youtube_id": null,
+          "status": "pending_retry",
+          "upload_date": "2026-12-13",
+          "view_count": 0,
+          "title": "Step By Fix All Videos",
+          "created_at": "2026-12-13 19:07:14",
+          "rowid": 10
+        },
         {
           "tiktok_id": "1bOjuFso5LmBdr3BZTYhX7kekOGZyWsXf",
           "youtube_id": "yXaN3jyEn1Y",
@@ -6840,15 +6849,28 @@
           "rowid": 1
         }
       ],
-      "pending_retry_items": [],
+      "pending_retry_items": [
+        {
+          "tiktok_id": "1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh",
+          "youtube_id": null,
+          "status": "pending_retry",
+          "upload_date": "2026-12-13",
+          "view_count": 0,
+          "title": "Step By Fix All Videos",
+          "retry_count": 1,
+          "next_retry_date": "2026-12-14",
+          "created_at": "2026-12-13 19:07:14"
+        }
+      ],
       "days_linked": 24,
       "is_underperforming": true,
       "underperforming_reasons": [
-        "Views: 0 (Target: 10,000+)"
+        "Views: 0 (Target: 10,000+)",
+        "Subscribers: 0 (Target: 10+)"
       ],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_24",
@@ -6903,7 +6925,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 756874,
-      "last_run_date": "2026-12-13 18:36:18",
+      "last_run_date": "2026-12-13 19:07:15",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -7159,11 +7181,11 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-13 19:02:22 UTC",
+    "timestamp": "2026-12-13 19:28:13 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
-    "action_required_count": 7,
+    "action_required_count": 8,
     "channels": [
       {
         "channel_id": "channel_1",
@@ -7216,7 +7238,7 @@
           "source_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 33,
+          "total_available": 23,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7227,7 +7249,7 @@
         "profile_code": "CH3",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "monitoring",
+        "status": "action_required",
         "token_status": "valid",
         "last_upload_date": "2026-11-20",
         "uploads_today": 0,
@@ -7235,18 +7257,18 @@
         "missed_posting": true,
         "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
         "auto_heal_log": null,
-        "user_action_needed": false,
-        "action_title": null,
-        "action_description": null,
-        "action_button_type": null,
+        "user_action_needed": true,
+        "action_title": "Content Depleted: Quote 4 Quotes",
+        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
+        "action_button_type": "update_source",
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
-          "stock_status": "low_stock",
-          "remaining_unposted": 1,
-          "total_available": 23,
-          "days_buffer": 0.5,
-          "alert_message": "Only 1 unposted videos remaining in Google Drive (~0.5 days left). Add more videos soon."
+          "stock_status": "depleted",
+          "remaining_unposted": 0,
+          "total_available": 0,
+          "days_buffer": 0.0,
+          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
       },
       {
@@ -7355,9 +7377,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
           "stock_status": "healthy",
-          "remaining_unposted": 7,
-          "total_available": 52,
-          "days_buffer": 7.0,
+          "remaining_unposted": 6,
+          "total_available": 41,
+          "days_buffer": 6.0,
           "alert_message": null
         }
       },
@@ -7554,7 +7576,35 @@
           "source_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 33,
+          "total_available": 23,
+          "days_buffer": 0.0,
+          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+        }
+      },
+      {
+        "channel_id": "channel_3",
+        "name": "Quote 4 Quotes",
+        "profile_code": "CH3",
+        "source_type": "gdrive",
+        "source_target": "N/A",
+        "status": "action_required",
+        "token_status": "valid",
+        "last_upload_date": "2026-11-20",
+        "uploads_today": 0,
+        "uploads_yesterday": 0,
+        "missed_posting": true,
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
+        "user_action_needed": true,
+        "action_title": "Content Depleted: Quote 4 Quotes",
+        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
+        "action_button_type": "update_source",
+        "content_inventory": {
+          "source_type": "gdrive",
+          "source_url": "https://drive.google.com/drive/folders/13KgCZIXZslBupVqzT7CScy26397Wdb7j",
+          "stock_status": "depleted",
+          "remaining_unposted": 0,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
