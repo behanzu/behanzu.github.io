@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-13 18:34:31 UTC",
+    "timestamp_utc": "2026-12-13 18:58:09 UTC",
     "total_channels": 13,
-    "active_channels": 6,
-    "disabled_channels": 6,
-    "idle_channels": 6,
-    "today_completed_channels": 2,
+    "active_channels": 7,
+    "disabled_channels": 5,
+    "idle_channels": 5,
+    "today_completed_channels": 3,
     "token_warnings": 0,
-    "error_channels": 1,
-    "health_rate_percent": 83.3,
-    "total_uploaded_videos": 1018,
-    "total_views_tracked": 211106012,
-    "total_subscribers": 139408,
+    "error_channels": 2,
+    "health_rate_percent": 71.4,
+    "total_uploaded_videos": 1019,
+    "total_views_tracked": 211106181,
+    "total_subscribers": 98718,
     "total_pending_retries": 2,
-    "underperforming_channels": 2,
+    "underperforming_channels": 3,
     "content_depleted_channels": 0,
-    "content_low_channels": 1,
-    "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-13 18:36:20 UTC"
+    "content_low_channels": 2,
+    "content_alerts_count": 2,
+    "gh_pages_synced_at": "2026-12-13 18:59:30 UTC"
   },
   "channels": [
     {
@@ -3600,7 +3600,7 @@
       "youtube_handle": "@curiotomy",
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3170,
-      "published_videos_count": 82,
+      "published_videos_count": 83,
       "live_youtube_views": 1117707,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
@@ -3611,14 +3611,13 @@
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
         "total_in_drive": 73,
-        "posted_count": 50,
-        "remaining_unposted": 23,
+        "posted_count": 51,
+        "remaining_unposted": 22,
         "videos_per_day": 1,
-        "days_buffer": 23.0,
+        "days_buffer": 22.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (23 videos ready)",
+        "stock_label": "HEALTHY (22 videos ready)",
         "unposted_videos": [
-          "How Mimic Octopuses Shapeshift",
           "How Owls Fly In Silence",
           "How Pistol Shrimp Create Sun Temperatures",
           "How Pit Vipers See In Infrared",
@@ -3632,16 +3631,17 @@
           "Why Do You Get Butterflies In Your Stomach",
           "Why Do You Get Goosebumps",
           "Why Farmers Girdle Fruit Trees",
-          "Why Female Praying Mantises Eat Males"
+          "Why Female Praying Mantises Eat Males",
+          "Why Honeybees Die After Stinging You"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 23,
+        "remaining_unposted": 22,
         "total_available": 73,
-        "days_buffer": 23.0,
+        "days_buffer": 22.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -3666,15 +3666,15 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 88,
+      "total_uploaded": 89,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1120794,
-      "last_run_date": "2026-12-11 09:54:53",
+      "total_views": 1120959,
+      "last_run_date": "2026-12-13 18:33:10",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: tGKrpqJZdaY",
+      "last_run_message": "Uploaded YouTube ID: tcz1OaxVGlg",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-04",
@@ -3751,9 +3751,9 @@
         {
           "date": "2026-12-13",
           "short_date": "Dec 13",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -3811,11 +3811,21 @@
           "short_date": "Dec 13",
           "day_name": "Sun",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "1Lf83nEOIm9RpGmF9zNj-XbFiP8avp5WT",
+          "youtube_id": "tcz1OaxVGlg",
+          "status": "uploaded",
+          "upload_date": "2026-12-13",
+          "view_count": 2,
+          "title": "How Mimic Octopuses Shapeshift #Shorts #Science #Facts",
+          "created_at": "2026-12-13 18:33:10",
+          "rowid": 89
+        },
         {
           "tiktok_id": "1Jsxy6_dUL_UAli-Y0YrhEEah89cMMGf_",
           "youtube_id": "tGKrpqJZdaY",
@@ -4011,7 +4021,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 471122,
+          "view_count": 471285,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4305,16 +4315,6 @@
           "title": "How Fog Harvesting Works #Shorts #Science #Facts",
           "created_at": "2026-10-15 13:28:59",
           "rowid": 40
-        },
-        {
-          "tiktok_id": "yt_MUZemP7W0CQ",
-          "youtube_id": "MUZemP7W0CQ",
-          "status": "uploaded",
-          "upload_date": "2026-10-14",
-          "view_count": 1204,
-          "title": "How Emerald Jewel Wasps Control Cockroaches #Shorts #Science #Facts",
-          "created_at": "2026-10-14 03:18:24",
-          "rowid": 39
         }
       ],
       "pending_retry_items": [],
@@ -4323,7 +4323,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 17, 2026",
-      "overall_status": "active"
+      "overall_status": "completed_today"
     },
     {
       "channel_id": "channel_15",
@@ -4391,13 +4391,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 131,
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26380704,
-      "last_run_date": "2026-12-11 19:25:52",
+      "last_run_date": "2026-12-13 18:34:20",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4476,7 +4476,7 @@
         {
           "date": "2026-12-13",
           "short_date": "Dec 13",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5057,7 +5057,7 @@
       "source_title": "Facebook Profile 61595022507585 (Baby Viral)",
       "youtube_handle": "@KhizriWays",
       "youtube_channel_url": "https://www.youtube.com/@KhizriWays",
-      "subscribers_count": 39400,
+      "subscribers_count": 0,
       "published_videos_count": 0,
       "live_youtube_views": 0,
       "owner_email": "khizriways@gmail.com",
@@ -5098,13 +5098,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
-      "slot2_today": "not_run",
+      "slot1_today": "failed",
+      "slot2_today": "failed",
       "total_uploaded": 79,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56553981,
-      "last_run_date": "2026-12-11 19:27:00",
+      "last_run_date": "2026-12-13 18:35:35",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5183,8 +5183,8 @@
         {
           "date": "2026-12-13",
           "short_date": "Dec 13",
-          "slot1": "not_run",
-          "slot2": "not_run",
+          "slot1": "failed",
+          "slot2": "failed",
           "uploads_count": 0,
           "views_gained": 0
         }
@@ -5763,11 +5763,13 @@
         }
       ],
       "days_linked": 31,
-      "is_underperforming": false,
-      "underperforming_reasons": [],
+      "is_underperforming": true,
+      "underperforming_reasons": [
+        "Subscribers: 0 (Target: 10+)"
+      ],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_21",
@@ -5827,13 +5829,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 286023,
-      "last_run_date": "2026-12-11 19:27:33",
+      "total_views": 286028,
+      "last_run_date": "2026-12-13 18:35:37",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -5912,7 +5914,7 @@
         {
           "date": "2026-12-13",
           "short_date": "Dec 13",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5992,7 +5994,7 @@
           "youtube_id": "Ebu17_GNFxo",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 16463,
+          "view_count": 16468,
           "title": "The Last Doorbell is FROZEN 😱❄️",
           "created_at": "2026-12-03 14:22:14",
           "rowid": 15
@@ -6154,7 +6156,7 @@
       "source_title": "VEHICLE TRANSFORMATION VIDEOS",
       "youtube_handle": "@CyberMorphRides",
       "youtube_channel_url": "https://www.youtube.com/@CyberMorphRides",
-      "subscribers_count": 1290,
+      "subscribers_count": 0,
       "published_videos_count": 15,
       "live_youtube_views": 0,
       "owner_email": "maridajolies@gmail.com",
@@ -6205,13 +6207,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-11 19:28:01",
+      "last_run_date": "2026-12-13 18:36:05",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6290,7 +6292,7 @@
         {
           "date": "2026-12-13",
           "short_date": "Dec 13",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6530,7 +6532,8 @@
       "days_linked": 27,
       "is_underperforming": true,
       "underperforming_reasons": [
-        "Views: 11 (Target: 10,000+)"
+        "Views: 11 (Target: 10,000+)",
+        "Subscribers: 0 (Target: 10+)"
       ],
       "has_db": true,
       "linked_date": "Nov 16, 2026",
@@ -6555,28 +6558,30 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "folder_title": "Step By Fix - All Videos",
-        "total_in_drive": 3,
-        "posted_count": 3,
-        "remaining_unposted": 0,
+        "total_in_drive": 1,
+        "posted_count": 0,
+        "remaining_unposted": 1,
         "videos_per_day": 1,
-        "days_buffer": 0.0,
-        "stock_status": "depleted",
-        "stock_label": "EMPTY (0 videos left!)",
-        "unposted_videos": []
+        "days_buffer": 1.0,
+        "stock_status": "low_stock",
+        "stock_label": "LOW STOCK (1 videos left)",
+        "unposted_videos": [
+          "Step By Fix All Videos"
+        ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
-        "stock_status": "depleted",
-        "remaining_unposted": 0,
-        "total_available": 3,
-        "days_buffer": 0.0,
-        "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+        "stock_status": "low_stock",
+        "remaining_unposted": 1,
+        "total_available": 1,
+        "days_buffer": 1.0,
+        "alert_message": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon."
       },
       "is_monetized": false,
       "monetized_date": null,
       "enabled": true,
-      "status": "idle",
+      "status": "active",
       "idle_since": null,
       "days_idle": null,
       "is_idle_expired": false,
@@ -6595,13 +6600,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-11 19:28:08",
+      "last_run_date": "2026-12-13 18:36:12",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6680,7 +6685,7 @@
         {
           "date": "2026-12-13",
           "short_date": "Dec 13",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6845,8 +6850,7 @@
       ],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
-      "overall_status": "idle",
-      "idle_reason": "inventory_depleted"
+      "overall_status": "active"
     },
     {
       "channel_id": "channel_24",
@@ -6895,13 +6899,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 756874,
-      "last_run_date": "2026-12-11 19:28:14",
+      "total_views": 756873,
+      "last_run_date": "2026-12-13 18:36:18",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -6980,7 +6984,7 @@
         {
           "date": "2026-12-13",
           "short_date": "Dec 13",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -7060,7 +7064,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 669208,
+          "view_count": 669207,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7157,7 +7161,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-13 18:34:31 UTC",
+    "timestamp": "2026-12-13 18:58:09 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
@@ -7214,7 +7218,7 @@
           "source_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 42,
+          "total_available": 33,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7486,17 +7490,17 @@
         "error_detail": "Auto-refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
         "auto_heal_log": null,
         "user_action_needed": true,
-        "action_title": "Content Depleted: Step By Fix",
-        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
-        "action_button_type": "update_source",
+        "action_title": "Re-Authorize Step By Fix",
+        "action_description": "Google OAuth token expired or revoked. Click to re-authorize with 1-click Google Sign-in.",
+        "action_button_type": "reauth",
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 3,
-          "days_buffer": 0.0,
-          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+          "stock_status": "low_stock",
+          "remaining_unposted": 1,
+          "total_available": 1,
+          "days_buffer": 1.0,
+          "alert_message": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon."
         }
       },
       {
@@ -7552,7 +7556,7 @@
           "source_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 42,
+          "total_available": 33,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7684,17 +7688,17 @@
         "error_detail": "Auto-refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
         "auto_heal_log": null,
         "user_action_needed": true,
-        "action_title": "Content Depleted: Step By Fix",
-        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
-        "action_button_type": "update_source",
+        "action_title": "Re-Authorize Step By Fix",
+        "action_description": "Google OAuth token expired or revoked. Click to re-authorize with 1-click Google Sign-in.",
+        "action_button_type": "reauth",
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 3,
-          "days_buffer": 0.0,
-          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+          "stock_status": "low_stock",
+          "remaining_unposted": 1,
+          "total_available": 1,
+          "days_buffer": 1.0,
+          "alert_message": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon."
         }
       },
       {
