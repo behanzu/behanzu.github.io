@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-13 18:58:09 UTC",
+    "timestamp_utc": "2026-12-13 19:02:22 UTC",
     "total_channels": 13,
     "active_channels": 7,
     "disabled_channels": 5,
@@ -10,14 +10,14 @@
     "error_channels": 2,
     "health_rate_percent": 71.4,
     "total_uploaded_videos": 1019,
-    "total_views_tracked": 211106181,
-    "total_subscribers": 98718,
+    "total_views_tracked": 211106214,
+    "total_subscribers": 100034,
     "total_pending_retries": 2,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 2,
     "content_alerts_count": 2,
-    "gh_pages_synced_at": "2026-12-13 19:00:53 UTC"
+    "gh_pages_synced_at": "2026-12-13 19:04:59 UTC"
   },
   "channels": [
     {
@@ -720,7 +720,7 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 41,
+      "days_linked": 42,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -745,8 +745,8 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
         "folder_title": "COMPILED REELS",
-        "total_in_drive": 42,
-        "posted_count": 42,
+        "total_in_drive": 33,
+        "posted_count": 33,
         "remaining_unposted": 0,
         "videos_per_day": 2,
         "days_buffer": 0.0,
@@ -759,7 +759,7 @@
         "source_url": "https://drive.google.com/drive/folders/1uW42hgYLfWOdEUkMyFuVCUVSIID0OUJT",
         "stock_status": "depleted",
         "remaining_unposted": 0,
-        "total_available": 42,
+        "total_available": 33,
         "days_buffer": 0.0,
         "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
       },
@@ -792,7 +792,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 105862139,
-      "last_run_date": "2026-12-13 18:29:03",
+      "last_run_date": "2026-12-13 18:59:42",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1438,7 +1438,7 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 103,
+      "days_linked": 104,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -1513,7 +1513,7 @@
       "total_failed": 1,
       "total_pending_retry": 1,
       "total_views": 3181278,
-      "last_run_date": "2026-12-13 18:29:40",
+      "last_run_date": "2026-12-13 19:00:07",
       "last_run_status": "failed",
       "last_run_message": "Failed to download any unposted candidate videos for slot 2.",
       "daily_sheet_10_days": [
@@ -2171,7 +2171,7 @@
           "created_at": "2026-12-03 14:02:03"
         }
       ],
-      "days_linked": 69,
+      "days_linked": 70,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -2877,7 +2877,7 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 102,
+      "days_linked": 103,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -3585,7 +3585,7 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 102,
+      "days_linked": 103,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -3671,7 +3671,7 @@
       "total_uploaded": 89,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1120959,
+      "total_views": 1120996,
       "last_run_date": "2026-12-13 18:33:10",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: tcz1OaxVGlg",
@@ -3821,7 +3821,7 @@
           "youtube_id": "tcz1OaxVGlg",
           "status": "uploaded",
           "upload_date": "2026-12-13",
-          "view_count": 2,
+          "view_count": 3,
           "title": "How Mimic Octopuses Shapeshift #Shorts #Science #Facts",
           "created_at": "2026-12-13 18:33:10",
           "rowid": 89
@@ -4021,7 +4021,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 471285,
+          "view_count": 471321,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4318,7 +4318,7 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 87,
+      "days_linked": 88,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -4365,7 +4365,7 @@
         "source_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
         "stock_status": "healthy",
         "remaining_unposted": 7,
-        "total_available": 60,
+        "total_available": 52,
         "days_buffer": 7.0,
         "alert_message": null
       },
@@ -5043,7 +5043,7 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 87,
+      "days_linked": 88,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -5762,7 +5762,7 @@
           "created_at": "2026-12-09 17:14:23"
         }
       ],
-      "days_linked": 31,
+      "days_linked": 32,
       "is_underperforming": true,
       "underperforming_reasons": [
         "Subscribers: 0 (Target: 10+)"
@@ -5834,7 +5834,7 @@
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 286028,
+      "total_views": 286023,
       "last_run_date": "2026-12-13 18:35:37",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
@@ -5994,7 +5994,7 @@
           "youtube_id": "Ebu17_GNFxo",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 16468,
+          "view_count": 16463,
           "title": "The Last Doorbell is FROZEN 😱❄️",
           "created_at": "2026-12-03 14:22:14",
           "rowid": 15
@@ -6141,7 +6141,7 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 29,
+      "days_linked": 30,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -6156,7 +6156,7 @@
       "source_title": "VEHICLE TRANSFORMATION VIDEOS",
       "youtube_handle": "@CyberMorphRides",
       "youtube_channel_url": "https://www.youtube.com/@CyberMorphRides",
-      "subscribers_count": 0,
+      "subscribers_count": 1290,
       "published_videos_count": 15,
       "live_youtube_views": 0,
       "owner_email": "maridajolies@gmail.com",
@@ -6529,11 +6529,10 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 27,
+      "days_linked": 28,
       "is_underperforming": true,
       "underperforming_reasons": [
-        "Views: 11 (Target: 10,000+)",
-        "Subscribers: 0 (Target: 10+)"
+        "Views: 11 (Target: 10,000+)"
       ],
       "has_db": true,
       "linked_date": "Nov 16, 2026",
@@ -6547,7 +6546,7 @@
       "source_title": "Step By Fix - All Videos",
       "youtube_handle": "@StepByFix",
       "youtube_channel_url": "https://www.youtube.com/@StepByFix",
-      "subscribers_count": 0,
+      "subscribers_count": 26,
       "published_videos_count": 9,
       "live_youtube_views": 0,
       "owner_email": "johnsamuelry@gmail.com",
@@ -6842,11 +6841,10 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 23,
+      "days_linked": 24,
       "is_underperforming": true,
       "underperforming_reasons": [
-        "Views: 0 (Target: 10,000+)",
-        "Subscribers: 0 (Target: 10+)"
+        "Views: 0 (Target: 10,000+)"
       ],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
@@ -6904,7 +6902,7 @@
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 756873,
+      "total_views": 756874,
       "last_run_date": "2026-12-13 18:36:18",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
@@ -7064,7 +7062,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 669207,
+          "view_count": 669208,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7151,7 +7149,7 @@
         }
       ],
       "pending_retry_items": [],
-      "days_linked": 23,
+      "days_linked": 24,
       "is_underperforming": false,
       "underperforming_reasons": [],
       "has_db": true,
@@ -7161,7 +7159,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-13 18:58:09 UTC",
+    "timestamp": "2026-12-13 19:02:22 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
@@ -7358,7 +7356,7 @@
           "source_url": "https://drive.google.com/drive/folders/1CiQ5dV-8F-Kwk6l6iQ_xYDgfQ57dHY_K",
           "stock_status": "healthy",
           "remaining_unposted": 7,
-          "total_available": 60,
+          "total_available": 52,
           "days_buffer": 7.0,
           "alert_message": null
         }
