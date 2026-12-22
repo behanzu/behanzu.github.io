@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-22 09:06:28 UTC",
+    "timestamp_utc": "2026-12-22 10:53:17 UTC",
     "total_channels": 13,
     "active_channels": 6,
     "disabled_channels": 6,
     "idle_channels": 6,
-    "today_completed_channels": 0,
+    "today_completed_channels": 1,
     "token_warnings": 0,
-    "error_channels": 0,
-    "health_rate_percent": 100.0,
-    "total_uploaded_videos": 1039,
-    "total_views_tracked": 211782642,
+    "error_channels": 2,
+    "health_rate_percent": 66.7,
+    "total_uploaded_videos": 1043,
+    "total_views_tracked": 211783097,
     "total_subscribers": 99028,
     "total_pending_retries": 3,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 1,
     "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-22 10:48:23 UTC"
+    "gh_pages_synced_at": "2026-12-22 11:00:11 UTC"
   },
   "channels": [
     {
@@ -28,7 +28,7 @@
       "youtube_handle": "@meelyansnmyhands",
       "youtube_channel_url": "https://www.youtube.com/@meelyansnmyhands",
       "subscribers_count": 2690,
-      "published_videos_count": 86,
+      "published_videos_count": 87,
       "live_youtube_views": 4957536,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Apr 07, 2026",
@@ -62,21 +62,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:07 UTC",
+        "expires_at": "2026-12-22 11:45:03 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 148,
+      "total_uploaded": 149,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 4957536,
-      "last_run_date": "2026-12-18 18:51:29",
+      "last_run_date": "2026-12-22 09:03:15",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: IX6XIRbRqgU",
+      "last_run_message": "Uploaded YouTube ID: g40GdXyTWgA",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-13",
@@ -153,9 +153,9 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -213,11 +213,21 @@
           "short_date": "Dec 22",
           "day_name": "Tue",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "jyOYZh_ls1Q",
+          "youtube_id": "g40GdXyTWgA",
+          "status": "uploaded",
+          "upload_date": "2026-12-22",
+          "view_count": 0,
+          "title": "The Ginger Cat Has the Coziest Daily Routine Birdwatching, Snacks & Sweet Dreams! 😺❤️ #catreels #fyp",
+          "created_at": "2026-12-22 09:03:15",
+          "rowid": 150
+        },
         {
           "tiktok_id": "kiFAPCsgrJs",
           "youtube_id": "IX6XIRbRqgU",
@@ -707,16 +717,6 @@
           "title": "POV: Baby just found the SECRET controller to control his big brother 😭🎮 This is the funniest",
           "created_at": "2026-10-27 05:15:09",
           "rowid": 101
-        },
-        {
-          "tiktok_id": "yt_MPXuyVvEQSM",
-          "youtube_id": "MPXuyVvEQSM",
-          "status": "uploaded",
-          "upload_date": "2026-10-25",
-          "view_count": 427,
-          "title": "POV: The cat just clocked in for chore duty 😭🐱 Bro grabbed the broom like rent was due. Hire",
-          "created_at": "2026-10-25 05:36:48",
-          "rowid": 100
         }
       ],
       "pending_retry_items": [],
@@ -780,19 +780,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:07 UTC",
+        "expires_at": "2026-12-22 11:45:02 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 157,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106423397,
-      "last_run_date": "2026-12-18 18:51:55",
+      "last_run_date": "2026-12-22 10:45:09",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -871,7 +871,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -1021,7 +1021,7 @@
           "youtube_id": "eDbLy0ic0sw",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 14960,
+          "view_count": 14961,
           "title": "Spicy Desi Food Compilation 🍲🌶️ | ASMR Cooking #desifood #spicyfood #asmrfood",
           "created_at": "2026-11-20 05:21:53",
           "rowid": 156
@@ -1041,7 +1041,7 @@
           "youtube_id": "vOV1PuDEbgc",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 12942,
+          "view_count": 12943,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-19 16:48:14",
           "rowid": 154
@@ -1131,7 +1131,7 @@
           "youtube_id": "10V6KDjPqgg",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 5785,
+          "view_count": 5787,
           "title": "Rich & Creamy Clam Chowder & Easy Homemade Chili | Cozy Comfort Food ASMR 🥣🍲 #clamchowder",
           "created_at": "2026-11-16 04:53:53",
           "rowid": 145
@@ -1141,7 +1141,7 @@
           "youtube_id": "yiT4o7PEiMA",
           "status": "uploaded",
           "upload_date": "2026-11-15",
-          "view_count": 3785,
+          "view_count": 3786,
           "title": "Oreo Milkshake & Iced Matcha Latte | Refreshing Drinks ASMR 🥤🍵 #oreomilkshake #matchalatte",
           "created_at": "2026-11-15 15:43:40",
           "rowid": 144
@@ -1231,7 +1231,7 @@
           "youtube_id": "msG8JF1x-Bs",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 4147,
+          "view_count": 4148,
           "title": "Juicy Chicken Skewers, Soya Balls, Okra Fry & Tomato Garlic Chutney | Desi ASMR 🍢🌶️ #desifood",
           "created_at": "2026-11-12 06:24:32",
           "rowid": 135
@@ -1311,7 +1311,7 @@
           "youtube_id": "aftCjrT1p7o",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 44658,
+          "view_count": 44659,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-10 02:57:24",
           "rowid": 127
@@ -1321,7 +1321,7 @@
           "youtube_id": "kA0bxkGCh-Q",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 6556,
+          "view_count": 6557,
           "title": "The sweetest little surprise! 🥹💛 This toddler thought he was giving a kiss to a golden statue 😂❤️",
           "created_at": "2026-11-09 09:42:42",
           "rowid": 126
@@ -1331,7 +1331,7 @@
           "youtube_id": "_9rJZmeCBns",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 9713,
+          "view_count": 9717,
           "title": "Cyber Bike Becomes Jet Ski & Drops Into Sydney Harbour 😱🌊",
           "created_at": "2026-11-09 03:59:55",
           "rowid": 125
@@ -1341,7 +1341,7 @@
           "youtube_id": "25QmRz8IqSg",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 4453,
+          "view_count": 4463,
           "title": "Crispy Homemade Churros & Creamy Tapioca Pudding | Satisfying Dessert ASMR 🍫🍮 #churros #dessert",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 124
@@ -1351,7 +1351,7 @@
           "youtube_id": "9OBFDPFb98k",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 38207,
+          "view_count": 38246,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 123
@@ -1361,7 +1361,7 @@
           "youtube_id": "25Qhvx-GJtU",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 4417,
+          "view_count": 4432,
           "title": "Fettuccine Alfredo, Beef Stroganoff & Baked Feta Pasta | Creamy Pasta ASMR 🍝 #pasta #alfredo",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 122
@@ -1371,7 +1371,7 @@
           "youtube_id": "rIhJNpS0Xlg",
           "status": "uploaded",
           "upload_date": "2026-11-07",
-          "view_count": 8478,
+          "view_count": 8489,
           "title": "Newbron baby expressions🥰🥰 #baby",
           "created_at": "2026-11-07 05:36:24",
           "rowid": 121
@@ -1381,7 +1381,7 @@
           "youtube_id": "BVKNlS1PiCU",
           "status": "uploaded",
           "upload_date": "2026-11-07",
-          "view_count": 4019,
+          "view_count": 4023,
           "title": "Crispy Golden Homemade Churros 🍫 #churros #asmrfood #dessert #recipe #sweettooth",
           "created_at": "2026-11-07 05:36:24",
           "rowid": 120
@@ -1391,7 +1391,7 @@
           "youtube_id": "2orFJfDTnWI",
           "status": "uploaded",
           "upload_date": "2026-11-06",
-          "view_count": 5350,
+          "view_count": 5363,
           "title": "Crispy Golden Churros Dipped in Rich Chocolate 🍫 #churros #dessert #asmrfood #recipe",
           "created_at": "2026-11-06 05:32:42",
           "rowid": 119
@@ -1401,7 +1401,7 @@
           "youtube_id": "YyP6i5pdBVQ",
           "status": "uploaded",
           "upload_date": "2026-11-05",
-          "view_count": 13447,
+          "view_count": 13465,
           "title": "Found a sleepy little panda napping in the crib and then he woke up #cutebaby #babycostume",
           "created_at": "2026-11-05 16:50:45",
           "rowid": 118
@@ -1499,21 +1499,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:07 UTC",
+        "expires_at": "2026-12-22 11:45:04 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "failed",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 103,
       "total_failed": 1,
       "total_pending_retry": 1,
       "total_views": 3181703,
-      "last_run_date": "2026-12-22 09:04:10",
-      "last_run_status": "failed",
-      "last_run_message": "Failed to download any unposted candidate videos for slot 1.",
+      "last_run_date": "2026-12-22 10:45:42",
+      "last_run_status": "no_content",
+      "last_run_message": "No unposted videos found for channel source channel_3.",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-13",
@@ -1590,7 +1590,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "failed",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -2040,7 +2040,7 @@
           "youtube_id": "ao0cYkxgsVQ",
           "status": "uploaded",
           "upload_date": "2026-10-17",
-          "view_count": 734,
+          "view_count": 736,
           "title": "Homemade Rainbow Fruit Popsicles 🌈 #popsicles #rainbowfood #dessert #summerrecipes #foodart",
           "created_at": "2026-10-17 02:23:03",
           "rowid": 68
@@ -2218,19 +2218,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:07 UTC",
+        "expires_at": "2026-12-22 11:45:03 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 71,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11971817,
-      "last_run_date": "2026-12-18 18:53:29",
+      "last_run_date": "2026-12-22 10:46:03",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2309,7 +2309,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -2679,7 +2679,7 @@
           "youtube_id": "gTTiHywq9ig",
           "status": "uploaded",
           "upload_date": "2026-10-07",
-          "view_count": 16670,
+          "view_count": 16671,
           "title": "Jojo's Makes Zero Sense. And It's Hilarious #jojo #jojosbizzareadventure #stand",
           "created_at": "2026-10-07 05:36:21",
           "rowid": 41
@@ -2689,7 +2689,7 @@
           "youtube_id": "IT1iOEPkPx4",
           "status": "uploaded",
           "upload_date": "2026-10-06",
-          "view_count": 6880,
+          "view_count": 6883,
           "title": "Can You Spot The Real Baby Hidden Among The Fluffy Teddy Bears? 🧸 #cutebaby #viral",
           "created_at": "2026-10-06 08:25:49",
           "rowid": 40
@@ -2699,7 +2699,7 @@
           "youtube_id": "9dGtcnGrG6g",
           "status": "uploaded",
           "upload_date": "2026-10-05",
-          "view_count": 70403,
+          "view_count": 70407,
           "title": "The sweetest little avocado you will ever see taking a tiny nap #cutebaby #babycostume",
           "created_at": "2026-10-05 07:13:37",
           "rowid": 39
@@ -2709,7 +2709,7 @@
           "youtube_id": "UnRv-SaIpjU",
           "status": "uploaded",
           "upload_date": "2026-10-05",
-          "view_count": 4296,
+          "view_count": 4299,
           "title": "TikTok video",
           "created_at": "2026-10-05 05:03:08",
           "rowid": 38
@@ -2749,7 +2749,7 @@
           "youtube_id": "vK8vGd2O3_E",
           "status": "uploaded",
           "upload_date": "2026-09-30",
-          "view_count": 12904,
+          "view_count": 12905,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #BabyCare #FutureTech",
           "created_at": "2026-09-30 15:16:08",
           "rowid": 34
@@ -2769,7 +2769,7 @@
           "youtube_id": "LjQpO0qwDqs",
           "status": "uploaded",
           "upload_date": "2026-09-30",
-          "view_count": 5792,
+          "view_count": 5793,
           "title": "What Makes SBR's Outro so HORRIBLE #jojo #jojosbizarreadventure #fyp #gaming#jjba",
           "created_at": "2026-09-30 03:14:08",
           "rowid": 32
@@ -2789,7 +2789,7 @@
           "youtube_id": "1nR-IZmFoc8",
           "status": "uploaded",
           "upload_date": "2026-09-27",
-          "view_count": 11788,
+          "view_count": 11789,
           "title": "Two little cuties are playing house outdoors. My heart just melted. #adorablebaby",
           "created_at": "2026-09-27 09:58:46",
           "rowid": 30
@@ -2799,7 +2799,7 @@
           "youtube_id": "7LtxHZn95No",
           "status": "uploaded",
           "upload_date": "2026-09-27",
-          "view_count": 14900,
+          "view_count": 14918,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #Baby #SmartTech",
           "created_at": "2026-09-27 05:47:24",
           "rowid": 29
@@ -2809,7 +2809,7 @@
           "youtube_id": "LGn__s9Sv5k",
           "status": "uploaded",
           "upload_date": "2026-09-26",
-          "view_count": 13404,
+          "view_count": 13416,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-26 15:59:04",
           "rowid": 28
@@ -2819,7 +2819,7 @@
           "youtube_id": "fnlS7JeTxyA",
           "status": "uploaded",
           "upload_date": "2026-09-25",
-          "view_count": 2621397,
+          "view_count": 2621580,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-25 12:35:02",
           "rowid": 27
@@ -2829,7 +2829,7 @@
           "youtube_id": "4hxqAaHKXlg",
           "status": "uploaded",
           "upload_date": "2026-09-24",
-          "view_count": 48288,
+          "view_count": 48301,
           "title": "i am rich doll 😎",
           "created_at": "2026-09-24 12:00:13",
           "rowid": 26
@@ -2839,7 +2839,7 @@
           "youtube_id": "ZMg68rtsy8U",
           "status": "uploaded",
           "upload_date": "2026-09-23",
-          "view_count": 29848,
+          "view_count": 29854,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #SmartTech",
           "created_at": "2026-09-23 16:06:31",
           "rowid": 25
@@ -2849,7 +2849,7 @@
           "youtube_id": "GMnb5a5h-WE",
           "status": "uploaded",
           "upload_date": "2026-09-23",
-          "view_count": 22307,
+          "view_count": 22308,
           "title": "The Rise and FALL of Anime Abridging... #TheRiseand #Anime #Abridging #AnimeDoc #animeedit",
           "created_at": "2026-09-23 05:53:09",
           "rowid": 24
@@ -2869,7 +2869,7 @@
           "youtube_id": "i4r_X6ykv_4",
           "status": "uploaded",
           "upload_date": "2026-09-21",
-          "view_count": 31536,
+          "view_count": 31549,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #SmartTech",
           "created_at": "2026-09-21 17:34:14",
           "rowid": 22
@@ -2892,7 +2892,7 @@
       "youtube_handle": "@luvthuggaas",
       "youtube_channel_url": "https://www.youtube.com/@luvthuggaas",
       "subscribers_count": 488,
-      "published_videos_count": 119,
+      "published_videos_count": 120,
       "live_youtube_views": 770,
       "owner_email": "khadijaammar284@gmail.com",
       "channel_created_at": "Sep 01, 2026",
@@ -2926,21 +2926,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:07 UTC",
+        "expires_at": "2026-12-22 11:45:03 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 208,
+      "total_uploaded": 210,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 38735,
-      "last_run_date": "2026-12-18 18:56:23",
+      "total_views": 38729,
+      "last_run_date": "2026-12-22 09:05:49",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: LlUU0olfTBU",
+      "last_run_message": "Uploaded YouTube ID: LQW_pXDOblw",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-13",
@@ -3017,9 +3017,9 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 8,
+          "uploads_count": 10,
           "views_gained": 0
         }
       ],
@@ -3077,11 +3077,31 @@
           "short_date": "Dec 22",
           "day_name": "Tue",
           "is_today": true,
-          "uploads_count": 8,
+          "uploads_count": 10,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "7265919305898806571",
+          "youtube_id": "LQW_pXDOblw",
+          "status": "uploaded",
+          "upload_date": "2026-12-22",
+          "view_count": 0,
+          "title": "Dad catches fish in street and shows off to his neighbors 😂😂 #Shorts #Fishing #Viral",
+          "created_at": "2026-12-22 09:05:49",
+          "rowid": 210
+        },
+        {
+          "tiktok_id": "7281363566400212266",
+          "youtube_id": null,
+          "status": "uploaded",
+          "upload_date": "2026-12-22",
+          "view_count": 0,
+          "title": "How to safely and humanely prepare a Calamari to get breaded, fried, and snacked on 😋😋 #fishing #outdoors #interesting",
+          "created_at": "2026-12-22 09:05:35",
+          "rowid": 209
+        },
         {
           "tiktok_id": "yt_6dMcrf8BwLc",
           "youtube_id": "6dMcrf8BwLc",
@@ -3547,8 +3567,8 @@
           "youtube_id": "j1HpgtaswKM",
           "status": "uploaded",
           "upload_date": "2026-11-30",
-          "view_count": 6,
-          "title": "These 2 men are fishing deep within a cave that is said to have existed for over 1000 years,",
+          "view_count": 0,
+          "title": "These 2 men are fishing deep within a cave that is said to have existed for over 1000 years, located in the heart of Thailand #fishing #thailand #unbelievable",
           "created_at": "2026-11-30 06:24:00",
           "rowid": 162
         },
@@ -3561,26 +3581,6 @@
           "title": "Fishing in LA comes with some characters 😂😂😭 #Shorts #Fishing #Viral",
           "created_at": "2026-11-29 16:42:47",
           "rowid": 161
-        },
-        {
-          "tiktok_id": "7354773270719204651",
-          "youtube_id": "iE0VrD3MJis",
-          "status": "uploaded",
-          "upload_date": "2026-11-28",
-          "view_count": 8,
-          "title": "Fishing with the Apple Vision Pro 😂 #Shorts #Fishing #Viral",
-          "created_at": "2026-11-28 07:36:02",
-          "rowid": 160
-        },
-        {
-          "tiktok_id": "yt_rnHBBgaWLVw",
-          "youtube_id": "rnHBBgaWLVw",
-          "status": "uploaded",
-          "upload_date": "2026-11-28",
-          "view_count": 4,
-          "title": "1 in 1,000,000 catch 🤯🤯 #Shorts #Fishing #Viral",
-          "created_at": "2026-11-28 07:34:24",
-          "rowid": 159
         }
       ],
       "pending_retry_items": [],
@@ -3599,7 +3599,7 @@
       "youtube_handle": "@curiotomy",
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3280,
-      "published_videos_count": 84,
+      "published_videos_count": 85,
       "live_youtube_views": 1219267,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
@@ -3609,31 +3609,38 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 50,
-        "posted_count": 42,
-        "remaining_unposted": 8,
+        "total_in_drive": 73,
+        "posted_count": 53,
+        "remaining_unposted": 20,
         "videos_per_day": 1,
-        "days_buffer": 8.0,
+        "days_buffer": 20.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (8 videos ready)",
+        "stock_label": "HEALTHY (20 videos ready)",
         "unposted_videos": [
-          "How Pistol Shrimp Create Sun Temperatures",
           "How Pit Vipers See In Infrared",
           "How Platypuses Hunt Using Electrolocation Sensors",
           "How Tardigrades Survive Vacuum Of Space",
           "How Trap Jaw Ants Snap Mandibles At 140 MPH",
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid"
+          "How Wood Frogs Freeze Solid",
+          "Why Do You Blush When Embarrassed",
+          "Why Do You Get Butterflies In Your Stomach",
+          "Why Do You Get Goosebumps",
+          "Why Farmers Girdle Fruit Trees",
+          "Why Female Praying Mantises Eat Males",
+          "Why Honeybees Die After Stinging You",
+          "Why Houseflies Vomit On Food Before Eating",
+          "Why Shouldnt You Eat Watermelon On Empty Stomach"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 8,
-        "total_available": 50,
-        "days_buffer": 8.0,
+        "remaining_unposted": 20,
+        "total_available": 73,
+        "days_buffer": 20.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -3652,21 +3659,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:08 UTC",
+        "expires_at": "2026-12-22 11:45:03 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 90,
+      "total_uploaded": 91,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1220833,
-      "last_run_date": "2026-12-18 19:02:13",
+      "total_views": 1221281,
+      "last_run_date": "2026-12-22 09:09:53",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: HQG67JdU1W0",
+      "last_run_message": "Uploaded YouTube ID: f3jabUrnobA",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-13",
@@ -3743,9 +3750,9 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -3803,11 +3810,21 @@
           "short_date": "Dec 22",
           "day_name": "Tue",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "yt_f3jabUrnobA",
+          "youtube_id": "f3jabUrnobA",
+          "status": "uploaded",
+          "upload_date": "2026-12-22",
+          "view_count": 60,
+          "title": "How Pistol Shrimp Create Sun Temperatures #Shorts #Science #Facts",
+          "created_at": "2026-12-22 09:08:48",
+          "rowid": 91
+        },
         {
           "tiktok_id": "1Xjw5wgZyN4amCG50AHMsLGtWLtCLoHUd",
           "youtube_id": "HQG67JdU1W0",
@@ -4023,7 +4040,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 569711,
+          "view_count": 570082,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4113,7 +4130,7 @@
           "youtube_id": "dhOuRcxOpPU",
           "status": "uploaded",
           "upload_date": "2026-11-01",
-          "view_count": 4647,
+          "view_count": 4650,
           "title": "Why Do You Get Hiccups #Shorts #Science #Facts",
           "created_at": "2026-11-01 05:44:04",
           "rowid": 60
@@ -4143,7 +4160,7 @@
           "youtube_id": "Zx0uCBj8X_k",
           "status": "uploaded",
           "upload_date": "2026-10-29",
-          "view_count": 16990,
+          "view_count": 16998,
           "title": "Why Crocodiles Swallow Stones #Shorts #Science #Facts",
           "created_at": "2026-10-29 07:54:22",
           "rowid": 57
@@ -4153,7 +4170,7 @@
           "youtube_id": "UT4bwcnMG8E",
           "status": "uploaded",
           "upload_date": "2026-10-29",
-          "view_count": 254,
+          "view_count": 255,
           "title": "Why Do Babies Hold Their Breath Underwater #Shorts #Science #Facts",
           "created_at": "2026-10-29 07:54:22",
           "rowid": 56
@@ -4233,7 +4250,7 @@
           "youtube_id": "megGFIGotnM",
           "status": "uploaded",
           "upload_date": "2026-10-23",
-          "view_count": 9153,
+          "view_count": 9157,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-10-23 06:53:29",
           "rowid": 48
@@ -4293,20 +4310,10 @@
           "youtube_id": "KvDf3SpG0U4",
           "status": "uploaded",
           "upload_date": "2026-10-17",
-          "view_count": 1342,
+          "view_count": 1343,
           "title": "How Fruit Flies Ruin Mangoes #Shorts #Science #Facts",
           "created_at": "2026-10-17 02:23:05",
           "rowid": 42
-        },
-        {
-          "tiktok_id": "yt_R-t0nabAor0",
-          "youtube_id": "R-t0nabAor0",
-          "status": "uploaded",
-          "upload_date": "2026-10-16",
-          "view_count": 1480,
-          "title": "How Foundation Footings Prevent Cracks #Shorts #Science #Facts",
-          "created_at": "2026-10-16 07:21:58",
-          "rowid": 41
         }
       ],
       "pending_retry_items": [],
@@ -4315,7 +4322,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 17, 2026",
-      "overall_status": "active"
+      "overall_status": "completed_today"
     },
     {
       "channel_id": "channel_15",
@@ -4376,19 +4383,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:07 UTC",
+        "expires_at": "2026-12-22 11:45:02 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 131,
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26390243,
-      "last_run_date": "2026-12-18 19:02:47",
+      "last_run_date": "2026-12-22 10:46:34",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4467,7 +4474,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -4587,7 +4594,7 @@
           "youtube_id": "BPPGRpXV5EM",
           "status": "uploaded",
           "upload_date": "2026-12-04",
-          "view_count": 15490,
+          "view_count": 15491,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-04 13:56:35",
           "rowid": 128
@@ -4837,7 +4844,7 @@
           "youtube_id": "0gipNOK-ejc",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 47631,
+          "view_count": 47639,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-19 16:48:15",
           "rowid": 103
@@ -4847,7 +4854,7 @@
           "youtube_id": "vFG0GNOE59o",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 50738,
+          "view_count": 50758,
           "title": "Baby Zebra Surprise! Rug Came Alive 🦓 #shorts #cutebaby #viral",
           "created_at": "2026-11-19 16:48:15",
           "rowid": 102
@@ -4857,7 +4864,7 @@
           "youtube_id": "SsUeNe44Q70",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 7675,
+          "view_count": 7682,
           "title": "Baby Giraffe Surprise! Not The Only One 🦒 #shorts #cutebaby #viral",
           "created_at": "2026-11-18 06:33:21",
           "rowid": 101
@@ -4867,7 +4874,7 @@
           "youtube_id": "ki0GvAdW4Cs",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 10168,
+          "view_count": 10180,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:24:00",
           "rowid": 100
@@ -4877,7 +4884,7 @@
           "youtube_id": "Tlo-ibji8es",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 17218,
+          "view_count": 17220,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-18 05:09:38",
           "rowid": 99
@@ -4887,7 +4894,7 @@
           "youtube_id": "jWvwSUv13zo",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 5432,
+          "view_count": 5436,
           "title": "Cute Baby Bunny Spinach Sprint #Shorts #CuteBunny #Pets",
           "created_at": "2026-11-17 18:41:31",
           "rowid": 98
@@ -4897,7 +4904,7 @@
           "youtube_id": "ykfoso1onGU",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 29445,
+          "view_count": 29448,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 97
@@ -4907,7 +4914,7 @@
           "youtube_id": "u9ckHv6GXRs",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 52856,
+          "view_count": 52863,
           "title": "Baby Fox Surprise! Sofa Nap Giggled 🦊 #shorts #cutebaby #viral",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 96
@@ -4917,7 +4924,7 @@
           "youtube_id": "wwWOXrWSJ58",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 13268,
+          "view_count": 13275,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-16 05:11:03",
           "rowid": 95
@@ -4927,7 +4934,7 @@
           "youtube_id": "A881ouKT80Y",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 4647,
+          "view_count": 4650,
           "title": "Cute Baby Bunny Lullaby Lop #Shorts #CuteBunny #Pets",
           "created_at": "2026-11-16 04:58:29",
           "rowid": 94
@@ -4937,7 +4944,7 @@
           "youtube_id": "S-4zzkNC9lI",
           "status": "uploaded",
           "upload_date": "2026-11-15",
-          "view_count": 6763,
+          "view_count": 6765,
           "title": "Baby Owl Surprise! Rocking Chair Perch 🦉 #shorts #cutebaby #viral",
           "created_at": "2026-11-15 15:45:50",
           "rowid": 93
@@ -4947,7 +4954,7 @@
           "youtube_id": "hykdnxhpCvU",
           "status": "uploaded",
           "upload_date": "2026-11-15",
-          "view_count": 12563,
+          "view_count": 12568,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-15 15:41:58",
           "rowid": 92
@@ -4957,7 +4964,7 @@
           "youtube_id": "RkTXKvPcUOM",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 36596,
+          "view_count": 36606,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-14 05:10:02",
           "rowid": 91
@@ -4967,7 +4974,7 @@
           "youtube_id": "W-zyIPweCNE",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 3956,
+          "view_count": 3957,
           "title": "Cute Bunny Carrot Rocket Fun #Shorts #CuteBunny #Pets",
           "created_at": "2026-11-14 04:35:13",
           "rowid": 90
@@ -4977,7 +4984,7 @@
           "youtube_id": "0WcY7Qhpq2s",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 4628,
+          "view_count": 4633,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-14 04:23:11",
           "rowid": 89
@@ -4987,7 +4994,7 @@
           "youtube_id": "zNeHfsuzew0",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 6111,
+          "view_count": 6121,
           "title": "Baby Koala Surprise! Would Not Let Go 🐨 #shorts #cutebaby #viral",
           "created_at": "2026-11-14 04:23:11",
           "rowid": 88
@@ -4997,7 +5004,7 @@
           "youtube_id": "rn-wgKISqU4",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 6855,
+          "view_count": 6858,
           "title": "Baby Bunny Surprise! Crib Napped 🐰 #shorts #cutebaby #viral",
           "created_at": "2026-11-12 06:37:34",
           "rowid": 87
@@ -5007,7 +5014,7 @@
           "youtube_id": "QR1F2IBhgME",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 3130,
+          "view_count": 3132,
           "title": "Sweet Baby Bunny Cuddle Bug #Shorts #CuteBunny #CutePets",
           "created_at": "2026-11-12 06:16:34",
           "rowid": 86
@@ -5017,7 +5024,7 @@
           "youtube_id": "dRVDBnb-Css",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 9135,
+          "view_count": 9137,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-12 05:10:58",
           "rowid": 85
@@ -5027,7 +5034,7 @@
           "youtube_id": "SLv4vZUAVZw",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 4050,
+          "view_count": 4070,
           "title": "😂 The Baby TOOK His Job Seriously! 😤👶 | Funniest Baby Instructions",
           "created_at": "2026-11-12 03:48:22",
           "rowid": 84
@@ -5089,13 +5096,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "failed",
       "slot2_today": "not_run",
       "total_uploaded": 79,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56553981,
-      "last_run_date": "2026-12-18 19:04:13",
+      "last_run_date": "2026-12-22 10:47:20",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5174,7 +5181,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "failed",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5760,7 +5767,7 @@
       ],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_21",
@@ -5814,19 +5821,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:12 UTC",
+        "expires_at": "2026-12-22 11:45:06 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 287386,
-      "last_run_date": "2026-12-18 19:04:16",
+      "total_views": 287395,
+      "last_run_date": "2026-12-22 10:47:23",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -5905,7 +5912,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6025,7 +6032,7 @@
           "youtube_id": "DU9yrWvt7sY",
           "status": "uploaded",
           "upload_date": "2026-11-24",
-          "view_count": 21588,
+          "view_count": 21589,
           "title": "From Old Doorbell Sound to DISCO 🪩🔔",
           "created_at": "2026-11-24 06:14:41",
           "rowid": 11
@@ -6065,7 +6072,7 @@
           "youtube_id": "j-Nt1rWqBy8",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 4885,
+          "view_count": 4886,
           "title": "Doorbell Sound vs Piano 😳🎹",
           "created_at": "2026-11-16 04:59:54",
           "rowid": 7
@@ -6095,7 +6102,7 @@
           "youtube_id": "fHuQAMEztvA",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 36237,
+          "view_count": 36239,
           "title": "From Old Doorbell Sound to Trap 😭🪤",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 4
@@ -6105,7 +6112,7 @@
           "youtube_id": "OMSfPBzXJgI",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 30191,
+          "view_count": 30195,
           "title": "Washing Machine vs Cute Doorbell Sounds 😳",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 3
@@ -6125,7 +6132,7 @@
           "youtube_id": "9ARZOaUinoo",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 33592,
+          "view_count": 33593,
           "title": "3D Printed Doorbell Song to Nightmare 😭🕷️",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 1
@@ -6198,13 +6205,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-18 19:04:44",
+      "last_run_date": "2026-12-22 10:47:51",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6283,7 +6290,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6549,14 +6556,16 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "folder_title": "Step By Fix - All Videos",
-        "total_in_drive": 0,
+        "total_in_drive": 1,
         "posted_count": 0,
-        "remaining_unposted": 0,
+        "remaining_unposted": 1,
         "videos_per_day": 1,
-        "days_buffer": 0.0,
-        "stock_status": "depleted",
-        "stock_label": "EMPTY (0 videos left!)",
-        "unposted_videos": []
+        "days_buffer": 1.0,
+        "stock_status": "low_stock",
+        "stock_label": "LOW STOCK (1 videos left)",
+        "unposted_videos": [
+          "Step By Fix All Videos"
+        ]
       },
       "content_inventory": {
         "source_type": "gdrive",
@@ -6589,13 +6598,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "failed",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 0,
-      "last_run_date": "2026-12-18 19:05:14",
+      "last_run_date": "2026-12-22 10:48:19",
       "last_run_status": "failed",
       "last_run_message": "Failed to download any unposted candidate videos for slot 1.",
       "daily_sheet_10_days": [
@@ -6674,7 +6683,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "failed",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6848,8 +6857,8 @@
           "upload_date": "2026-12-13",
           "view_count": 0,
           "title": "Step By Fix All Videos",
-          "retry_count": 2,
-          "next_retry_date": "2026-12-19",
+          "retry_count": 4,
+          "next_retry_date": "2026-12-23",
           "created_at": "2026-12-13 19:07:14"
         }
       ],
@@ -6861,7 +6870,7 @@
       ],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_24",
@@ -6904,19 +6913,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-18 19:50:14 UTC",
+        "expires_at": "2026-12-22 11:45:09 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 757000,
-      "last_run_date": "2026-12-18 19:05:16",
+      "total_views": 757004,
+      "last_run_date": "2026-12-22 10:48:21",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -6995,7 +7004,7 @@
         {
           "date": "2026-12-22",
           "short_date": "Dec 22",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -7075,7 +7084,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 669302,
+          "view_count": 669306,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7172,9 +7181,9 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-22 09:06:28 UTC",
+    "timestamp": "2026-12-22 10:53:17 UTC",
     "total_channels": 13,
-    "healthy_count": 2,
+    "healthy_count": 3,
     "auto_healed_count": 0,
     "action_required_count": 8,
     "channels": [
@@ -7324,13 +7333,13 @@
         "profile_code": "Behanzu",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "monitoring",
+        "status": "healthy",
         "token_status": "valid",
-        "last_upload_date": "2026-12-18",
-        "uploads_today": 0,
+        "last_upload_date": "2026-12-22",
+        "uploads_today": 1,
         "uploads_yesterday": 0,
-        "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "missed_posting": false,
+        "error_detail": null,
         "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
@@ -7340,9 +7349,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "healthy",
-          "remaining_unposted": 8,
-          "total_available": 50,
-          "days_buffer": 8.0,
+          "remaining_unposted": 20,
+          "total_available": 73,
+          "days_buffer": 20.0,
           "alert_message": null
         }
       },
