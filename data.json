@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-23 15:17:04 UTC",
+    "timestamp_utc": "2026-12-23 15:24:05 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -10,14 +10,14 @@
     "error_channels": 1,
     "health_rate_percent": 75.0,
     "total_uploaded_videos": 1046,
-    "total_views_tracked": 211435134,
+    "total_views_tracked": 211435142,
     "total_subscribers": 98928,
     "total_pending_retries": 3,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-23 15:21:09 UTC"
+    "gh_pages_synced_at": "2026-12-23 15:26:43 UTC"
   },
   "channels": [
     {
@@ -792,7 +792,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106438144,
-      "last_run_date": "2026-12-23 14:48:42",
+      "last_run_date": "2026-12-23 15:19:20",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1505,15 +1505,15 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "failed",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 103,
       "total_failed": 1,
       "total_pending_retry": 1,
       "total_views": 3181782,
-      "last_run_date": "2026-12-23 14:49:41",
-      "last_run_status": "failed",
-      "last_run_message": "Failed to download any unposted candidate videos for slot 1.",
+      "last_run_date": "2026-12-23 15:20:02",
+      "last_run_status": "no_content",
+      "last_run_message": "No unposted videos found for channel source channel_3.",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-14",
@@ -1590,7 +1590,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "failed",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -3663,7 +3663,7 @@
       "total_uploaded": 91,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1224851,
+      "total_views": 1224858,
       "last_run_date": "2026-12-22 09:09:53",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: f3jabUrnobA",
@@ -4033,7 +4033,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 572954,
+          "view_count": 572961,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -5825,7 +5825,7 @@
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 287552,
+      "total_views": 287553,
       "last_run_date": "2026-12-23 15:01:22",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
@@ -5985,7 +5985,7 @@
           "youtube_id": "Ebu17_GNFxo",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 16551,
+          "view_count": 16552,
           "title": "The Last Doorbell is FROZEN 😱❄️",
           "created_at": "2026-12-03 14:22:14",
           "rowid": 15
@@ -7173,7 +7173,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-23 15:17:04 UTC",
+    "timestamp": "2026-12-23 15:24:06 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7502,17 +7502,17 @@
         "error_detail": "Auto-refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
         "auto_heal_log": null,
         "user_action_needed": true,
-        "action_title": "Content Depleted: Step By Fix",
-        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
-        "action_button_type": "update_source",
+        "action_title": "Re-Authorize Step By Fix",
+        "action_description": "Google OAuth token expired or revoked. Click to re-authorize with 1-click Google Sign-in.",
+        "action_button_type": "reauth",
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 0,
-          "days_buffer": 0.0,
-          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+          "stock_status": "low_stock",
+          "remaining_unposted": 1,
+          "total_available": 1,
+          "days_buffer": 1.0,
+          "alert_message": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon."
         }
       },
       {
@@ -7756,17 +7756,17 @@
         "error_detail": "Auto-refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
         "auto_heal_log": null,
         "user_action_needed": true,
-        "action_title": "Content Depleted: Step By Fix",
-        "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
-        "action_button_type": "update_source",
+        "action_title": "Re-Authorize Step By Fix",
+        "action_description": "Google OAuth token expired or revoked. Click to re-authorize with 1-click Google Sign-in.",
+        "action_button_type": "reauth",
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 0,
-          "days_buffer": 0.0,
-          "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+          "stock_status": "low_stock",
+          "remaining_unposted": 1,
+          "total_available": 1,
+          "days_buffer": 1.0,
+          "alert_message": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon."
         }
       },
       {
