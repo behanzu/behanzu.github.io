@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-23 16:15:29 UTC",
+    "timestamp_utc": "2026-12-23 16:21:07 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -10,14 +10,14 @@
     "error_channels": 1,
     "health_rate_percent": 75.0,
     "total_uploaded_videos": 1046,
-    "total_views_tracked": 211440219,
+    "total_views_tracked": 211440220,
     "total_subscribers": 98928,
     "total_pending_retries": 2,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-23 16:20:51 UTC"
+    "gh_pages_synced_at": "2026-12-23 16:23:05 UTC"
   },
   "channels": [
     {
@@ -3610,13 +3610,13 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 50,
-        "posted_count": 43,
-        "remaining_unposted": 7,
+        "total_in_drive": 73,
+        "posted_count": 53,
+        "remaining_unposted": 20,
         "videos_per_day": 1,
-        "days_buffer": 7.0,
+        "days_buffer": 20.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (7 videos ready)",
+        "stock_label": "HEALTHY (20 videos ready)",
         "unposted_videos": [
           "How Pit Vipers See In Infrared",
           "How Platypuses Hunt Using Electrolocation Sensors",
@@ -3624,16 +3624,24 @@
           "How Trap Jaw Ants Snap Mandibles At 140 MPH",
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid"
+          "How Wood Frogs Freeze Solid",
+          "Why Do You Blush When Embarrassed",
+          "Why Do You Get Butterflies In Your Stomach",
+          "Why Do You Get Goosebumps",
+          "Why Farmers Girdle Fruit Trees",
+          "Why Female Praying Mantises Eat Males",
+          "Why Honeybees Die After Stinging You",
+          "Why Houseflies Vomit On Food Before Eating",
+          "Why Shouldnt You Eat Watermelon On Empty Stomach"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 7,
-        "total_available": 50,
-        "days_buffer": 7.0,
+        "remaining_unposted": 20,
+        "total_available": 73,
+        "days_buffer": 20.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -4033,7 +4041,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 573062,
+          "view_count": 573105,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -5825,7 +5833,7 @@
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 287569,
+      "total_views": 287570,
       "last_run_date": "2026-12-23 16:02:57",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
@@ -5985,7 +5993,7 @@
           "youtube_id": "Ebu17_GNFxo",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 16551,
+          "view_count": 16552,
           "title": "The Last Doorbell is FROZEN 😱❄️",
           "created_at": "2026-12-03 14:22:14",
           "rowid": 15
@@ -7161,7 +7169,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-23 16:15:29 UTC",
+    "timestamp": "2026-12-23 16:21:07 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
