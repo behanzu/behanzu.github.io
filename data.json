@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-23 14:50:38 UTC",
+    "timestamp_utc": "2026-12-23 14:58:23 UTC",
     "total_channels": 13,
     "active_channels": 5,
     "disabled_channels": 7,
@@ -9,15 +9,15 @@
     "token_warnings": 0,
     "error_channels": 0,
     "health_rate_percent": 100.0,
-    "total_uploaded_videos": 1045,
-    "total_views_tracked": 211435045,
+    "total_uploaded_videos": 1046,
+    "total_views_tracked": 211435101,
     "total_subscribers": 98928,
     "total_pending_retries": 3,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-23 14:58:34 UTC"
+    "gh_pages_synced_at": "2026-12-23 15:01:25 UTC"
   },
   "channels": [
     {
@@ -28,7 +28,7 @@
       "youtube_handle": "@meelyansnmyhands",
       "youtube_channel_url": "https://www.youtube.com/@meelyansnmyhands",
       "subscribers_count": 2690,
-      "published_videos_count": 87,
+      "published_videos_count": 88,
       "live_youtube_views": 4957631,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Apr 07, 2026",
@@ -62,21 +62,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:50:59 UTC",
+        "expires_at": "2026-12-23 15:45:48 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 149,
+      "total_uploaded": 150,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 4957631,
-      "last_run_date": "2026-12-22 09:03:15",
+      "last_run_date": "2026-12-23 14:48:28",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: g40GdXyTWgA",
+      "last_run_message": "Uploaded YouTube ID: czjcb725g30",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-14",
@@ -153,9 +153,9 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -213,11 +213,21 @@
           "short_date": "Dec 23",
           "day_name": "Wed",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "gX52q_NNb2c",
+          "youtube_id": "czjcb725g30",
+          "status": "uploaded",
+          "upload_date": "2026-12-23",
+          "view_count": 0,
+          "title": "These Cats Are Fascinated by a Giant Toy Fish! 😂😺🐟 #funnycats #cutecats #catvideo #catlove #cute",
+          "created_at": "2026-12-23 14:48:28",
+          "rowid": 151
+        },
         {
           "tiktok_id": "jyOYZh_ls1Q",
           "youtube_id": "g40GdXyTWgA",
@@ -707,16 +717,6 @@
           "title": "POV: You stick googly eyes on a banana… and suddenly the whole kitchen is ALIVE 👀🍌 Bro was",
           "created_at": "2026-10-28 02:26:31",
           "rowid": 102
-        },
-        {
-          "tiktok_id": "yt_m48QFXh6Ogk",
-          "youtube_id": "m48QFXh6Ogk",
-          "status": "uploaded",
-          "upload_date": "2026-10-27",
-          "view_count": 353,
-          "title": "POV: Baby just found the SECRET controller to control his big brother 😭🎮 This is the funniest",
-          "created_at": "2026-10-27 05:15:09",
-          "rowid": 101
         }
       ],
       "pending_retry_items": [],
@@ -780,19 +780,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:50:59 UTC",
+        "expires_at": "2026-12-23 15:45:46 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 157,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106438144,
-      "last_run_date": "2026-12-22 12:21:23",
+      "last_run_date": "2026-12-23 14:48:42",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -871,7 +871,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -1331,7 +1331,7 @@
           "youtube_id": "_9rJZmeCBns",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 9717,
+          "view_count": 9721,
           "title": "Cyber Bike Becomes Jet Ski & Drops Into Sydney Harbour 😱🌊",
           "created_at": "2026-11-09 03:59:55",
           "rowid": 125
@@ -1341,7 +1341,7 @@
           "youtube_id": "25QmRz8IqSg",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 4463,
+          "view_count": 4467,
           "title": "Crispy Homemade Churros & Creamy Tapioca Pudding | Satisfying Dessert ASMR 🍫🍮 #churros #dessert",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 124
@@ -1351,7 +1351,7 @@
           "youtube_id": "9OBFDPFb98k",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 38246,
+          "view_count": 38296,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 123
@@ -1361,7 +1361,7 @@
           "youtube_id": "25Qhvx-GJtU",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 4432,
+          "view_count": 4463,
           "title": "Fettuccine Alfredo, Beef Stroganoff & Baked Feta Pasta | Creamy Pasta ASMR 🍝 #pasta #alfredo",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 122
@@ -1371,7 +1371,7 @@
           "youtube_id": "rIhJNpS0Xlg",
           "status": "uploaded",
           "upload_date": "2026-11-07",
-          "view_count": 8489,
+          "view_count": 8495,
           "title": "Newbron baby expressions🥰🥰 #baby",
           "created_at": "2026-11-07 05:36:24",
           "rowid": 121
@@ -1381,7 +1381,7 @@
           "youtube_id": "BVKNlS1PiCU",
           "status": "uploaded",
           "upload_date": "2026-11-07",
-          "view_count": 4023,
+          "view_count": 4029,
           "title": "Crispy Golden Homemade Churros 🍫 #churros #asmrfood #dessert #recipe #sweettooth",
           "created_at": "2026-11-07 05:36:24",
           "rowid": 120
@@ -1391,7 +1391,7 @@
           "youtube_id": "2orFJfDTnWI",
           "status": "uploaded",
           "upload_date": "2026-11-06",
-          "view_count": 5363,
+          "view_count": 5367,
           "title": "Crispy Golden Churros Dipped in Rich Chocolate 🍫 #churros #dessert #asmrfood #recipe",
           "created_at": "2026-11-06 05:32:42",
           "rowid": 119
@@ -1401,7 +1401,7 @@
           "youtube_id": "YyP6i5pdBVQ",
           "status": "uploaded",
           "upload_date": "2026-11-05",
-          "view_count": 13465,
+          "view_count": 13469,
           "title": "Found a sleepy little panda napping in the crib and then he woke up #cutebaby #babycostume",
           "created_at": "2026-11-05 16:50:45",
           "rowid": 118
@@ -1455,7 +1455,7 @@
       "youtube_channel_url": "https://www.youtube.com/@babygiggles-j8o",
       "subscribers_count": 1610,
       "published_videos_count": 102,
-      "live_youtube_views": 3181742,
+      "live_youtube_views": 3181782,
       "owner_email": "mrsabdulmateen36@gmail.com",
       "channel_created_at": "Sep 01, 2026",
       "source_type": "gdrive",
@@ -1499,21 +1499,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:50:59 UTC",
+        "expires_at": "2026-12-23 15:45:43 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "failed",
       "slot2_today": "not_run",
       "total_uploaded": 103,
       "total_failed": 1,
       "total_pending_retry": 1,
-      "total_views": 3181742,
-      "last_run_date": "2026-12-22 12:21:53",
-      "last_run_status": "no_content",
-      "last_run_message": "No unposted videos found for channel source channel_3.",
+      "total_views": 3181782,
+      "last_run_date": "2026-12-23 14:49:41",
+      "last_run_status": "failed",
+      "last_run_message": "Failed to download any unposted candidate videos for slot 1.",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-14",
@@ -1590,7 +1590,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "failed",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -2164,8 +2164,8 @@
           "upload_date": "2026-12-03",
           "view_count": 0,
           "title": "The moment this baby hears her parent's voice for the first time 🥹 #wholesome #emotional",
-          "retry_count": 5,
-          "next_retry_date": "2026-12-23",
+          "retry_count": 6,
+          "next_retry_date": "2026-12-24",
           "created_at": "2026-12-03 14:02:03"
         }
       ],
@@ -2218,19 +2218,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:50:59 UTC",
+        "expires_at": "2026-12-23 15:45:48 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 71,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11972162,
-      "last_run_date": "2026-12-22 12:22:08",
+      "last_run_date": "2026-12-23 14:53:54",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2309,7 +2309,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -2699,7 +2699,7 @@
           "youtube_id": "9dGtcnGrG6g",
           "status": "uploaded",
           "upload_date": "2026-10-05",
-          "view_count": 70407,
+          "view_count": 70408,
           "title": "The sweetest little avocado you will ever see taking a tiny nap #cutebaby #babycostume",
           "created_at": "2026-10-05 07:13:37",
           "rowid": 39
@@ -2719,7 +2719,7 @@
           "youtube_id": "6MSRjS4kcxM",
           "status": "uploaded",
           "upload_date": "2026-10-03",
-          "view_count": 4099,
+          "view_count": 4100,
           "title": "TikTok video",
           "created_at": "2026-10-03 01:44:49",
           "rowid": 37
@@ -2749,7 +2749,7 @@
           "youtube_id": "vK8vGd2O3_E",
           "status": "uploaded",
           "upload_date": "2026-09-30",
-          "view_count": 12905,
+          "view_count": 12921,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #BabyCare #FutureTech",
           "created_at": "2026-09-30 15:16:08",
           "rowid": 34
@@ -2789,7 +2789,7 @@
           "youtube_id": "1nR-IZmFoc8",
           "status": "uploaded",
           "upload_date": "2026-09-27",
-          "view_count": 11789,
+          "view_count": 11790,
           "title": "Two little cuties are playing house outdoors. My heart just melted. #adorablebaby",
           "created_at": "2026-09-27 09:58:46",
           "rowid": 30
@@ -2799,7 +2799,7 @@
           "youtube_id": "7LtxHZn95No",
           "status": "uploaded",
           "upload_date": "2026-09-27",
-          "view_count": 14918,
+          "view_count": 14919,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #Baby #SmartTech",
           "created_at": "2026-09-27 05:47:24",
           "rowid": 29
@@ -2809,7 +2809,7 @@
           "youtube_id": "LGn__s9Sv5k",
           "status": "uploaded",
           "upload_date": "2026-09-26",
-          "view_count": 13416,
+          "view_count": 13417,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-26 15:59:04",
           "rowid": 28
@@ -2819,7 +2819,7 @@
           "youtube_id": "fnlS7JeTxyA",
           "status": "uploaded",
           "upload_date": "2026-09-25",
-          "view_count": 2621580,
+          "view_count": 2621665,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-25 12:35:02",
           "rowid": 27
@@ -2829,7 +2829,7 @@
           "youtube_id": "4hxqAaHKXlg",
           "status": "uploaded",
           "upload_date": "2026-09-24",
-          "view_count": 48301,
+          "view_count": 48302,
           "title": "i am rich doll 😎",
           "created_at": "2026-09-24 12:00:13",
           "rowid": 26
@@ -2839,7 +2839,7 @@
           "youtube_id": "ZMg68rtsy8U",
           "status": "uploaded",
           "upload_date": "2026-09-23",
-          "view_count": 29854,
+          "view_count": 29856,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #SmartTech",
           "created_at": "2026-09-23 16:06:31",
           "rowid": 25
@@ -2859,7 +2859,7 @@
           "youtube_id": "OswT2v6MD58",
           "status": "uploaded",
           "upload_date": "2026-09-22",
-          "view_count": 27523,
+          "view_count": 27525,
           "title": "Look How The Baby Copies Grandpa's Hunched Walk! His Tiny Shadow 👴😂 #FunnyBaby",
           "created_at": "2026-09-22 05:30:20",
           "rowid": 23
@@ -2869,7 +2869,7 @@
           "youtube_id": "i4r_X6ykv_4",
           "status": "uploaded",
           "upload_date": "2026-09-21",
-          "view_count": 31549,
+          "view_count": 31551,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #SmartTech",
           "created_at": "2026-09-21 17:34:14",
           "rowid": 22
@@ -2926,11 +2926,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:50:59 UTC",
+        "expires_at": "2026-12-23 15:45:49 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -3651,18 +3651,18 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:50:59 UTC",
+        "expires_at": "2026-12-23 15:45:47 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
       "total_uploaded": 91,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1224802,
+      "total_views": 1224818,
       "last_run_date": "2026-12-22 09:09:53",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: f3jabUrnobA",
@@ -4032,7 +4032,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 572905,
+          "view_count": 572921,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4375,11 +4375,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:50:59 UTC",
+        "expires_at": "2026-12-23 15:45:46 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -4836,7 +4836,7 @@
           "youtube_id": "0gipNOK-ejc",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 47639,
+          "view_count": 47642,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-19 16:48:15",
           "rowid": 103
@@ -4846,7 +4846,7 @@
           "youtube_id": "vFG0GNOE59o",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 50759,
+          "view_count": 50765,
           "title": "Baby Zebra Surprise! Rug Came Alive 🦓 #shorts #cutebaby #viral",
           "created_at": "2026-11-19 16:48:15",
           "rowid": 102
@@ -4866,7 +4866,7 @@
           "youtube_id": "ki0GvAdW4Cs",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 10180,
+          "view_count": 10181,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:24:00",
           "rowid": 100
@@ -4906,7 +4906,7 @@
           "youtube_id": "u9ckHv6GXRs",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 52863,
+          "view_count": 52868,
           "title": "Baby Fox Surprise! Sofa Nap Giggled 🦊 #shorts #cutebaby #viral",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 96
@@ -4926,7 +4926,7 @@
           "youtube_id": "A881ouKT80Y",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 4650,
+          "view_count": 4651,
           "title": "Cute Baby Bunny Lullaby Lop #Shorts #CuteBunny #Pets",
           "created_at": "2026-11-16 04:58:29",
           "rowid": 94
@@ -4946,7 +4946,7 @@
           "youtube_id": "hykdnxhpCvU",
           "status": "uploaded",
           "upload_date": "2026-11-15",
-          "view_count": 12568,
+          "view_count": 12572,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-15 15:41:58",
           "rowid": 92
@@ -4956,7 +4956,7 @@
           "youtube_id": "RkTXKvPcUOM",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 36606,
+          "view_count": 36607,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-14 05:10:02",
           "rowid": 91
@@ -5026,7 +5026,7 @@
           "youtube_id": "SLv4vZUAVZw",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 4070,
+          "view_count": 4071,
           "title": "😂 The Baby TOOK His Job Seriously! 😤👶 | Funniest Baby Instructions",
           "created_at": "2026-11-12 03:48:22",
           "rowid": 84
@@ -5048,7 +5048,7 @@
       "youtube_handle": "@KhizriWays",
       "youtube_channel_url": "https://www.youtube.com/@KhizriWays",
       "subscribers_count": 0,
-      "published_videos_count": 20,
+      "published_videos_count": 0,
       "live_youtube_views": 0,
       "owner_email": "khizriways@gmail.com",
       "channel_created_at": "Sep 28, 2015",
@@ -5813,11 +5813,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:51:02 UTC",
+        "expires_at": "2026-12-23 15:45:56 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -6904,11 +6904,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-22 12:51:03 UTC",
+        "expires_at": "2026-12-23 15:46:00 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -7172,11 +7172,11 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-23 14:50:38 UTC",
+    "timestamp": "2026-12-23 14:58:23 UTC",
     "total_channels": 13,
-    "healthy_count": 3,
+    "healthy_count": 2,
     "auto_healed_count": 0,
-    "action_required_count": 8,
+    "action_required_count": 9,
     "channels": [
       {
         "channel_id": "channel_1",
@@ -7296,7 +7296,7 @@
         "profile_code": "",
         "source_type": "tiktok",
         "source_target": "fishing_tiktoks",
-        "status": "healthy",
+        "status": "action_required",
         "token_status": "valid",
         "last_upload_date": "2026-12-23",
         "uploads_today": 2,
@@ -7304,18 +7304,18 @@
         "missed_posting": false,
         "error_detail": null,
         "auto_heal_log": null,
-        "user_action_needed": false,
-        "action_title": null,
-        "action_description": null,
-        "action_button_type": null,
+        "user_action_needed": true,
+        "action_title": "Content Depleted: AI Emotional Shorts",
+        "action_description": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL.",
+        "action_button_type": "update_source",
         "content_inventory": {
           "source_type": "tiktok",
           "source_url": "https://www.tiktok.com/@fishing_tiktoks",
-          "stock_status": "healthy",
-          "remaining_unposted": null,
-          "total_available": null,
-          "days_buffer": null,
-          "alert_message": null
+          "stock_status": "depleted",
+          "remaining_unposted": 0,
+          "total_available": 0,
+          "days_buffer": 0,
+          "alert_message": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL."
         }
       },
       {
@@ -7621,6 +7621,34 @@
         "content_inventory": {
           "source_type": "tiktok",
           "source_url": "https://www.tiktok.com/@faghieegiza",
+          "stock_status": "depleted",
+          "remaining_unposted": 0,
+          "total_available": 0,
+          "days_buffer": 0,
+          "alert_message": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL."
+        }
+      },
+      {
+        "channel_id": "channel_5",
+        "name": "AI Emotional Shorts",
+        "profile_code": "",
+        "source_type": "tiktok",
+        "source_target": "fishing_tiktoks",
+        "status": "action_required",
+        "token_status": "valid",
+        "last_upload_date": "2026-12-23",
+        "uploads_today": 2,
+        "uploads_yesterday": 10,
+        "missed_posting": false,
+        "error_detail": null,
+        "auto_heal_log": null,
+        "user_action_needed": true,
+        "action_title": "Content Depleted: AI Emotional Shorts",
+        "action_description": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL.",
+        "action_button_type": "update_source",
+        "content_inventory": {
+          "source_type": "tiktok",
+          "source_url": "https://www.tiktok.com/@fishing_tiktoks",
           "stock_status": "depleted",
           "remaining_unposted": 0,
           "total_available": 0,
