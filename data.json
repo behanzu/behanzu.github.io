@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-23 14:58:23 UTC",
+    "timestamp_utc": "2026-12-23 15:17:04 UTC",
     "total_channels": 13,
-    "active_channels": 5,
-    "disabled_channels": 7,
-    "idle_channels": 7,
+    "active_channels": 4,
+    "disabled_channels": 8,
+    "idle_channels": 8,
     "today_completed_channels": 0,
     "token_warnings": 0,
-    "error_channels": 0,
-    "health_rate_percent": 100.0,
+    "error_channels": 1,
+    "health_rate_percent": 75.0,
     "total_uploaded_videos": 1046,
-    "total_views_tracked": 211435101,
+    "total_views_tracked": 211435134,
     "total_subscribers": 98928,
     "total_pending_retries": 3,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-23 15:03:10 UTC"
+    "gh_pages_synced_at": "2026-12-23 15:19:23 UTC"
   },
   "channels": [
     {
@@ -69,14 +69,14 @@
         "is_expired": false
       },
       "slot1_today": "success",
-      "slot2_today": "not_run",
+      "slot2_today": "skipped",
       "total_uploaded": 150,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 4957631,
-      "last_run_date": "2026-12-23 14:48:28",
-      "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: czjcb725g30",
+      "last_run_date": "2026-12-23 15:03:08",
+      "last_run_status": "skipped",
+      "last_run_message": "Channel 'channel_1' already completed all 2 automated API uploads today (max: 2). Skipping slot 2.",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-14",
@@ -154,7 +154,7 @@
           "date": "2026-12-23",
           "short_date": "Dec 23",
           "slot1": "success",
-          "slot2": "not_run",
+          "slot2": "skipped",
           "uploads_count": 1,
           "views_gained": 0
         }
@@ -1031,7 +1031,7 @@
           "youtube_id": "ftBj7XYoOL8",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 12510,
+          "view_count": 12511,
           "title": "Thick Oreo Milkshake, Mango Milkshake, Watermelon Juice & Banana Shake | ASMR 🧋🥭🍉 #milkshake",
           "created_at": "2026-11-19 16:49:39",
           "rowid": 155
@@ -2903,16 +2903,16 @@
       "content_inventory": {
         "source_type": "tiktok",
         "source_url": "https://www.tiktok.com/@fishing_tiktoks",
-        "stock_status": "healthy",
-        "remaining_unposted": null,
-        "total_available": null,
-        "days_buffer": null,
-        "alert_message": null
+        "stock_status": "depleted",
+        "remaining_unposted": 0,
+        "total_available": 0,
+        "days_buffer": 0,
+        "alert_message": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL."
       },
       "is_monetized": false,
       "monetized_date": null,
       "enabled": true,
-      "status": "active",
+      "status": "idle",
       "idle_since": null,
       "days_idle": null,
       "is_idle_expired": false,
@@ -2933,14 +2933,14 @@
         "is_expired": false
       },
       "slot1_today": "not_run",
-      "slot2_today": "not_run",
+      "slot2_today": "no_content",
       "total_uploaded": 212,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38749,
-      "last_run_date": "2026-12-22 12:30:09",
-      "last_run_status": "skipped",
-      "last_run_message": "Channel 'channel_5' already completed all 2 automated API uploads today (max: 2). Skipping slot 2.",
+      "last_run_date": "2026-12-23 14:57:51",
+      "last_run_status": "no_content",
+      "last_run_message": "No unposted videos found for channel source channel_5.",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-14",
@@ -3018,7 +3018,7 @@
           "date": "2026-12-23",
           "short_date": "Dec 23",
           "slot1": "not_run",
-          "slot2": "not_run",
+          "slot2": "no_content",
           "uploads_count": 2,
           "views_gained": 0
         }
@@ -3589,7 +3589,8 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 02, 2026",
-      "overall_status": "active"
+      "overall_status": "idle",
+      "idle_reason": "inventory_depleted"
     },
     {
       "channel_id": "channel_14",
@@ -3662,7 +3663,7 @@
       "total_uploaded": 91,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1224818,
+      "total_views": 1224851,
       "last_run_date": "2026-12-22 09:09:53",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: f3jabUrnobA",
@@ -4032,7 +4033,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 572921,
+          "view_count": 572954,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4381,13 +4382,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 131,
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26391342,
-      "last_run_date": "2026-12-22 12:22:40",
+      "last_run_date": "2026-12-23 14:58:32",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4466,7 +4467,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5088,13 +5089,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
-      "slot2_today": "not_run",
+      "slot1_today": "failed",
+      "slot2_today": "failed",
       "total_uploaded": 79,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-22 12:23:27",
+      "last_run_date": "2026-12-23 15:01:15",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5173,8 +5174,8 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
-          "slot2": "not_run",
+          "slot1": "failed",
+          "slot2": "failed",
           "uploads_count": 0,
           "views_gained": 0
         }
@@ -5759,7 +5760,7 @@
       ],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_21",
@@ -5819,13 +5820,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 287552,
-      "last_run_date": "2026-12-22 12:23:30",
+      "last_run_date": "2026-12-23 15:01:22",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -5904,7 +5905,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6197,13 +6198,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-22 12:24:00",
+      "last_run_date": "2026-12-23 15:01:58",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6282,7 +6283,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6588,13 +6589,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "failed",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 0,
-      "last_run_date": "2026-12-22 12:24:29",
+      "last_run_date": "2026-12-23 15:02:28",
       "last_run_status": "failed",
       "last_run_message": "Failed to download any unposted candidate videos for slot 1.",
       "daily_sheet_10_days": [
@@ -6673,7 +6674,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "failed",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6847,8 +6848,8 @@
           "upload_date": "2026-12-13",
           "view_count": 0,
           "title": "Step By Fix All Videos",
-          "retry_count": 6,
-          "next_retry_date": "2026-12-23",
+          "retry_count": 7,
+          "next_retry_date": "2026-12-24",
           "created_at": "2026-12-13 19:07:14"
         }
       ],
@@ -6872,7 +6873,7 @@
       "youtube_channel_url": "https://www.youtube.com/@fivesecondwhatif",
       "subscribers_count": 1380,
       "published_videos_count": 10,
-      "live_youtube_views": 757017,
+      "live_youtube_views": 757020,
       "owner_email": "cappumarines@gmail.com",
       "channel_created_at": "Nov 01, 2026",
       "source_type": "local_folder",
@@ -6910,13 +6911,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757020,
-      "last_run_date": "2026-12-22 12:24:30",
+      "last_run_date": "2026-12-23 15:02:30",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -6995,7 +6996,7 @@
         {
           "date": "2026-12-23",
           "short_date": "Dec 23",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -7172,7 +7173,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-23 14:58:23 UTC",
+    "timestamp": "2026-12-23 15:17:04 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
