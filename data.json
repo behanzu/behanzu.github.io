@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-23 15:24:05 UTC",
+    "timestamp_utc": "2026-12-23 15:30:08 UTC",
     "total_channels": 13,
-    "active_channels": 4,
-    "disabled_channels": 8,
-    "idle_channels": 8,
+    "active_channels": 5,
+    "disabled_channels": 7,
+    "idle_channels": 7,
     "today_completed_channels": 0,
     "token_warnings": 0,
-    "error_channels": 1,
-    "health_rate_percent": 75.0,
+    "error_channels": 2,
+    "health_rate_percent": 60.0,
     "total_uploaded_videos": 1046,
-    "total_views_tracked": 211435142,
+    "total_views_tracked": 211439298,
     "total_subscribers": 98928,
     "total_pending_retries": 3,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
-    "content_low_channels": 0,
-    "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-23 15:32:01 UTC"
+    "content_low_channels": 1,
+    "content_alerts_count": 1,
+    "gh_pages_synced_at": "2026-12-23 15:32:11 UTC"
   },
   "channels": [
     {
@@ -736,7 +736,7 @@
       "youtube_channel_url": "https://www.youtube.com/@notachefofficialy",
       "subscribers_count": 67000,
       "published_videos_count": 136,
-      "live_youtube_views": 106438144,
+      "live_youtube_views": 106442293,
       "owner_email": "baarakhaaan@gmail.com",
       "channel_created_at": "Aug 30, 2026",
       "source_type": "gdrive",
@@ -791,7 +791,7 @@
       "total_uploaded": 157,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 106438144,
+      "total_views": 106442293,
       "last_run_date": "2026-12-23 15:19:20",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
@@ -2230,7 +2230,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11972162,
-      "last_run_date": "2026-12-23 14:53:54",
+      "last_run_date": "2026-12-23 15:21:07",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2938,7 +2938,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38749,
-      "last_run_date": "2026-12-23 14:57:51",
+      "last_run_date": "2026-12-23 15:26:41",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_5.",
       "daily_sheet_10_days": [
@@ -3663,7 +3663,7 @@
       "total_uploaded": 91,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1224858,
+      "total_views": 1224864,
       "last_run_date": "2026-12-22 09:09:53",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: f3jabUrnobA",
@@ -4033,7 +4033,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 572961,
+          "view_count": 572967,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4388,7 +4388,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26391342,
-      "last_run_date": "2026-12-23 14:58:32",
+      "last_run_date": "2026-12-23 15:28:47",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -5825,7 +5825,7 @@
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 287553,
+      "total_views": 287552,
       "last_run_date": "2026-12-23 15:01:22",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
@@ -5985,7 +5985,7 @@
           "youtube_id": "Ebu17_GNFxo",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 16552,
+          "view_count": 16551,
           "title": "The Last Doorbell is FROZEN 😱❄️",
           "created_at": "2026-12-03 14:22:14",
           "rowid": 15
@@ -6549,28 +6549,30 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "folder_title": "Step By Fix - All Videos",
-        "total_in_drive": 0,
+        "total_in_drive": 1,
         "posted_count": 0,
-        "remaining_unposted": 0,
+        "remaining_unposted": 1,
         "videos_per_day": 1,
-        "days_buffer": 0.0,
-        "stock_status": "depleted",
-        "stock_label": "EMPTY (0 videos left!)",
-        "unposted_videos": []
+        "days_buffer": 1.0,
+        "stock_status": "low_stock",
+        "stock_label": "LOW STOCK (1 videos left)",
+        "unposted_videos": [
+          "Step By Fix All Videos"
+        ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
-        "stock_status": "depleted",
-        "remaining_unposted": 0,
-        "total_available": 0,
-        "days_buffer": 0.0,
-        "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
+        "stock_status": "low_stock",
+        "remaining_unposted": 1,
+        "total_available": 1,
+        "days_buffer": 1.0,
+        "alert_message": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon."
       },
       "is_monetized": false,
       "monetized_date": null,
       "enabled": true,
-      "status": "idle",
+      "status": "active",
       "idle_since": null,
       "days_idle": null,
       "is_idle_expired": false,
@@ -6861,8 +6863,7 @@
       ],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
-      "overall_status": "idle",
-      "idle_reason": "inventory_depleted"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_24",
@@ -6916,7 +6917,7 @@
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 757020,
+      "total_views": 757022,
       "last_run_date": "2026-12-23 15:02:30",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
@@ -7076,7 +7077,7 @@
           "youtube_id": "54y6lP-mz4Y",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 669322,
+          "view_count": 669324,
           "title": "Emerald-Green Suitcase Transforms Into Cyber Super-Sport Bike at Dubai T3 😱🏍️",
           "created_at": "2026-11-20 07:51:22",
           "rowid": 9
@@ -7173,7 +7174,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-23 15:24:06 UTC",
+    "timestamp": "2026-12-23 15:30:08 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7341,9 +7342,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "healthy",
-          "remaining_unposted": 7,
-          "total_available": 50,
-          "days_buffer": 7.0,
+          "remaining_unposted": 20,
+          "total_available": 73,
+          "days_buffer": 20.0,
           "alert_message": null
         }
       },
