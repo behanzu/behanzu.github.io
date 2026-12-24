@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-24 13:56:15 UTC",
+    "timestamp_utc": "2026-12-24 14:02:24 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -10,14 +10,14 @@
     "error_channels": 1,
     "health_rate_percent": 75.0,
     "total_uploaded_videos": 1051,
-    "total_views_tracked": 211449993,
+    "total_views_tracked": 211450017,
     "total_subscribers": 98939,
     "total_pending_retries": 2,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-24 14:01:16 UTC"
+    "gh_pages_synced_at": "2026-12-24 14:04:09 UTC"
   },
   "channels": [
     {
@@ -1101,7 +1101,7 @@
           "youtube_id": "7XwPJahtAHw",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 6069,
+          "view_count": 6070,
           "title": "Shrimp Tacos & Loaded Skillet Nachos | Ultimate Cheese Pull ASMR 🌮🧀 V #cutebaby #babycostume",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 148
@@ -3662,7 +3662,7 @@
       "total_uploaded": 92,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1228070,
+      "total_views": 1228094,
       "last_run_date": "2026-12-23 16:45:21",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: L1yDJT4NYF8",
@@ -4042,7 +4042,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 575975,
+          "view_count": 575999,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -6548,8 +6548,8 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "folder_title": "Step By Fix - All Videos",
-        "total_in_drive": 0,
-        "posted_count": 0,
+        "total_in_drive": 1,
+        "posted_count": 1,
         "remaining_unposted": 0,
         "videos_per_day": 1,
         "days_buffer": 0.0,
@@ -6562,7 +6562,7 @@
         "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "stock_status": "depleted",
         "remaining_unposted": 0,
-        "total_available": 0,
+        "total_available": 1,
         "days_buffer": 0.0,
         "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
       },
@@ -7160,7 +7160,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-24 13:56:15 UTC",
+    "timestamp": "2026-12-24 14:02:24 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7328,9 +7328,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "healthy",
-          "remaining_unposted": 6,
-          "total_available": 50,
-          "days_buffer": 6.0,
+          "remaining_unposted": 19,
+          "total_available": 73,
+          "days_buffer": 19.0,
           "alert_message": null
         }
       },
@@ -7497,7 +7497,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 0,
+          "total_available": 1,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7751,7 +7751,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 0,
+          "total_available": 1,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
