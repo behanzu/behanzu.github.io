@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-24 05:34:24 UTC",
+    "timestamp_utc": "2026-12-24 05:55:05 UTC",
     "total_channels": 13,
     "active_channels": 5,
     "disabled_channels": 7,
     "idle_channels": 7,
     "today_completed_channels": 0,
     "token_warnings": 0,
-    "error_channels": 0,
-    "health_rate_percent": 100.0,
+    "error_channels": 1,
+    "health_rate_percent": 80.0,
     "total_uploaded_videos": 1050,
-    "total_views_tracked": 211448225,
+    "total_views_tracked": 211448743,
     "total_subscribers": 98938,
     "total_pending_retries": 2,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-24 05:36:12 UTC"
+    "gh_pages_synced_at": "2026-12-24 06:00:19 UTC"
   },
   "channels": [
     {
@@ -29,7 +29,7 @@
       "youtube_channel_url": "https://www.youtube.com/@meelyansnmyhands",
       "subscribers_count": 2690,
       "published_videos_count": 88,
-      "live_youtube_views": 4957665,
+      "live_youtube_views": 4957752,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Apr 07, 2026",
       "source_type": "youtube",
@@ -62,18 +62,18 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:43:21 UTC",
+        "expires_at": "2026-12-24 06:31:24 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
       "total_uploaded": 150,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 4957665,
+      "total_views": 4957752,
       "last_run_date": "2026-12-23 15:03:08",
       "last_run_status": "skipped",
       "last_run_message": "Channel 'channel_1' already completed all 2 automated API uploads today (max: 2). Skipping slot 2.",
@@ -780,11 +780,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:43:28 UTC",
+        "expires_at": "2026-12-24 06:31:24 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -1499,11 +1499,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:43:34 UTC",
+        "expires_at": "2026-12-24 06:31:24 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "failed",
       "slot2_today": "not_run",
@@ -2218,19 +2218,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:40:31 UTC",
+        "expires_at": "2026-12-24 06:31:24 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 71,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11972245,
-      "last_run_date": "2026-12-23 16:23:03",
+      "last_run_date": "2026-12-24 05:33:54",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2309,7 +2309,7 @@
         {
           "date": "2026-12-24",
           "short_date": "Dec 24",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -2689,7 +2689,7 @@
           "youtube_id": "IT1iOEPkPx4",
           "status": "uploaded",
           "upload_date": "2026-10-06",
-          "view_count": 6883,
+          "view_count": 6885,
           "title": "Can You Spot The Real Baby Hidden Among The Fluffy Teddy Bears? 🧸 #cutebaby #viral",
           "created_at": "2026-10-06 08:25:49",
           "rowid": 40
@@ -2819,7 +2819,7 @@
           "youtube_id": "fnlS7JeTxyA",
           "status": "uploaded",
           "upload_date": "2026-09-25",
-          "view_count": 2621665,
+          "view_count": 2621688,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-25 12:35:02",
           "rowid": 27
@@ -2849,7 +2849,7 @@
           "youtube_id": "GMnb5a5h-WE",
           "status": "uploaded",
           "upload_date": "2026-09-23",
-          "view_count": 22308,
+          "view_count": 22310,
           "title": "The Rise and FALL of Anime Abridging... #TheRiseand #Anime #Abridging #AnimeDoc #animeedit",
           "created_at": "2026-09-23 05:53:09",
           "rowid": 24
@@ -2869,7 +2869,7 @@
           "youtube_id": "i4r_X6ykv_4",
           "status": "uploaded",
           "upload_date": "2026-09-21",
-          "view_count": 31551,
+          "view_count": 31552,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #SmartTech",
           "created_at": "2026-09-21 17:34:14",
           "rowid": 22
@@ -2893,7 +2893,7 @@
       "youtube_channel_url": "https://www.youtube.com/@luvthuggaas",
       "subscribers_count": 488,
       "published_videos_count": 124,
-      "live_youtube_views": 785,
+      "live_youtube_views": 786,
       "owner_email": "khadijaammar284@gmail.com",
       "channel_created_at": "Sep 01, 2026",
       "source_type": "tiktok",
@@ -2926,11 +2926,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:40:29 UTC",
+        "expires_at": "2026-12-24 06:31:24 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -3600,7 +3600,7 @@
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3290,
       "published_videos_count": 86,
-      "live_youtube_views": 1225184,
+      "live_youtube_views": 1226983,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
       "source_type": "gdrive",
@@ -3659,18 +3659,18 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:40:30 UTC",
+        "expires_at": "2026-12-24 06:31:24 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
       "total_uploaded": 92,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1226979,
+      "total_views": 1227022,
       "last_run_date": "2026-12-23 16:45:21",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: L1yDJT4NYF8",
@@ -4050,7 +4050,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 574907,
+          "view_count": 574950,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4333,7 +4333,7 @@
       "youtube_channel_url": "https://www.youtube.com/@bunnyplanet-l6u",
       "subscribers_count": 16000,
       "published_videos_count": 128,
-      "live_youtube_views": 26391811,
+      "live_youtube_views": 26392199,
       "owner_email": "keenatimu@gmail.com",
       "channel_created_at": "Sep 17, 2026",
       "source_type": "gdrive",
@@ -4383,19 +4383,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:40:29 UTC",
+        "expires_at": "2026-12-24 06:31:24 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 131,
       "total_failed": 2,
       "total_pending_retry": 0,
-      "total_views": 26391811,
-      "last_run_date": "2026-12-23 16:29:48",
+      "total_views": 26392199,
+      "last_run_date": "2026-12-24 05:34:29",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4474,7 +4474,7 @@
         {
           "date": "2026-12-24",
           "short_date": "Dec 24",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5096,13 +5096,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "failed",
       "slot2_today": "not_run",
       "total_uploaded": 79,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-23 16:46:19",
+      "last_run_date": "2026-12-24 05:35:12",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5181,7 +5181,7 @@
         {
           "date": "2026-12-24",
           "short_date": "Dec 24",
-          "slot1": "not_run",
+          "slot1": "failed",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5767,7 +5767,7 @@
       ],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_21",
@@ -5821,19 +5821,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:40:35 UTC",
+        "expires_at": "2026-12-24 06:31:28 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 287695,
-      "last_run_date": "2026-12-23 16:46:26",
+      "last_run_date": "2026-12-24 05:35:15",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -5912,7 +5912,7 @@
         {
           "date": "2026-12-24",
           "short_date": "Dec 24",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6205,13 +6205,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-23 16:46:56",
+      "last_run_date": "2026-12-24 05:35:44",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6290,7 +6290,7 @@
         {
           "date": "2026-12-24",
           "short_date": "Dec 24",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6596,13 +6596,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-23 16:47:15",
+      "last_run_date": "2026-12-24 05:36:02",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6681,7 +6681,7 @@
         {
           "date": "2026-12-24",
           "short_date": "Dec 24",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6868,7 +6868,7 @@
       "youtube_channel_url": "https://www.youtube.com/@fivesecondwhatif",
       "subscribers_count": 1380,
       "published_videos_count": 10,
-      "live_youtube_views": 757020,
+      "live_youtube_views": 757024,
       "owner_email": "cappumarines@gmail.com",
       "channel_created_at": "Nov 01, 2026",
       "source_type": "local_folder",
@@ -6900,19 +6900,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-23 17:40:39 UTC",
+        "expires_at": "2026-12-24 06:31:30 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757025,
-      "last_run_date": "2026-12-23 16:47:22",
+      "last_run_date": "2026-12-24 05:36:10",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -6991,7 +6991,7 @@
         {
           "date": "2026-12-24",
           "short_date": "Dec 24",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -7168,7 +7168,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-24 05:34:24 UTC",
+    "timestamp": "2026-12-24 05:55:05 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
