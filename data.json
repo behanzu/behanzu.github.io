@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-24 11:53:08 UTC",
+    "timestamp_utc": "2026-12-24 12:26:00 UTC",
     "total_channels": 13,
     "active_channels": 5,
     "disabled_channels": 7,
@@ -10,14 +10,14 @@
     "error_channels": 1,
     "health_rate_percent": 80.0,
     "total_uploaded_videos": 1051,
-    "total_views_tracked": 211449704,
+    "total_views_tracked": 211449445,
     "total_subscribers": 98939,
     "total_pending_retries": 2,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-24 12:00:04 UTC"
+    "gh_pages_synced_at": "2026-12-24 12:31:57 UTC"
   },
   "channels": [
     {
@@ -223,7 +223,7 @@
           "youtube_id": "6XvU6tZIX2c",
           "status": "uploaded",
           "upload_date": "2026-12-24",
-          "view_count": 0,
+          "view_count": 2,
           "title": "This Fluffy White Cat Finds the Coziest Hiding Spot! 😺🤍 #whitecat #cutecats #funnycats #catlove #fyp",
           "created_at": "2026-12-24 11:47:54",
           "rowid": 152
@@ -233,7 +233,7 @@
           "youtube_id": "czjcb725g30",
           "status": "uploaded",
           "upload_date": "2026-12-23",
-          "view_count": 19,
+          "view_count": 23,
           "title": "These Cats Are Fascinated by a Giant Toy Fish! 😂😺🐟 #funnycats #cutecats #catvideo #catlove #cute",
           "created_at": "2026-12-23 14:48:28",
           "rowid": 151
@@ -253,7 +253,7 @@
           "youtube_id": "IX6XIRbRqgU",
           "status": "uploaded",
           "upload_date": "2026-12-18",
-          "view_count": 74,
+          "view_count": 75,
           "title": "This Cat's Adorable Little Routine Includes Playtime, Dinner & Ocean Views! 😺🌊❤️ #cutecat #catshorts",
           "created_at": "2026-12-18 18:51:29",
           "rowid": 149
@@ -780,11 +780,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-24 08:44:01 UTC",
+        "expires_at": "2026-12-24 12:50:30 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -1499,11 +1499,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-24 08:44:07 UTC",
+        "expires_at": "2026-12-24 12:50:30 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -3609,38 +3609,29 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 73,
-        "posted_count": 54,
-        "remaining_unposted": 19,
+        "total_in_drive": 50,
+        "posted_count": 44,
+        "remaining_unposted": 6,
         "videos_per_day": 1,
-        "days_buffer": 19.0,
+        "days_buffer": 6.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (19 videos ready)",
+        "stock_label": "HEALTHY (6 videos ready)",
         "unposted_videos": [
           "How Platypuses Hunt Using Electrolocation Sensors",
           "How Tardigrades Survive Vacuum Of Space",
           "How Trap Jaw Ants Snap Mandibles At 140 MPH",
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid",
-          "Why Do You Blush When Embarrassed",
-          "Why Do You Get Butterflies In Your Stomach",
-          "Why Do You Get Goosebumps",
-          "Why Farmers Girdle Fruit Trees",
-          "Why Female Praying Mantises Eat Males",
-          "Why Honeybees Die After Stinging You",
-          "Why Houseflies Vomit On Food Before Eating",
-          "Why Shouldnt You Eat Watermelon On Empty Stomach",
-          "Why Sloths Move So Slowly"
+          "How Wood Frogs Freeze Solid"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 19,
-        "total_available": 73,
-        "days_buffer": 19.0,
+        "remaining_unposted": 6,
+        "total_available": 50,
+        "days_buffer": 6.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -3670,7 +3661,7 @@
       "total_uploaded": 92,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1227790,
+      "total_views": 1227531,
       "last_run_date": "2026-12-23 16:45:21",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: L1yDJT4NYF8",
@@ -4050,7 +4041,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 575695,
+          "view_count": 575436,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -7168,7 +7159,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-24 11:53:08 UTC",
+    "timestamp": "2026-12-24 12:26:00 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
@@ -7336,9 +7327,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "healthy",
-          "remaining_unposted": 19,
-          "total_available": 73,
-          "days_buffer": 19.0,
+          "remaining_unposted": 6,
+          "total_available": 50,
+          "days_buffer": 6.0,
           "alert_message": null
         }
       },
@@ -7505,7 +7496,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 1,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7731,7 +7722,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 1,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
