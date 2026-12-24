@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-24 06:26:53 UTC",
+    "timestamp_utc": "2026-12-24 06:34:20 UTC",
     "total_channels": 13,
     "active_channels": 5,
     "disabled_channels": 7,
@@ -10,14 +10,14 @@
     "error_channels": 1,
     "health_rate_percent": 80.0,
     "total_uploaded_videos": 1050,
-    "total_views_tracked": 211448826,
+    "total_views_tracked": 211448839,
     "total_subscribers": 98938,
     "total_pending_retries": 2,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-24 06:34:06 UTC"
+    "gh_pages_synced_at": "2026-12-24 06:39:30 UTC"
   },
   "channels": [
     {
@@ -3670,7 +3670,7 @@
       "total_uploaded": 92,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1227080,
+      "total_views": 1227093,
       "last_run_date": "2026-12-23 16:45:21",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: L1yDJT4NYF8",
@@ -3930,7 +3930,7 @@
           "youtube_id": "AH6Qh11iUv8",
           "status": "uploaded",
           "upload_date": "2026-11-29",
-          "view_count": 214,
+          "view_count": 215,
           "title": "How Dung Beetles Navigate Using the Milky Way Galaxy #Shorts #Science #Facts",
           "created_at": "2026-11-29 16:51:17",
           "rowid": 81
@@ -4050,7 +4050,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 575008,
+          "view_count": 575020,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -5821,7 +5821,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-24 06:31:28 UTC",
+        "expires_at": "2026-12-24 07:27:44 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -6556,8 +6556,8 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "folder_title": "Step By Fix - All Videos",
-        "total_in_drive": 1,
-        "posted_count": 1,
+        "total_in_drive": 0,
+        "posted_count": 0,
         "remaining_unposted": 0,
         "videos_per_day": 1,
         "days_buffer": 0.0,
@@ -6570,7 +6570,7 @@
         "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "stock_status": "depleted",
         "remaining_unposted": 0,
-        "total_available": 1,
+        "total_available": 0,
         "days_buffer": 0.0,
         "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
       },
@@ -6900,7 +6900,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-24 06:31:30 UTC",
+        "expires_at": "2026-12-24 07:28:15 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -7168,7 +7168,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-24 06:26:53 UTC",
+    "timestamp": "2026-12-24 06:34:20 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
@@ -7336,9 +7336,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "healthy",
-          "remaining_unposted": 19,
-          "total_available": 73,
-          "days_buffer": 19.0,
+          "remaining_unposted": 6,
+          "total_available": 50,
+          "days_buffer": 6.0,
           "alert_message": null
         }
       },
@@ -7383,7 +7383,7 @@
         "uploads_yesterday": 0,
         "missed_posting": true,
         "error_detail": "Channel is currently set to IDLE (Paused).",
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
         "action_description": null,
@@ -7438,8 +7438,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: DreamyDings",
         "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
@@ -7505,7 +7505,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 1,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7522,8 +7522,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
@@ -7664,8 +7664,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: DreamyDings",
         "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
@@ -7731,7 +7731,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 1,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7748,8 +7748,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
