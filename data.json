@@ -1,15 +1,15 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-26 15:17:42 UTC",
+    "timestamp_utc": "2026-12-26 15:24:36 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
     "idle_channels": 8,
-    "today_completed_channels": 0,
+    "today_completed_channels": 1,
     "token_warnings": 0,
-    "error_channels": 0,
-    "health_rate_percent": 100.0,
-    "total_uploaded_videos": 1058,
+    "error_channels": 1,
+    "health_rate_percent": 75.0,
+    "total_uploaded_videos": 1059,
     "total_views_tracked": 211491683,
     "total_subscribers": 98939,
     "total_pending_retries": 1,
@@ -17,7 +17,7 @@
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-26 15:21:26 UTC"
+    "gh_pages_synced_at": "2026-12-26 15:30:30 UTC"
   },
   "channels": [
     {
@@ -3588,7 +3588,7 @@
       "youtube_handle": "@curiotomy",
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3290,
-      "published_videos_count": 87,
+      "published_videos_count": 88,
       "live_youtube_views": 1237857,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
@@ -3599,14 +3599,13 @@
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
         "total_in_drive": 50,
-        "posted_count": 45,
-        "remaining_unposted": 5,
+        "posted_count": 46,
+        "remaining_unposted": 4,
         "videos_per_day": 1,
-        "days_buffer": 5.0,
+        "days_buffer": 4.0,
         "stock_status": "low_stock",
-        "stock_label": "LOW STOCK (5 videos left)",
+        "stock_label": "LOW STOCK (4 videos left)",
         "unposted_videos": [
-          "How Tardigrades Survive Vacuum Of Space",
           "How Trap Jaw Ants Snap Mandibles At 140 MPH",
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
@@ -3617,9 +3616,9 @@
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 5,
+        "remaining_unposted": 4,
         "total_available": 50,
-        "days_buffer": 5.0,
+        "days_buffer": 4.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -3644,15 +3643,15 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 93,
+      "total_uploaded": 94,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 1237857,
-      "last_run_date": "2026-12-24 16:32:54",
+      "last_run_date": "2026-12-26 15:16:22",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: jDycHKua6y8",
+      "last_run_message": "Uploaded YouTube ID: FxcDLZttQUo",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-17",
@@ -3729,9 +3728,9 @@
         {
           "date": "2026-12-26",
           "short_date": "Dec 26",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -3789,11 +3788,21 @@
           "short_date": "Dec 26",
           "day_name": "Sat",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "1UB6xLZfpNCEVmCtyNbwhtbXssj3jejOb",
+          "youtube_id": "FxcDLZttQUo",
+          "status": "uploaded",
+          "upload_date": "2026-12-26",
+          "view_count": 0,
+          "title": "How Tardigrades Survive Vacuum of Space #Shorts #Science #Facts",
+          "created_at": "2026-12-26 15:16:22",
+          "rowid": 94
+        },
         {
           "tiktok_id": "1U5URZMg7muciMppzvcpv7jNZ6kzORQ0N",
           "youtube_id": "jDycHKua6y8",
@@ -4039,7 +4048,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 584171,
+          "view_count": 584184,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4283,16 +4292,6 @@
           "title": "How Potter Wasps Build Mud Jug Nests #Shorts #Science #Facts",
           "created_at": "2026-10-20 04:45:56",
           "rowid": 45
-        },
-        {
-          "tiktok_id": "1Jps9Y5Hi04Xph5PTAoA8YRw05AXGBDfK",
-          "youtube_id": "B_I1-NzSqxc",
-          "status": "uploaded",
-          "upload_date": "2026-10-19",
-          "view_count": 120,
-          "title": "How Mosquitoes Develop in Water #Shorts #Science #Facts",
-          "created_at": "2026-10-19 16:31:35",
-          "rowid": 44
         }
       ],
       "pending_retry_items": [],
@@ -4301,7 +4300,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 17, 2026",
-      "overall_status": "active"
+      "overall_status": "completed_today"
     },
     {
       "channel_id": "channel_15",
@@ -4368,13 +4367,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 131,
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26394399,
-      "last_run_date": "2026-12-24 07:44:24",
+      "last_run_date": "2026-12-26 15:17:10",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4453,7 +4452,7 @@
         {
           "date": "2026-12-26",
           "short_date": "Dec 26",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5075,13 +5074,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
-      "slot2_today": "not_run",
+      "slot1_today": "failed",
+      "slot2_today": "failed",
       "total_uploaded": 79,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-24 16:39:37",
+      "last_run_date": "2026-12-26 15:19:16",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5160,8 +5159,8 @@
         {
           "date": "2026-12-26",
           "short_date": "Dec 26",
-          "slot1": "not_run",
-          "slot2": "not_run",
+          "slot1": "failed",
+          "slot2": "failed",
           "uploads_count": 0,
           "views_gained": 0
         }
@@ -5746,7 +5745,7 @@
       ],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_21",
@@ -5806,13 +5805,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 288159,
-      "last_run_date": "2026-12-24 07:45:14",
+      "last_run_date": "2026-12-26 15:19:21",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -5891,7 +5890,7 @@
         {
           "date": "2026-12-26",
           "short_date": "Dec 26",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6184,13 +6183,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-24 07:45:43",
+      "last_run_date": "2026-12-26 15:19:55",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6269,7 +6268,7 @@
         {
           "date": "2026-12-26",
           "short_date": "Dec 26",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6575,13 +6574,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-24 07:46:02",
+      "last_run_date": "2026-12-26 15:20:33",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6660,7 +6659,7 @@
         {
           "date": "2026-12-26",
           "short_date": "Dec 26",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6885,13 +6884,13 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757042,
-      "last_run_date": "2026-12-24 07:46:09",
+      "last_run_date": "2026-12-26 15:20:43",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -6970,7 +6969,7 @@
         {
           "date": "2026-12-26",
           "short_date": "Dec 26",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -7147,7 +7146,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-26 15:17:42 UTC",
+    "timestamp": "2026-12-26 15:24:36 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
