@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-27 14:24:10 UTC",
+    "timestamp_utc": "2026-12-27 14:30:52 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -10,14 +10,14 @@
     "error_channels": 1,
     "health_rate_percent": 75.0,
     "total_uploaded_videos": 1064,
-    "total_views_tracked": 211506169,
+    "total_views_tracked": 211506187,
     "total_subscribers": 98949,
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-27 15:40:08 UTC"
+    "gh_pages_synced_at": "2026-12-27 15:40:26 UTC"
   },
   "channels": [
     {
@@ -2926,7 +2926,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38748,
-      "last_run_date": "2026-12-27 14:16:25",
+      "last_run_date": "2026-12-27 14:21:14",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_5.",
       "daily_sheet_10_days": [
@@ -3648,7 +3648,7 @@
       "total_uploaded": 94,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1242606,
+      "total_views": 1242624,
       "last_run_date": "2026-12-26 15:16:22",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: FxcDLZttQUo",
@@ -4048,7 +4048,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 587304,
+          "view_count": 587322,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -5080,7 +5080,7 @@
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-27 14:01:21",
+      "last_run_date": "2026-12-27 14:22:51",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5811,7 +5811,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 288314,
-      "last_run_date": "2026-12-27 13:53:05",
+      "last_run_date": "2026-12-27 14:23:24",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -6189,7 +6189,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-27 13:53:39",
+      "last_run_date": "2026-12-27 14:23:56",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6580,7 +6580,7 @@
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-27 13:54:27",
+      "last_run_date": "2026-12-27 14:24:30",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6890,7 +6890,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757053,
-      "last_run_date": "2026-12-27 13:54:37",
+      "last_run_date": "2026-12-27 14:24:39",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -7146,7 +7146,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-27 14:24:10 UTC",
+    "timestamp": "2026-12-27 14:30:52 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7500,8 +7500,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
@@ -7754,8 +7754,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
