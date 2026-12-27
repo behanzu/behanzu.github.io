@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-27 13:07:43 UTC",
+    "timestamp_utc": "2026-12-27 13:13:50 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -9,15 +9,15 @@
     "token_warnings": 0,
     "error_channels": 1,
     "health_rate_percent": 75.0,
-    "total_uploaded_videos": 1061,
-    "total_views_tracked": 211505305,
+    "total_uploaded_videos": 1062,
+    "total_views_tracked": 211505335,
     "total_subscribers": 98949,
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-27 13:14:48 UTC"
+    "gh_pages_synced_at": "2026-12-27 13:15:21 UTC"
   },
   "channels": [
     {
@@ -28,7 +28,7 @@
       "youtube_handle": "@meelyansnmyhands",
       "youtube_channel_url": "https://www.youtube.com/@meelyansnmyhands",
       "subscribers_count": 2690,
-      "published_videos_count": 91,
+      "published_videos_count": 92,
       "live_youtube_views": 4958136,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Apr 07, 2026",
@@ -62,21 +62,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:36 UTC",
+        "expires_at": "2026-12-27 14:03:42 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 153,
+      "total_uploaded": 154,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 4958136,
-      "last_run_date": "2026-12-26 15:21:24",
-      "last_run_status": "skipped",
-      "last_run_message": "Channel 'channel_1' already completed all 2 automated API uploads today (max: 2). Skipping slot 2.",
+      "last_run_date": "2026-12-27 13:04:57",
+      "last_run_status": "success",
+      "last_run_message": "Uploaded YouTube ID: NRzrjG7smqE",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-18",
@@ -153,9 +153,9 @@
         {
           "date": "2026-12-27",
           "short_date": "Dec 27",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -213,11 +213,21 @@
           "short_date": "Dec 27",
           "day_name": "Sun",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "L_WKXyIE9-0",
+          "youtube_id": "NRzrjG7smqE",
+          "status": "uploaded",
+          "upload_date": "2026-12-27",
+          "view_count": 0,
+          "title": "This Fluffy Cat Is Fascinated by a Miniature Hot Air Balloon! 😺🎈 #fluffycat #cutecat #catlove #fyp",
+          "created_at": "2026-12-27 13:04:57",
+          "rowid": 155
+        },
         {
           "tiktok_id": "3s0kJ7pDE-w",
           "youtube_id": "8aPX--mAAwU",
@@ -707,16 +717,6 @@
           "title": "When you refuse to share your sundae with your little brother 😂 #Shorts #Baby #CuteBaby",
           "created_at": "2026-11-01 00:46:53",
           "rowid": 106
-        },
-        {
-          "tiktok_id": "yt_WMqjfIUSbBI",
-          "youtube_id": "WMqjfIUSbBI",
-          "status": "uploaded",
-          "upload_date": "2026-10-31",
-          "view_count": 261,
-          "title": "He said \"I got this\" and wouldn't let his little brother help… then THIS happened 🌪️😭 Little",
-          "created_at": "2026-10-31 05:08:12",
-          "rowid": 105
         }
       ],
       "pending_retry_items": [],
@@ -780,11 +780,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:35 UTC",
+        "expires_at": "2026-12-27 14:03:42 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -792,7 +792,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106485227,
-      "last_run_date": "2026-12-27 06:43:32",
+      "last_run_date": "2026-12-27 13:05:12",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1081,7 +1081,7 @@
           "youtube_id": "GqGD8QJkqYU",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 8373,
+          "view_count": 8374,
           "title": "Strawberry Lemonade, Oreo Milkshake & Whipped Dalgona Coffee | ASMR Drinks 🍓🥤☕ #dalgonacoffee",
           "created_at": "2026-11-17 18:33:56",
           "rowid": 150
@@ -1351,7 +1351,7 @@
           "youtube_id": "9OBFDPFb98k",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 38311,
+          "view_count": 38313,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 123
@@ -1401,7 +1401,7 @@
           "youtube_id": "YyP6i5pdBVQ",
           "status": "uploaded",
           "upload_date": "2026-11-05",
-          "view_count": 13484,
+          "view_count": 13485,
           "title": "Found a sleepy little panda napping in the crib and then he woke up #cutebaby #babycostume",
           "created_at": "2026-11-05 16:50:45",
           "rowid": 118
@@ -1499,11 +1499,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:35 UTC",
+        "expires_at": "2026-12-27 14:03:42 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2206,11 +2206,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:36 UTC",
+        "expires_at": "2026-12-27 14:03:43 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2218,7 +2218,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11973093,
-      "last_run_date": "2026-12-27 06:46:09",
+      "last_run_date": "2026-12-27 13:07:25",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2787,7 +2787,7 @@
           "youtube_id": "7LtxHZn95No",
           "status": "uploaded",
           "upload_date": "2026-09-27",
-          "view_count": 14920,
+          "view_count": 14921,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #Baby #SmartTech",
           "created_at": "2026-09-27 05:47:24",
           "rowid": 29
@@ -2807,7 +2807,7 @@
           "youtube_id": "fnlS7JeTxyA",
           "status": "uploaded",
           "upload_date": "2026-09-25",
-          "view_count": 2621858,
+          "view_count": 2621862,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-25 12:35:02",
           "rowid": 27
@@ -2914,11 +2914,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:36 UTC",
+        "expires_at": "2026-12-27 14:03:42 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2926,7 +2926,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38748,
-      "last_run_date": "2026-12-27 06:48:48",
+      "last_run_date": "2026-12-27 13:10:05",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_5.",
       "daily_sheet_10_days": [
@@ -3637,18 +3637,18 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:36 UTC",
+        "expires_at": "2026-12-27 14:03:42 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
       "total_uploaded": 94,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1242169,
+      "total_views": 1242199,
       "last_run_date": "2026-12-26 15:16:22",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: FxcDLZttQUo",
@@ -3798,7 +3798,7 @@
           "youtube_id": "FxcDLZttQUo",
           "status": "uploaded",
           "upload_date": "2026-12-26",
-          "view_count": 1827,
+          "view_count": 1825,
           "title": "How Tardigrades Survive Vacuum of Space #Shorts #Science #Facts",
           "created_at": "2026-12-26 15:16:22",
           "rowid": 94
@@ -3808,7 +3808,7 @@
           "youtube_id": "jDycHKua6y8",
           "status": "uploaded",
           "upload_date": "2026-12-24",
-          "view_count": 1294,
+          "view_count": 1292,
           "title": "How Platypuses Hunt Using Electrolocation Sensors #Shorts #Science #Facts",
           "created_at": "2026-12-24 16:32:54",
           "rowid": 93
@@ -3818,7 +3818,7 @@
           "youtube_id": "L1yDJT4NYF8",
           "status": "uploaded",
           "upload_date": "2026-12-23",
-          "view_count": 114,
+          "view_count": 113,
           "title": "How Pit Vipers See in Infrared #Shorts #Science #Facts",
           "created_at": "2026-12-23 16:45:21",
           "rowid": 92
@@ -4048,7 +4048,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 586864,
+          "view_count": 586899,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4361,11 +4361,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:36 UTC",
+        "expires_at": "2026-12-27 14:03:42 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -4373,7 +4373,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26394783,
-      "last_run_date": "2026-12-27 06:48:51",
+      "last_run_date": "2026-12-27 13:12:55",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4822,7 +4822,7 @@
           "youtube_id": "0gipNOK-ejc",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 47651,
+          "view_count": 47652,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-19 16:48:15",
           "rowid": 103
@@ -4842,7 +4842,7 @@
           "youtube_id": "SsUeNe44Q70",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 7685,
+          "view_count": 7688,
           "title": "Baby Giraffe Surprise! Not The Only One 🦒 #shorts #cutebaby #viral",
           "created_at": "2026-11-18 06:33:21",
           "rowid": 101
@@ -4882,7 +4882,7 @@
           "youtube_id": "ykfoso1onGU",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 29450,
+          "view_count": 29464,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 97
@@ -5799,11 +5799,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:42 UTC",
+        "expires_at": "2026-12-27 14:03:53 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -6534,8 +6534,8 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "folder_title": "Step By Fix - All Videos",
-        "total_in_drive": 0,
-        "posted_count": 0,
+        "total_in_drive": 1,
+        "posted_count": 1,
         "remaining_unposted": 0,
         "videos_per_day": 1,
         "days_buffer": 0.0,
@@ -6548,7 +6548,7 @@
         "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "stock_status": "depleted",
         "remaining_unposted": 0,
-        "total_available": 0,
+        "total_available": 1,
         "days_buffer": 0.0,
         "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
       },
@@ -6878,11 +6878,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 07:12:45 UTC",
+        "expires_at": "2026-12-27 14:04:02 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -7146,7 +7146,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-27 13:07:43 UTC",
+    "timestamp": "2026-12-27 13:13:50 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7483,7 +7483,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 0,
+          "total_available": 1,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7737,7 +7737,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 0,
+          "total_available": 1,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
