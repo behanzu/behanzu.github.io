@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-27 14:30:52 UTC",
+    "timestamp_utc": "2026-12-27 15:45:32 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -10,14 +10,14 @@
     "error_channels": 1,
     "health_rate_percent": 75.0,
     "total_uploaded_videos": 1064,
-    "total_views_tracked": 211506187,
+    "total_views_tracked": 211510171,
     "total_subscribers": 98949,
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-27 15:45:53 UTC"
+    "gh_pages_synced_at": "2026-12-27 15:49:33 UTC"
   },
   "channels": [
     {
@@ -62,21 +62,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 15:02:51 UTC",
+        "expires_at": "2026-12-27 16:39:58 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
         "is_expired": false
       },
       "slot1_today": "success",
-      "slot2_today": "not_run",
+      "slot2_today": "skipped",
       "total_uploaded": 154,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 4958136,
-      "last_run_date": "2026-12-27 13:04:57",
-      "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: NRzrjG7smqE",
+      "last_run_date": "2026-12-27 15:40:06",
+      "last_run_status": "skipped",
+      "last_run_message": "Channel 'channel_1' already completed all 2 automated API uploads today (max: 2). Skipping slot 2.",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-18",
@@ -154,7 +154,7 @@
           "date": "2026-12-27",
           "short_date": "Dec 27",
           "slot1": "success",
-          "slot2": "not_run",
+          "slot2": "skipped",
           "uploads_count": 1,
           "views_gained": 0
         }
@@ -253,7 +253,7 @@
           "youtube_id": "6XvU6tZIX2c",
           "status": "uploaded",
           "upload_date": "2026-12-24",
-          "view_count": 10,
+          "view_count": 11,
           "title": "This Fluffy White Cat Finds the Coziest Hiding Spot! 😺🤍 #whitecat #cutecats #funnycats #catlove #fyp",
           "created_at": "2026-12-24 11:47:54",
           "rowid": 152
@@ -553,7 +553,7 @@
           "youtube_id": "-loNQITt25E",
           "status": "uploaded",
           "upload_date": "2026-11-03",
-          "view_count": 281,
+          "view_count": 282,
           "title": "This Orange Cat Has Its Own Tropical Hideaway! 🐱🌴#shorts #orangecat #luxurypets #catlife #catlove",
           "created_at": "2026-11-03 00:03:18",
           "rowid": 122
@@ -736,7 +736,7 @@
       "youtube_channel_url": "https://www.youtube.com/@notachefofficialy",
       "subscribers_count": 67000,
       "published_videos_count": 136,
-      "live_youtube_views": 106485227,
+      "live_youtube_views": 106488771,
       "owner_email": "baarakhaaan@gmail.com",
       "channel_created_at": "Aug 30, 2026",
       "source_type": "gdrive",
@@ -780,7 +780,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 15:02:55 UTC",
+        "expires_at": "2026-12-27 16:40:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -791,8 +791,8 @@
       "total_uploaded": 157,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 106485227,
-      "last_run_date": "2026-12-27 14:06:34",
+      "total_views": 106488771,
+      "last_run_date": "2026-12-27 15:40:24",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1041,7 +1041,7 @@
           "youtube_id": "vOV1PuDEbgc",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 12971,
+          "view_count": 12972,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-19 16:48:14",
           "rowid": 154
@@ -1051,7 +1051,7 @@
           "youtube_id": "eO4QICa5Wbw",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 11769,
+          "view_count": 11770,
           "title": "Virgin Mojito, Cucumber Lime Mocktail, Peach Ice Tea & Lemonade | Refreshing ASMR 🍹🥒🍑 #mojito",
           "created_at": "2026-11-19 16:48:14",
           "rowid": 153
@@ -1101,7 +1101,7 @@
           "youtube_id": "7XwPJahtAHw",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 6091,
+          "view_count": 6090,
           "title": "Shrimp Tacos & Loaded Skillet Nachos | Ultimate Cheese Pull ASMR 🌮🧀 V #cutebaby #babycostume",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 148
@@ -1301,7 +1301,7 @@
           "youtube_id": "EG2mGZN9qSw",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 411453,
+          "view_count": 411454,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 03:58:13",
           "rowid": 128
@@ -1401,7 +1401,7 @@
           "youtube_id": "YyP6i5pdBVQ",
           "status": "uploaded",
           "upload_date": "2026-11-05",
-          "view_count": 13485,
+          "view_count": 13486,
           "title": "Found a sleepy little panda napping in the crib and then he woke up #cutebaby #babycostume",
           "created_at": "2026-11-05 16:50:45",
           "rowid": 118
@@ -1455,7 +1455,7 @@
       "youtube_channel_url": "https://www.youtube.com/@babygiggles-j8o",
       "subscribers_count": 1610,
       "published_videos_count": 102,
-      "live_youtube_views": 3181887,
+      "live_youtube_views": 3181909,
       "owner_email": "mrsabdulmateen36@gmail.com",
       "channel_created_at": "Sep 01, 2026",
       "source_type": "gdrive",
@@ -1499,19 +1499,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 15:03:00 UTC",
+        "expires_at": "2026-12-27 16:40:32 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
         "is_expired": false
       },
       "slot1_today": "no_content",
-      "slot2_today": "not_run",
+      "slot2_today": "no_content",
       "total_uploaded": 103,
       "total_failed": 2,
       "total_pending_retry": 0,
-      "total_views": 3181887,
-      "last_run_date": "2026-12-27 14:07:13",
+      "total_views": 3181909,
+      "last_run_date": "2026-12-27 15:41:44",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_3.",
       "daily_sheet_10_days": [
@@ -1591,7 +1591,7 @@
           "date": "2026-12-27",
           "short_date": "Dec 27",
           "slot1": "no_content",
-          "slot2": "not_run",
+          "slot2": "no_content",
           "uploads_count": 0,
           "views_gained": 0
         }
@@ -2210,7 +2210,7 @@
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": false
+        "is_expired": true
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2918,7 +2918,7 @@
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": false
+        "is_expired": true
       },
       "slot1_today": "no_content",
       "slot2_today": "no_content",
@@ -3641,14 +3641,14 @@
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": false
+        "is_expired": true
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
       "total_uploaded": 94,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1242624,
+      "total_views": 1243020,
       "last_run_date": "2026-12-26 15:16:22",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: FxcDLZttQUo",
@@ -3798,7 +3798,7 @@
           "youtube_id": "FxcDLZttQUo",
           "status": "uploaded",
           "upload_date": "2026-12-26",
-          "view_count": 1825,
+          "view_count": 1901,
           "title": "How Tardigrades Survive Vacuum of Space #Shorts #Science #Facts",
           "created_at": "2026-12-26 15:16:22",
           "rowid": 94
@@ -3818,7 +3818,7 @@
           "youtube_id": "L1yDJT4NYF8",
           "status": "uploaded",
           "upload_date": "2026-12-23",
-          "view_count": 113,
+          "view_count": 114,
           "title": "How Pit Vipers See in Infrared #Shorts #Science #Facts",
           "created_at": "2026-12-23 16:45:21",
           "rowid": 92
@@ -3838,7 +3838,7 @@
           "youtube_id": "HQG67JdU1W0",
           "status": "uploaded",
           "upload_date": "2026-12-18",
-          "view_count": 9,
+          "view_count": 10,
           "title": "How Owls Fly in Silence #Shorts #Science #Facts",
           "created_at": "2026-12-18 19:02:13",
           "rowid": 90
@@ -3938,7 +3938,7 @@
           "youtube_id": "-kXTNHEyyhE",
           "status": "uploaded",
           "upload_date": "2026-11-28",
-          "view_count": 302,
+          "view_count": 303,
           "title": "How Desert Sand Vipers Move Via Sidewinding #Shorts #Science #Facts",
           "created_at": "2026-11-28 07:37:20",
           "rowid": 80
@@ -4028,7 +4028,7 @@
           "youtube_id": "33PzWR1-anA",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 207,
+          "view_count": 208,
           "title": "😂 The Baby TOOK His Job Seriously! 😤👶 | Funniest Baby Instructions",
           "created_at": "2026-11-12 03:48:10",
           "rowid": 71
@@ -4048,7 +4048,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 587322,
+          "view_count": 587638,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4365,7 +4365,7 @@
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": false
+        "is_expired": true
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -5080,7 +5080,7 @@
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-27 14:22:51",
+      "last_run_date": "2026-12-27 14:32:04",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5803,14 +5803,14 @@
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": false
+        "is_expired": true
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 288314,
+      "total_views": 288336,
       "last_run_date": "2026-12-27 14:23:24",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
@@ -5960,7 +5960,7 @@
           "youtube_id": "iK3AAEzZw04",
           "status": "uploaded",
           "upload_date": "2026-12-04",
-          "view_count": 32929,
+          "view_count": 32931,
           "title": "The Last Doorbell is GIANT 😱🔔",
           "created_at": "2026-12-04 13:58:42",
           "rowid": 16
@@ -5970,7 +5970,7 @@
           "youtube_id": "Ebu17_GNFxo",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 16595,
+          "view_count": 16597,
           "title": "The Last Doorbell is FROZEN 😱❄️",
           "created_at": "2026-12-03 14:22:14",
           "rowid": 15
@@ -5980,7 +5980,7 @@
           "youtube_id": "FrWB2HINnKA",
           "status": "uploaded",
           "upload_date": "2026-12-01",
-          "view_count": 2915,
+          "view_count": 2919,
           "title": "The Last Doorbell is a MAGNET 😱🧲",
           "created_at": "2026-12-01 17:36:44",
           "rowid": 14
@@ -6010,7 +6010,7 @@
           "youtube_id": "DU9yrWvt7sY",
           "status": "uploaded",
           "upload_date": "2026-11-24",
-          "view_count": 21708,
+          "view_count": 21710,
           "title": "From Old Doorbell Sound to DISCO 🪩🔔",
           "created_at": "2026-11-24 06:14:41",
           "rowid": 11
@@ -6060,7 +6060,7 @@
           "youtube_id": "0FlulwwDjo4",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 10699,
+          "view_count": 10711,
           "title": "Don't Press the Red Doorbell 😨🔴",
           "created_at": "2026-11-14 05:21:24",
           "rowid": 6
@@ -6070,7 +6070,7 @@
           "youtube_id": "Bz1S3vzqDc8",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 32844,
+          "view_count": 32846,
           "title": "From Gross Doorbell Sound to Final 🤢💥",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 5
@@ -6090,7 +6090,7 @@
           "youtube_id": "OMSfPBzXJgI",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 30297,
+          "view_count": 30295,
           "title": "Washing Machine vs Cute Doorbell Sounds 😳",
           "created_at": "2026-11-12 09:59:20",
           "rowid": 3
@@ -6846,7 +6846,7 @@
       "youtube_channel_url": "https://www.youtube.com/@fivesecondwhatif",
       "subscribers_count": 1380,
       "published_videos_count": 10,
-      "live_youtube_views": 757047,
+      "live_youtube_views": 757051,
       "owner_email": "cappumarines@gmail.com",
       "channel_created_at": "Nov 01, 2026",
       "source_type": "local_folder",
@@ -6878,7 +6878,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-27 15:05:31 UTC",
+        "expires_at": "2026-12-27 16:40:15 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -7146,7 +7146,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-27 14:30:52 UTC",
+    "timestamp": "2026-12-27 15:45:32 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7500,8 +7500,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
@@ -7754,8 +7754,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
