@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-27 03:21:26 UTC",
+    "timestamp_utc": "2026-12-27 03:27:07 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -17,7 +17,7 @@
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-27 03:28:15 UTC"
+    "gh_pages_synced_at": "2026-12-27 03:28:49 UTC"
   },
   "channels": [
     {
@@ -792,7 +792,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106476712,
-      "last_run_date": "2026-12-27 02:52:34",
+      "last_run_date": "2026-12-27 03:23:30",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1011,7 +1011,7 @@
           "youtube_id": "ip3BJKi3Ino",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 12842,
+          "view_count": 12843,
           "title": "Crispy Snacks Compilation 🍗 | Crunchy ASMR #cutebaby #babycostume",
           "created_at": "2026-11-20 05:21:53",
           "rowid": 157
@@ -1511,7 +1511,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 3181861,
-      "last_run_date": "2026-12-27 02:53:04",
+      "last_run_date": "2026-12-27 03:24:07",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_3.",
       "daily_sheet_10_days": [
@@ -3598,38 +3598,27 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 73,
-        "posted_count": 56,
-        "remaining_unposted": 17,
+        "total_in_drive": 50,
+        "posted_count": 46,
+        "remaining_unposted": 4,
         "videos_per_day": 1,
-        "days_buffer": 17.0,
-        "stock_status": "healthy",
-        "stock_label": "HEALTHY (17 videos ready)",
+        "days_buffer": 4.0,
+        "stock_status": "low_stock",
+        "stock_label": "LOW STOCK (4 videos left)",
         "unposted_videos": [
           "How Trap Jaw Ants Snap Mandibles At 140 MPH",
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid",
-          "Why Do You Blush When Embarrassed",
-          "Why Do You Get Butterflies In Your Stomach",
-          "Why Do You Get Goosebumps",
-          "Why Farmers Girdle Fruit Trees",
-          "Why Female Praying Mantises Eat Males",
-          "Why Honeybees Die After Stinging You",
-          "Why Houseflies Vomit On Food Before Eating",
-          "Why Shouldnt You Eat Watermelon On Empty Stomach",
-          "Why Sloths Move So Slowly",
-          "Why Sugarcane Is Burned Before Harvest",
-          "Why Woodpeckers Dont Get Brain Damage"
+          "How Wood Frogs Freeze Solid"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 17,
-        "total_available": 73,
-        "days_buffer": 17.0,
+        "remaining_unposted": 4,
+        "total_available": 50,
+        "days_buffer": 4.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -6545,8 +6534,8 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "folder_title": "Step By Fix - All Videos",
-        "total_in_drive": 1,
-        "posted_count": 1,
+        "total_in_drive": 0,
+        "posted_count": 0,
         "remaining_unposted": 0,
         "videos_per_day": 1,
         "days_buffer": 0.0,
@@ -6559,7 +6548,7 @@
         "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "stock_status": "depleted",
         "remaining_unposted": 0,
-        "total_available": 1,
+        "total_available": 0,
         "days_buffer": 0.0,
         "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
       },
@@ -7157,7 +7146,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-27 03:21:26 UTC",
+    "timestamp": "2026-12-27 03:27:07 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7325,9 +7314,9 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "healthy",
-          "remaining_unposted": 17,
-          "total_available": 73,
-          "days_buffer": 17.0,
+          "remaining_unposted": 4,
+          "total_available": 50,
+          "days_buffer": 4.0,
           "alert_message": null
         }
       },
@@ -7494,7 +7483,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 1,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7748,7 +7737,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 1,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
