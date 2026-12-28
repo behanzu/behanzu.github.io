@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-28 09:10:29 UTC",
+    "timestamp_utc": "2026-12-28 09:15:43 UTC",
     "total_channels": 13,
     "active_channels": 3,
     "disabled_channels": 9,
@@ -15,9 +15,9 @@
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
-    "content_low_channels": 0,
-    "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-28 09:16:53 UTC"
+    "content_low_channels": 1,
+    "content_alerts_count": 1,
+    "gh_pages_synced_at": "2026-12-28 09:17:25 UTC"
   },
   "channels": [
     {
@@ -3599,39 +3599,27 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 73,
-        "posted_count": 57,
-        "remaining_unposted": 16,
+        "total_in_drive": 50,
+        "posted_count": 47,
+        "remaining_unposted": 3,
         "videos_per_day": 1,
-        "days_buffer": 16.0,
-        "stock_status": "healthy",
-        "stock_label": "HEALTHY (16 videos ready)",
+        "days_buffer": 3.0,
+        "stock_status": "low_stock",
+        "stock_label": "LOW STOCK (3 videos left)",
         "unposted_videos": [
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid",
-          "Why Do You Blush When Embarrassed",
-          "Why Do You Get Butterflies In Your Stomach",
-          "Why Do You Get Goosebumps",
-          "Why Farmers Girdle Fruit Trees",
-          "Why Female Praying Mantises Eat Males",
-          "Why Honeybees Die After Stinging You",
-          "Why Houseflies Vomit On Food Before Eating",
-          "Why Shouldnt You Eat Watermelon On Empty Stomach",
-          "Why Sloths Move So Slowly",
-          "Why Sugarcane Is Burned Before Harvest",
-          "Why Woodpeckers Dont Get Brain Damage",
-          "Why You Cant Tickle Yourself"
+          "How Wood Frogs Freeze Solid"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-        "stock_status": "healthy",
-        "remaining_unposted": 16,
-        "total_available": 73,
-        "days_buffer": 16.0,
-        "alert_message": null
+        "stock_status": "low_stock",
+        "remaining_unposted": 3,
+        "total_available": 50,
+        "days_buffer": 3.0,
+        "alert_message": "Only 3 unposted videos remaining in Google Drive (~3.0 days left). Add more videos soon."
       },
       "is_monetized": false,
       "monetized_date": null,
@@ -3810,7 +3798,7 @@
           "youtube_id": "UBYZVnt_HK0",
           "status": "uploaded",
           "upload_date": "2026-12-27",
-          "view_count": 651,
+          "view_count": 673,
           "title": "How Trap Jaw Ants Snap Mandibles at 140 Mph #Shorts #Science #Facts",
           "created_at": "2026-12-27 16:41:00",
           "rowid": 95
@@ -4070,7 +4058,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 589511,
+          "view_count": 589515,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -7158,9 +7146,9 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-28 09:10:29 UTC",
+    "timestamp": "2026-12-28 09:15:43 UTC",
     "total_channels": 13,
-    "healthy_count": 1,
+    "healthy_count": 0,
     "auto_healed_count": 0,
     "action_required_count": 10,
     "channels": [
@@ -7310,13 +7298,13 @@
         "profile_code": "Behanzu",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "healthy",
+        "status": "monitoring",
         "token_status": "valid",
         "last_upload_date": "2026-12-27",
         "uploads_today": 0,
         "uploads_yesterday": 1,
         "missed_posting": false,
-        "error_detail": null,
+        "error_detail": "Only 3 unposted videos remaining in Google Drive (~3.0 days left). Add more videos soon.",
         "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
@@ -7325,11 +7313,11 @@
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-          "stock_status": "healthy",
-          "remaining_unposted": 16,
-          "total_available": 73,
-          "days_buffer": 16.0,
-          "alert_message": null
+          "stock_status": "low_stock",
+          "remaining_unposted": 3,
+          "total_available": 50,
+          "days_buffer": 3.0,
+          "alert_message": "Only 3 unposted videos remaining in Google Drive (~3.0 days left). Add more videos soon."
         }
       },
       {
