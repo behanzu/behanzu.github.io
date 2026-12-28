@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-28 08:49:45 UTC",
+    "timestamp_utc": "2026-12-28 08:54:54 UTC",
     "total_channels": 13,
     "active_channels": 3,
     "disabled_channels": 9,
@@ -15,9 +15,9 @@
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
-    "content_low_channels": 1,
-    "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-28 08:52:09 UTC"
+    "content_low_channels": 0,
+    "content_alerts_count": 0,
+    "gh_pages_synced_at": "2026-12-28 09:00:16 UTC"
   },
   "channels": [
     {
@@ -62,11 +62,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 07:42:29 UTC",
+        "expires_at": "2026-12-28 09:46:44 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -781,11 +781,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 07:42:29 UTC",
+        "expires_at": "2026-12-28 09:46:44 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -1500,11 +1500,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 07:42:29 UTC",
+        "expires_at": "2026-12-28 09:46:44 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2219,7 +2219,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11973377,
-      "last_run_date": "2026-12-28 06:48:30",
+      "last_run_date": "2026-12-28 08:47:50",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2915,11 +2915,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 07:42:29 UTC",
+        "expires_at": "2026-12-28 09:46:44 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2927,7 +2927,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38749,
-      "last_run_date": "2026-12-28 06:52:37",
+      "last_run_date": "2026-12-28 08:49:49",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_5.",
       "daily_sheet_10_days": [
@@ -3599,27 +3599,39 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 50,
-        "posted_count": 47,
-        "remaining_unposted": 3,
+        "total_in_drive": 73,
+        "posted_count": 57,
+        "remaining_unposted": 16,
         "videos_per_day": 1,
-        "days_buffer": 3.0,
-        "stock_status": "low_stock",
-        "stock_label": "LOW STOCK (3 videos left)",
+        "days_buffer": 16.0,
+        "stock_status": "healthy",
+        "stock_label": "HEALTHY (16 videos ready)",
         "unposted_videos": [
           "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid"
+          "How Wood Frogs Freeze Solid",
+          "Why Do You Blush When Embarrassed",
+          "Why Do You Get Butterflies In Your Stomach",
+          "Why Do You Get Goosebumps",
+          "Why Farmers Girdle Fruit Trees",
+          "Why Female Praying Mantises Eat Males",
+          "Why Honeybees Die After Stinging You",
+          "Why Houseflies Vomit On Food Before Eating",
+          "Why Shouldnt You Eat Watermelon On Empty Stomach",
+          "Why Sloths Move So Slowly",
+          "Why Sugarcane Is Burned Before Harvest",
+          "Why Woodpeckers Dont Get Brain Damage",
+          "Why You Cant Tickle Yourself"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-        "stock_status": "low_stock",
-        "remaining_unposted": 3,
-        "total_available": 50,
-        "days_buffer": 3.0,
-        "alert_message": "Only 3 unposted videos remaining in Google Drive (~3.0 days left). Add more videos soon."
+        "stock_status": "healthy",
+        "remaining_unposted": 16,
+        "total_available": 73,
+        "days_buffer": 16.0,
+        "alert_message": null
       },
       "is_monetized": false,
       "monetized_date": null,
@@ -3637,11 +3649,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 07:42:29 UTC",
+        "expires_at": "2026-12-28 09:46:45 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -4058,7 +4070,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 589481,
+          "view_count": 589494,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4361,11 +4373,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 07:42:29 UTC",
+        "expires_at": "2026-12-28 09:46:44 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -4373,7 +4385,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26395640,
-      "last_run_date": "2026-12-28 06:53:15",
+      "last_run_date": "2026-12-28 08:50:19",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -5080,7 +5092,7 @@
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-28 06:54:42",
+      "last_run_date": "2026-12-28 08:51:10",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5799,11 +5811,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 07:42:33 UTC",
+        "expires_at": "2026-12-28 09:46:47 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -5811,7 +5823,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 288545,
-      "last_run_date": "2026-12-28 06:54:47",
+      "last_run_date": "2026-12-28 08:51:13",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -6189,7 +6201,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-28 06:55:27",
+      "last_run_date": "2026-12-28 08:51:41",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6580,7 +6592,7 @@
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-28 06:56:09",
+      "last_run_date": "2026-12-28 08:52:00",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6878,11 +6890,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 07:42:36 UTC",
+        "expires_at": "2026-12-28 09:46:49 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -7146,9 +7158,9 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-28 08:49:45 UTC",
+    "timestamp": "2026-12-28 08:54:54 UTC",
     "total_channels": 13,
-    "healthy_count": 0,
+    "healthy_count": 1,
     "auto_healed_count": 0,
     "action_required_count": 10,
     "channels": [
@@ -7298,13 +7310,13 @@
         "profile_code": "Behanzu",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "monitoring",
+        "status": "healthy",
         "token_status": "valid",
         "last_upload_date": "2026-12-27",
         "uploads_today": 0,
         "uploads_yesterday": 1,
         "missed_posting": false,
-        "error_detail": "Only 3 unposted videos remaining in Google Drive (~3.0 days left). Add more videos soon.",
+        "error_detail": null,
         "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
@@ -7313,11 +7325,11 @@
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-          "stock_status": "low_stock",
-          "remaining_unposted": 3,
-          "total_available": 50,
-          "days_buffer": 3.0,
-          "alert_message": "Only 3 unposted videos remaining in Google Drive (~3.0 days left). Add more videos soon."
+          "stock_status": "healthy",
+          "remaining_unposted": 16,
+          "total_available": 73,
+          "days_buffer": 16.0,
+          "alert_message": null
         }
       },
       {
