@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-29 09:26:10 UTC",
+    "timestamp_utc": "2026-12-29 09:47:38 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -17,7 +17,7 @@
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-29 09:30:11 UTC"
+    "gh_pages_synced_at": "2026-12-29 09:49:22 UTC"
   },
   "channels": [
     {
@@ -223,7 +223,7 @@
           "youtube_id": "iEXAYzlHrqg",
           "status": "uploaded",
           "upload_date": "2026-12-29",
-          "view_count": 1,
+          "view_count": 8,
           "title": "This Fluffy Cat's Adorable Daily Routine Will Melt Your Heart! 😺❤️ #cutecat #fluffycat #catvideos",
           "created_at": "2026-12-29 08:30:29",
           "rowid": 158
@@ -7157,9 +7157,9 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-29 09:26:10 UTC",
+    "timestamp": "2026-12-29 09:47:38 UTC",
     "total_channels": 13,
-    "healthy_count": 2,
+    "healthy_count": 3,
     "auto_healed_count": 0,
     "action_required_count": 9,
     "channels": [
@@ -7309,13 +7309,13 @@
         "profile_code": "Behanzu",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "monitoring",
+        "status": "healthy",
         "token_status": "valid",
         "last_upload_date": "2026-12-29",
         "uploads_today": 1,
         "uploads_yesterday": 0,
         "missed_posting": false,
-        "error_detail": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon.",
+        "error_detail": null,
         "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
@@ -7324,11 +7324,11 @@
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-          "stock_status": "low_stock",
-          "remaining_unposted": 2,
-          "total_available": 50,
-          "days_buffer": 2.0,
-          "alert_message": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon."
+          "stock_status": "healthy",
+          "remaining_unposted": 15,
+          "total_available": 73,
+          "days_buffer": 15.0,
+          "alert_message": null
         }
       },
       {
