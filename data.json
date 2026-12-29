@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-29 03:48:28 UTC",
+    "timestamp_utc": "2026-12-29 03:53:47 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
     "idle_channels": 8,
-    "today_completed_channels": 0,
+    "today_completed_channels": 1,
     "token_warnings": 0,
     "error_channels": 0,
     "health_rate_percent": 100.0,
-    "total_uploaded_videos": 1072,
-    "total_views_tracked": 211531827,
-    "total_subscribers": 97339,
+    "total_uploaded_videos": 1073,
+    "total_views_tracked": 211537018,
+    "total_subscribers": 98949,
     "total_pending_retries": 1,
-    "underperforming_channels": 4,
+    "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 1,
     "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-29 03:52:31 UTC"
+    "gh_pages_synced_at": "2026-12-29 04:00:07 UTC"
   },
   "channels": [
     {
@@ -62,11 +62,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:43:55 UTC",
+        "expires_at": "2026-12-29 04:45:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -780,19 +780,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:43:59 UTC",
+        "expires_at": "2026-12-29 04:45:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 157,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106507378,
-      "last_run_date": "2026-12-28 16:16:10",
+      "last_run_date": "2026-12-29 03:45:22",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -871,7 +871,7 @@
         {
           "date": "2026-12-29",
           "short_date": "Dec 29",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -1453,9 +1453,9 @@
       "source_title": "TINY FIRST MOMENTS (Wholesome Baby)",
       "youtube_handle": "@babygiggles-j8o",
       "youtube_channel_url": "https://www.youtube.com/@babygiggles-j8o",
-      "subscribers_count": 0,
-      "published_videos_count": 20,
-      "live_youtube_views": 0,
+      "subscribers_count": 1610,
+      "published_videos_count": 102,
+      "live_youtube_views": 3181922,
       "owner_email": "mrsabdulmateen36@gmail.com",
       "channel_created_at": "Sep 01, 2026",
       "source_type": "gdrive",
@@ -1499,18 +1499,18 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:44:03 UTC",
+        "expires_at": "2026-12-29 04:45:31 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 103,
       "total_failed": 2,
       "total_pending_retry": 0,
-      "total_views": 3177452,
+      "total_views": 3181922,
       "last_run_date": "2026-12-29 03:45:57",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_3.",
@@ -1670,7 +1670,7 @@
           "youtube_id": "kfsJtl2wPUI",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 0,
+          "view_count": 80,
           "title": "Cute Baby Copies His Grandpa 👶🧓😂",
           "created_at": "2026-11-20 06:36:59",
           "rowid": 105
@@ -1680,7 +1680,7 @@
           "youtube_id": "mw3d5F7JytY",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 0,
+          "view_count": 85,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:20:08",
           "rowid": 104
@@ -1690,7 +1690,7 @@
           "youtube_id": "yY9P5ZNp5XY",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 0,
+          "view_count": 49,
           "title": "The moment this baby hears his father’s voice for the first time 🥹 #heartwarming #wholesome",
           "created_at": "2026-11-14 04:30:35",
           "rowid": 103
@@ -1700,7 +1700,7 @@
           "youtube_id": "nkqVIWgtwmk",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 0,
+          "view_count": 74,
           "title": "The moment this baby hears his dad’s voice for the first time 🥹 #wholesome #heartwarming",
           "created_at": "2026-11-12 06:25:41",
           "rowid": 102
@@ -1710,7 +1710,7 @@
           "youtube_id": "XUOjzmjTZ0I",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 0,
+          "view_count": 28,
           "title": "😂 The Baby TOOK His Job Seriously! 😤👶 | Funniest Baby Instructions",
           "created_at": "2026-11-12 03:45:31",
           "rowid": 101
@@ -1720,7 +1720,7 @@
           "youtube_id": "pCDj9PuqeSg",
           "status": "uploaded",
           "upload_date": "2026-11-11",
-          "view_count": 0,
+          "view_count": 44,
           "title": "😂 This Baby IMPRESSED His Father! 😤👶 | Funniest Baby Plan",
           "created_at": "2026-11-11 07:00:41",
           "rowid": 100
@@ -1730,7 +1730,7 @@
           "youtube_id": "Sz2vBxlsTWI",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 0,
+          "view_count": 35,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 03:59:25",
           "rowid": 99
@@ -1740,7 +1740,7 @@
           "youtube_id": "HhocPCXmRSw",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 0,
+          "view_count": 60,
           "title": "The sweetest little surprise! 🥹💛 This toddler thought he was giving a kiss to a golden statue 😂❤️",
           "created_at": "2026-11-09 09:43:00",
           "rowid": 98
@@ -1750,7 +1750,7 @@
           "youtube_id": "WCR2SghwoxI",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 0,
+          "view_count": 61,
           "title": "The moment this baby hears his dad&#39;s voice for the first time 🥹 #wholesome #emotional #baby",
           "created_at": "2026-11-09 07:32:21",
           "rowid": 97
@@ -1760,7 +1760,7 @@
           "youtube_id": "fSQVxbqOm3U",
           "status": "uploaded",
           "upload_date": "2026-11-04",
-          "view_count": 0,
+          "view_count": 45,
           "title": "The Moment This Baby Hears Her Parent&#39;s Voice For The First Time 🥹 #wholesome #emotional",
           "created_at": "2026-11-04 02:00:50",
           "rowid": 96
@@ -1770,7 +1770,7 @@
           "youtube_id": "9ox0GejPpQ4",
           "status": "uploaded",
           "upload_date": "2026-11-03",
-          "view_count": 0,
+          "view_count": 126,
           "title": "The moment this baby sees his father clearly for the first time 🥺 #heartwarming #wholesome",
           "created_at": "2026-11-03 22:28:58",
           "rowid": 95
@@ -1780,7 +1780,7 @@
           "youtube_id": "GJgpkotIANM",
           "status": "uploaded",
           "upload_date": "2026-11-03",
-          "view_count": 0,
+          "view_count": 13,
           "title": "The moment this baby hears her mom&#39;s voice for the first time 🥺 #wholesome #heartwarming",
           "created_at": "2026-11-03 00:04:52",
           "rowid": 94
@@ -1790,7 +1790,7 @@
           "youtube_id": "452zJkHl-CM",
           "status": "uploaded",
           "upload_date": "2026-11-03",
-          "view_count": 0,
+          "view_count": 80,
           "title": "Sky riding the futuristic elevator straight to mealtime and cozy nap heaven! #PamperedPet",
           "created_at": "2026-11-03 00:04:21",
           "rowid": 93
@@ -1800,7 +1800,7 @@
           "youtube_id": "fRDX5CTAEiU",
           "status": "uploaded",
           "upload_date": "2026-11-02",
-          "view_count": 0,
+          "view_count": 45,
           "title": "The Moment He Heard His Father&#39;s Voice For The First Time 🥹 #wholesome #heartwarming",
           "created_at": "2026-11-02 01:21:12",
           "rowid": 92
@@ -1820,7 +1820,7 @@
           "youtube_id": "mxlic97ykgQ",
           "status": "uploaded",
           "upload_date": "2026-11-01",
-          "view_count": 0,
+          "view_count": 37,
           "title": "The exact moment this baby sees clearly for the first time 🥹 #wholesome #babyglasses",
           "created_at": "2026-11-01 21:21:57",
           "rowid": 90
@@ -1830,7 +1830,7 @@
           "youtube_id": "z8ktZPtR8NU",
           "status": "uploaded",
           "upload_date": "2026-11-01",
-          "view_count": 0,
+          "view_count": 29,
           "title": "The Sweetest Aquarium Visit Ever 🐠 #animation #kidslearning #cute #wholesome",
           "created_at": "2026-11-01 00:47:32",
           "rowid": 89
@@ -1840,7 +1840,7 @@
           "youtube_id": "qnKeS0Ep1k0",
           "status": "uploaded",
           "upload_date": "2026-10-31",
-          "view_count": 0,
+          "view_count": 74,
           "title": "I thought I bought a stuffed turtle for the nursery turns out it came #cutebaby #babycostume",
           "created_at": "2026-10-31 20:38:32",
           "rowid": 88
@@ -1850,7 +1850,7 @@
           "youtube_id": "SKtC97gbllA",
           "status": "uploaded",
           "upload_date": "2026-10-31",
-          "view_count": 0,
+          "view_count": 29,
           "title": "The magic of bedtime routines with little ones 🌙✨ 🌙 #bedtimeroutine #parenting",
           "created_at": "2026-10-31 05:08:12",
           "rowid": 87
@@ -1860,7 +1860,7 @@
           "youtube_id": "aG96DJ3_yLA",
           "status": "uploaded",
           "upload_date": "2026-10-30",
-          "view_count": 0,
+          "view_count": 39,
           "title": "The Cutest Snowy Day Adventure With The Sweetest Crew ❄️ #animation #cuteanimals",
           "created_at": "2026-10-30 02:32:49",
           "rowid": 86
@@ -1890,7 +1890,7 @@
           "youtube_id": "fDbzYWkIoSw",
           "status": "uploaded",
           "upload_date": "2026-10-29",
-          "view_count": 0,
+          "view_count": 36,
           "title": "Teaching Little Ones Traffic Rules 🚦 #animation #kidslearning #parenting #trafficsafety",
           "created_at": "2026-10-29 07:54:20",
           "rowid": 83
@@ -2158,10 +2158,8 @@
       ],
       "pending_retry_items": [],
       "days_linked": 85,
-      "is_underperforming": true,
-      "underperforming_reasons": [
-        "Subscribers: 0 (Target: 10+)"
-      ],
+      "is_underperforming": false,
+      "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Oct 05, 2026",
       "overall_status": "idle",
@@ -2176,7 +2174,7 @@
       "youtube_channel_url": "https://www.youtube.com/@luvthugga-h1p",
       "subscribers_count": 6400,
       "published_videos_count": 69,
-      "live_youtube_views": 11973459,
+      "live_youtube_views": 11973589,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Oct 28, 2025",
       "source_type": "tiktok",
@@ -2208,19 +2206,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:44:32 UTC",
+        "expires_at": "2026-12-29 04:45:16 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 71,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 11973459,
-      "last_run_date": "2026-12-28 16:20:18",
+      "total_views": 11973589,
+      "last_run_date": "2026-12-29 03:48:15",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2299,7 +2297,7 @@
         {
           "date": "2026-12-29",
           "short_date": "Dec 29",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -2749,7 +2747,7 @@
           "youtube_id": "7KD5ujtsFt8",
           "status": "uploaded",
           "upload_date": "2026-09-30",
-          "view_count": 4668,
+          "view_count": 4670,
           "title": "TikTok video #7690613495490039053",
           "created_at": "2026-09-30 04:18:45",
           "rowid": 33
@@ -2799,7 +2797,7 @@
           "youtube_id": "LGn__s9Sv5k",
           "status": "uploaded",
           "upload_date": "2026-09-26",
-          "view_count": 13417,
+          "view_count": 13418,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-26 15:59:04",
           "rowid": 28
@@ -2809,7 +2807,7 @@
           "youtube_id": "fnlS7JeTxyA",
           "status": "uploaded",
           "upload_date": "2026-09-25",
-          "view_count": 2621940,
+          "view_count": 2621952,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-25 12:35:02",
           "rowid": 27
@@ -2916,11 +2914,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:44:36 UTC",
+        "expires_at": "2026-12-29 04:45:18 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -3590,8 +3588,8 @@
       "youtube_handle": "@curiotomy",
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3300,
-      "published_videos_count": 89,
-      "live_youtube_views": 1246846,
+      "published_videos_count": 90,
+      "live_youtube_views": 1249370,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
       "source_type": "gdrive",
@@ -3601,14 +3599,13 @@
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
         "total_in_drive": 50,
-        "posted_count": 47,
-        "remaining_unposted": 3,
+        "posted_count": 48,
+        "remaining_unposted": 2,
         "videos_per_day": 1,
-        "days_buffer": 3.0,
+        "days_buffer": 2.0,
         "stock_status": "low_stock",
-        "stock_label": "LOW STOCK (3 videos left)",
+        "stock_label": "LOW STOCK (2 videos left)",
         "unposted_videos": [
-          "How Venus Flytraps Count Action Potentials To Snap Shut",
           "How Weaver Ants Stitch Leaves Using Larval Silk",
           "How Wood Frogs Freeze Solid"
         ]
@@ -3617,10 +3614,10 @@
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "low_stock",
-        "remaining_unposted": 3,
+        "remaining_unposted": 2,
         "total_available": 50,
-        "days_buffer": 3.0,
-        "alert_message": "Only 3 unposted videos remaining in Google Drive (~3.0 days left). Add more videos soon."
+        "days_buffer": 2.0,
+        "alert_message": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon."
       },
       "is_monetized": false,
       "monetized_date": null,
@@ -3638,21 +3635,21 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:44:41 UTC",
+        "expires_at": "2026-12-29 04:45:16 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 95,
+      "total_uploaded": 96,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1248779,
-      "last_run_date": "2026-12-27 16:41:00",
+      "total_views": 1249370,
+      "last_run_date": "2026-12-29 03:50:05",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: UBYZVnt_HK0",
+      "last_run_message": "Uploaded YouTube ID: _SqBzYojVBk",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-20",
@@ -3729,9 +3726,9 @@
         {
           "date": "2026-12-29",
           "short_date": "Dec 29",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -3789,11 +3786,21 @@
           "short_date": "Dec 29",
           "day_name": "Tue",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "1dGDmTFIBpU3Vqo3OduUiKH3vmRjRaFmD",
+          "youtube_id": "_SqBzYojVBk",
+          "status": "uploaded",
+          "upload_date": "2026-12-29",
+          "view_count": 0,
+          "title": "How Venus Flytraps Count Action Potentials to Snap Shut #Shorts #Science #Facts",
+          "created_at": "2026-12-29 03:50:05",
+          "rowid": 96
+        },
         {
           "tiktok_id": "1WyQ9orXOLOB1kL_TsvV62QREsQ4bCs2S",
           "youtube_id": "UBYZVnt_HK0",
@@ -4059,7 +4066,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 592410,
+          "view_count": 592243,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4119,7 +4126,7 @@
           "youtube_id": "tN1eg9rmWfM",
           "status": "uploaded",
           "upload_date": "2026-11-04",
-          "view_count": 416,
+          "view_count": 417,
           "title": "Sky riding the futuristic elevator straight to mealtime and cozy nap heaven! #PamperedPet",
           "created_at": "2026-11-04 07:13:48",
           "rowid": 63
@@ -4149,7 +4156,7 @@
           "youtube_id": "dhOuRcxOpPU",
           "status": "uploaded",
           "upload_date": "2026-11-01",
-          "view_count": 4654,
+          "view_count": 4660,
           "title": "Why Do You Get Hiccups #Shorts #Science #Facts",
           "created_at": "2026-11-01 05:44:04",
           "rowid": 60
@@ -4239,7 +4246,7 @@
           "youtube_id": "bnKY7XSCvSQ",
           "status": "uploaded",
           "upload_date": "2026-10-25",
-          "view_count": 101,
+          "view_count": 102,
           "title": "How Wood Boring Beetles Destroy Timber #Shorts #Science #Facts",
           "created_at": "2026-10-25 05:36:51",
           "rowid": 51
@@ -4269,7 +4276,7 @@
           "youtube_id": "megGFIGotnM",
           "status": "uploaded",
           "upload_date": "2026-10-23",
-          "view_count": 9159,
+          "view_count": 9161,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-10-23 06:53:29",
           "rowid": 48
@@ -4283,16 +4290,6 @@
           "title": "How Storm Surge Barriers Protect Cities #Shorts #Science #Facts",
           "created_at": "2026-10-23 05:10:59",
           "rowid": 47
-        },
-        {
-          "tiktok_id": "yt_naIeRAnj_lk",
-          "youtube_id": "naIeRAnj_lk",
-          "status": "uploaded",
-          "upload_date": "2026-10-21",
-          "view_count": 97,
-          "title": "How Sea Cucumbers Regenerate #Shorts #Science #Facts",
-          "created_at": "2026-10-21 05:55:55",
-          "rowid": 46
         }
       ],
       "pending_retry_items": [],
@@ -4301,7 +4298,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 17, 2026",
-      "overall_status": "active"
+      "overall_status": "completed_today"
     },
     {
       "channel_id": "channel_15",
@@ -4362,19 +4359,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:44:44 UTC",
+        "expires_at": "2026-12-29 04:45:20 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 131,
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26395966,
-      "last_run_date": "2026-12-28 15:56:26",
+      "last_run_date": "2026-12-29 03:50:34",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4453,7 +4450,7 @@
         {
           "date": "2026-12-29",
           "short_date": "Dec 29",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -4823,7 +4820,7 @@
           "youtube_id": "0gipNOK-ejc",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 47652,
+          "view_count": 47657,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-19 16:48:15",
           "rowid": 103
@@ -4863,7 +4860,7 @@
           "youtube_id": "Tlo-ibji8es",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 17224,
+          "view_count": 17225,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-18 05:09:38",
           "rowid": 99
@@ -4903,7 +4900,7 @@
           "youtube_id": "wwWOXrWSJ58",
           "status": "uploaded",
           "upload_date": "2026-11-16",
-          "view_count": 13276,
+          "view_count": 13279,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-16 05:11:03",
           "rowid": 95
@@ -4933,7 +4930,7 @@
           "youtube_id": "hykdnxhpCvU",
           "status": "uploaded",
           "upload_date": "2026-11-15",
-          "view_count": 12576,
+          "view_count": 12578,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-15 15:41:58",
           "rowid": 92
@@ -5800,11 +5797,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:45:20 UTC",
+        "expires_at": "2026-12-29 04:45:20 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -6184,13 +6181,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-28 16:04:01",
+      "last_run_date": "2026-12-29 03:52:02",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6269,7 +6266,7 @@
         {
           "date": "2026-12-29",
           "short_date": "Dec 29",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6879,11 +6876,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-28 16:46:16 UTC",
+        "expires_at": "2026-12-29 04:45:22 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -7147,7 +7144,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-29 03:48:28 UTC",
+    "timestamp": "2026-12-29 03:53:47 UTC",
     "total_channels": 13,
     "healthy_count": 1,
     "auto_healed_count": 0,
@@ -7301,11 +7298,11 @@
         "source_target": "N/A",
         "status": "monitoring",
         "token_status": "valid",
-        "last_upload_date": "2026-12-27",
-        "uploads_today": 0,
+        "last_upload_date": "2026-12-29",
+        "uploads_today": 1,
         "uploads_yesterday": 0,
-        "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "missed_posting": false,
+        "error_detail": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon.",
         "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
@@ -7315,10 +7312,10 @@
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
           "stock_status": "low_stock",
-          "remaining_unposted": 3,
+          "remaining_unposted": 2,
           "total_available": 50,
-          "days_buffer": 3.0,
-          "alert_message": "Only 3 unposted videos remaining in Google Drive (~3.0 days left). Add more videos soon."
+          "days_buffer": 2.0,
+          "alert_message": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon."
         }
       },
       {
