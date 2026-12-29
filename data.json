@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-29 08:53:28 UTC",
+    "timestamp_utc": "2026-12-29 09:26:10 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -17,7 +17,7 @@
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-29 09:00:09 UTC"
+    "gh_pages_synced_at": "2026-12-29 09:30:11 UTC"
   },
   "channels": [
     {
@@ -62,7 +62,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 08:57:45 UTC",
+        "expires_at": "2026-12-29 09:56:06 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -223,7 +223,7 @@
           "youtube_id": "iEXAYzlHrqg",
           "status": "uploaded",
           "upload_date": "2026-12-29",
-          "view_count": 0,
+          "view_count": 1,
           "title": "This Fluffy Cat's Adorable Daily Routine Will Melt Your Heart! 😺❤️ #cutecat #fluffycat #catvideos",
           "created_at": "2026-12-29 08:30:29",
           "rowid": 158
@@ -780,7 +780,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 08:57:45 UTC",
+        "expires_at": "2026-12-29 09:56:05 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -1499,7 +1499,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 08:57:45 UTC",
+        "expires_at": "2026-12-29 09:56:05 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -2206,7 +2206,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 09:00:41 UTC",
+        "expires_at": "2026-12-29 09:59:10 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -2914,7 +2914,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 09:00:45 UTC",
+        "expires_at": "2026-12-29 09:59:14 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -3648,7 +3648,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 09:00:49 UTC",
+        "expires_at": "2026-12-29 09:59:18 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -4372,7 +4372,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 09:01:05 UTC",
+        "expires_at": "2026-12-29 09:59:36 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -4533,7 +4533,7 @@
           "youtube_id": "9yTPMN9zCr0",
           "status": "uploaded",
           "upload_date": "2026-12-29",
-          "view_count": 7,
+          "view_count": 35,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-29 05:13:26",
           "rowid": 134
@@ -4823,7 +4823,7 @@
           "youtube_id": "rSpyGZQUd9s",
           "status": "uploaded",
           "upload_date": "2026-11-20",
-          "view_count": 11330,
+          "view_count": 11332,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-20 05:21:53",
           "rowid": 105
@@ -5810,7 +5810,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 09:01:36 UTC",
+        "expires_at": "2026-12-29 10:00:10 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -6889,7 +6889,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-29 09:02:18 UTC",
+        "expires_at": "2026-12-29 10:00:51 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -7157,9 +7157,9 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-29 08:53:28 UTC",
+    "timestamp": "2026-12-29 09:26:10 UTC",
     "total_channels": 13,
-    "healthy_count": 3,
+    "healthy_count": 2,
     "auto_healed_count": 0,
     "action_required_count": 9,
     "channels": [
@@ -7309,13 +7309,13 @@
         "profile_code": "Behanzu",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "healthy",
+        "status": "monitoring",
         "token_status": "valid",
         "last_upload_date": "2026-12-29",
         "uploads_today": 1,
         "uploads_yesterday": 0,
         "missed_posting": false,
-        "error_detail": null,
+        "error_detail": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon.",
         "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
@@ -7324,11 +7324,11 @@
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-          "stock_status": "healthy",
-          "remaining_unposted": 15,
-          "total_available": 73,
-          "days_buffer": 15.0,
-          "alert_message": null
+          "stock_status": "low_stock",
+          "remaining_unposted": 2,
+          "total_available": 50,
+          "days_buffer": 2.0,
+          "alert_message": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon."
         }
       },
       {
