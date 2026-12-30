@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-30 06:54:56 UTC",
+    "timestamp_utc": "2026-12-30 07:20:22 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -11,13 +11,13 @@
     "health_rate_percent": 75.0,
     "total_uploaded_videos": 1078,
     "total_views_tracked": 211563291,
-    "total_subscribers": 139665,
+    "total_subscribers": 98949,
     "total_pending_retries": 1,
-    "underperforming_channels": 2,
+    "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-30 07:01:04 UTC"
+    "gh_pages_synced_at": "2026-12-30 07:23:08 UTC"
   },
   "channels": [
     {
@@ -792,7 +792,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106528673,
-      "last_run_date": "2026-12-30 06:21:34",
+      "last_run_date": "2026-12-30 06:52:10",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1061,7 +1061,7 @@
           "youtube_id": "biYXrDhSXIU",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 60743,
+          "view_count": 60744,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:19:39",
           "rowid": 152
@@ -1351,7 +1351,7 @@
           "youtube_id": "9OBFDPFb98k",
           "status": "uploaded",
           "upload_date": "2026-11-09",
-          "view_count": 38323,
+          "view_count": 38330,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-11-09 03:52:37",
           "rowid": 123
@@ -1371,7 +1371,7 @@
           "youtube_id": "rIhJNpS0Xlg",
           "status": "uploaded",
           "upload_date": "2026-11-07",
-          "view_count": 8503,
+          "view_count": 8507,
           "title": "Newbron baby expressions🥰🥰 #baby",
           "created_at": "2026-11-07 05:36:24",
           "rowid": 121
@@ -2218,7 +2218,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11973857,
-      "last_run_date": "2026-12-30 06:23:11",
+      "last_run_date": "2026-12-30 06:54:27",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2807,7 +2807,7 @@
           "youtube_id": "fnlS7JeTxyA",
           "status": "uploaded",
           "upload_date": "2026-09-25",
-          "view_count": 2621992,
+          "view_count": 2621995,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-25 12:35:02",
           "rowid": 27
@@ -2926,7 +2926,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38752,
-      "last_run_date": "2026-12-30 06:27:21",
+      "last_run_date": "2026-12-30 06:57:43",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_5.",
       "daily_sheet_10_days": [
@@ -4384,7 +4384,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26397407,
-      "last_run_date": "2026-12-30 06:27:51",
+      "last_run_date": "2026-12-30 06:58:14",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4533,7 +4533,7 @@
           "youtube_id": "Dp_-vEOsUrI",
           "status": "uploaded",
           "upload_date": "2026-12-29",
-          "view_count": 231,
+          "view_count": 236,
           "title": "Baby Strawberry Surprise! Nursery Wiggle 🍓 #shorts #cutebaby #viral",
           "created_at": "2026-12-29 16:25:31",
           "rowid": 135
@@ -5044,8 +5044,8 @@
       "source_title": "Facebook Profile 61595022507585 (Baby Viral)",
       "youtube_handle": "@KhizriWays",
       "youtube_channel_url": "https://www.youtube.com/@KhizriWays",
-      "subscribers_count": 39400,
-      "published_videos_count": 20,
+      "subscribers_count": 0,
+      "published_videos_count": 0,
       "live_youtube_views": 0,
       "owner_email": "khizriways@gmail.com",
       "channel_created_at": "Sep 28, 2015",
@@ -5091,7 +5091,7 @@
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-30 06:28:35",
+      "last_run_date": "2026-12-30 06:58:59",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5750,8 +5750,10 @@
         }
       ],
       "days_linked": 48,
-      "is_underperforming": false,
-      "underperforming_reasons": [],
+      "is_underperforming": true,
+      "underperforming_reasons": [
+        "Subscribers: 0 (Target: 10+)"
+      ],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
       "overall_status": "error"
@@ -5820,7 +5822,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 288954,
-      "last_run_date": "2026-12-30 06:29:07",
+      "last_run_date": "2026-12-30 06:59:32",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -6141,7 +6143,7 @@
       "source_title": "VEHICLE TRANSFORMATION VIDEOS",
       "youtube_handle": "@CyberMorphRides",
       "youtube_channel_url": "https://www.youtube.com/@CyberMorphRides",
-      "subscribers_count": 1290,
+      "subscribers_count": 0,
       "published_videos_count": 15,
       "live_youtube_views": 0,
       "owner_email": "maridajolies@gmail.com",
@@ -6198,7 +6200,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-30 06:29:36",
+      "last_run_date": "2026-12-30 07:00:01",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6517,7 +6519,8 @@
       "days_linked": 44,
       "is_underperforming": true,
       "underperforming_reasons": [
-        "Views: 11 (Target: 10,000+)"
+        "Views: 11 (Target: 10,000+)",
+        "Subscribers: 0 (Target: 10+)"
       ],
       "has_db": true,
       "linked_date": "Nov 16, 2026",
@@ -6531,7 +6534,7 @@
       "source_title": "Step By Fix - All Videos",
       "youtube_handle": "@StepByFix",
       "youtube_channel_url": "https://www.youtube.com/@StepByFix",
-      "subscribers_count": 26,
+      "subscribers_count": 0,
       "published_videos_count": 9,
       "live_youtube_views": 0,
       "owner_email": "johnsamuelry@gmail.com",
@@ -6588,7 +6591,7 @@
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-30 06:29:53",
+      "last_run_date": "2026-12-30 07:00:20",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6837,7 +6840,8 @@
       "days_linked": 40,
       "is_underperforming": true,
       "underperforming_reasons": [
-        "Views: 0 (Target: 10,000+)"
+        "Views: 0 (Target: 10,000+)",
+        "Subscribers: 0 (Target: 10+)"
       ],
       "has_db": true,
       "linked_date": "Nov 20, 2026",
@@ -6897,7 +6901,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757062,
-      "last_run_date": "2026-12-30 06:30:31",
+      "last_run_date": "2026-12-30 07:00:57",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -7153,7 +7157,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-30 06:54:56 UTC",
+    "timestamp": "2026-12-30 07:20:22 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
