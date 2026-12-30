@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-30 13:29:05 UTC",
+    "timestamp_utc": "2026-12-30 13:34:31 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -15,9 +15,9 @@
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
-    "content_low_channels": 1,
-    "content_alerts_count": 1,
-    "gh_pages_synced_at": "2026-12-30 13:35:24 UTC"
+    "content_low_channels": 0,
+    "content_alerts_count": 0,
+    "gh_pages_synced_at": "2026-12-30 13:36:31 UTC"
   },
   "channels": [
     {
@@ -62,11 +62,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:43:38 UTC",
+        "expires_at": "2026-12-30 14:25:36 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "success",
       "slot2_today": "not_run",
@@ -780,11 +780,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:43:42 UTC",
+        "expires_at": "2026-12-30 14:25:37 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -792,7 +792,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106528673,
-      "last_run_date": "2026-12-30 07:23:06",
+      "last_run_date": "2026-12-30 13:25:46",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1051,7 +1051,7 @@
           "youtube_id": "eO4QICa5Wbw",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 11792,
+          "view_count": 11793,
           "title": "Virgin Mojito, Cucumber Lime Mocktail, Peach Ice Tea & Lemonade | Refreshing ASMR 🍹🥒🍑 #mojito",
           "created_at": "2026-11-19 16:48:14",
           "rowid": 153
@@ -1261,7 +1261,7 @@
           "youtube_id": "GeztCgjetdo",
           "status": "uploaded",
           "upload_date": "2026-11-12",
-          "view_count": 4549,
+          "view_count": 4550,
           "title": "Homemade Caesar Salad & Creamy Clam Chowder | Comfort Food ASMR 🥗🍲 #caesarsalad #clamchowder",
           "created_at": "2026-11-12 03:29:48",
           "rowid": 132
@@ -1499,11 +1499,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:43:46 UTC",
+        "expires_at": "2026-12-30 14:25:37 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2206,11 +2206,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:44:15 UTC",
+        "expires_at": "2026-12-30 14:25:36 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2218,7 +2218,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11973857,
-      "last_run_date": "2026-12-30 07:25:24",
+      "last_run_date": "2026-12-30 13:27:13",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2737,7 +2737,7 @@
           "youtube_id": "vK8vGd2O3_E",
           "status": "uploaded",
           "upload_date": "2026-09-30",
-          "view_count": 12921,
+          "view_count": 12922,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #BabyCare #FutureTech",
           "created_at": "2026-09-30 15:16:08",
           "rowid": 34
@@ -2807,7 +2807,7 @@
           "youtube_id": "fnlS7JeTxyA",
           "status": "uploaded",
           "upload_date": "2026-09-25",
-          "view_count": 2621995,
+          "view_count": 2622018,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-25 12:35:02",
           "rowid": 27
@@ -2857,7 +2857,7 @@
           "youtube_id": "i4r_X6ykv_4",
           "status": "uploaded",
           "upload_date": "2026-09-21",
-          "view_count": 31553,
+          "view_count": 31555,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #SmartTech",
           "created_at": "2026-09-21 17:34:14",
           "rowid": 22
@@ -2914,11 +2914,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:44:20 UTC",
+        "expires_at": "2026-12-30 14:25:36 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -2926,7 +2926,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38752,
-      "last_run_date": "2026-12-30 07:28:43",
+      "last_run_date": "2026-12-30 13:29:55",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_5.",
       "daily_sheet_10_days": [
@@ -3598,26 +3598,39 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 50,
-        "posted_count": 48,
-        "remaining_unposted": 2,
+        "total_in_drive": 73,
+        "posted_count": 58,
+        "remaining_unposted": 15,
         "videos_per_day": 1,
-        "days_buffer": 2.0,
-        "stock_status": "low_stock",
-        "stock_label": "LOW STOCK (2 videos left)",
+        "days_buffer": 15.0,
+        "stock_status": "healthy",
+        "stock_label": "HEALTHY (15 videos ready)",
         "unposted_videos": [
           "How Weaver Ants Stitch Leaves Using Larval Silk",
-          "How Wood Frogs Freeze Solid"
+          "How Wood Frogs Freeze Solid",
+          "Why Do You Blush When Embarrassed",
+          "Why Do You Get Butterflies In Your Stomach",
+          "Why Do You Get Goosebumps",
+          "Why Farmers Girdle Fruit Trees",
+          "Why Female Praying Mantises Eat Males",
+          "Why Honeybees Die After Stinging You",
+          "Why Houseflies Vomit On Food Before Eating",
+          "Why Shouldnt You Eat Watermelon On Empty Stomach",
+          "Why Sloths Move So Slowly",
+          "Why Sugarcane Is Burned Before Harvest",
+          "Why Woodpeckers Dont Get Brain Damage",
+          "Why You Cant Tickle Yourself",
+          "Why Your Foot Falls Asleep"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-        "stock_status": "low_stock",
-        "remaining_unposted": 2,
-        "total_available": 50,
-        "days_buffer": 2.0,
-        "alert_message": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon."
+        "stock_status": "healthy",
+        "remaining_unposted": 15,
+        "total_available": 73,
+        "days_buffer": 15.0,
+        "alert_message": null
       },
       "is_monetized": false,
       "monetized_date": null,
@@ -3635,11 +3648,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:44:29 UTC",
+        "expires_at": "2026-12-30 14:25:38 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -4359,11 +4372,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:44:35 UTC",
+        "expires_at": "2026-12-30 14:25:37 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -4371,7 +4384,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26397407,
-      "last_run_date": "2026-12-30 07:29:13",
+      "last_run_date": "2026-12-30 13:32:49",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4530,7 +4543,7 @@
           "youtube_id": "9yTPMN9zCr0",
           "status": "uploaded",
           "upload_date": "2026-12-29",
-          "view_count": 185,
+          "view_count": 190,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-29 05:13:26",
           "rowid": 134
@@ -5797,11 +5810,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:45:14 UTC",
+        "expires_at": "2026-12-30 14:25:44 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -6187,7 +6200,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-30 07:30:28",
+      "last_run_date": "2026-12-30 13:34:09",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6876,11 +6889,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-30 10:46:01 UTC",
+        "expires_at": "2026-12-30 14:25:45 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -7144,9 +7157,9 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-30 13:29:05 UTC",
+    "timestamp": "2026-12-30 13:34:31 UTC",
     "total_channels": 13,
-    "healthy_count": 2,
+    "healthy_count": 3,
     "auto_healed_count": 0,
     "action_required_count": 9,
     "channels": [
@@ -7296,13 +7309,13 @@
         "profile_code": "Behanzu",
         "source_type": "gdrive",
         "source_target": "N/A",
-        "status": "monitoring",
+        "status": "healthy",
         "token_status": "valid",
         "last_upload_date": "2026-12-29",
         "uploads_today": 0,
         "uploads_yesterday": 1,
         "missed_posting": false,
-        "error_detail": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon.",
+        "error_detail": null,
         "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
@@ -7311,11 +7324,11 @@
         "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-          "stock_status": "low_stock",
-          "remaining_unposted": 2,
-          "total_available": 50,
-          "days_buffer": 2.0,
-          "alert_message": "Only 2 unposted videos remaining in Google Drive (~2.0 days left). Add more videos soon."
+          "stock_status": "healthy",
+          "remaining_unposted": 15,
+          "total_available": 73,
+          "days_buffer": 15.0,
+          "alert_message": null
         }
       },
       {
