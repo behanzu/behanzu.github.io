@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-31 17:27:11 UTC",
+    "timestamp_utc": "2026-12-31 17:42:56 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -17,7 +17,7 @@
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-31 17:30:51 UTC"
+    "gh_pages_synced_at": "2026-12-31 17:48:25 UTC"
   },
   "channels": [
     {
@@ -2926,7 +2926,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 38751,
-      "last_run_date": "2026-12-31 17:23:45",
+      "last_run_date": "2026-12-31 17:26:13",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_5.",
       "daily_sheet_10_days": [
@@ -3808,7 +3808,7 @@
           "youtube_id": "PWRfoGKl9WU",
           "status": "uploaded",
           "upload_date": "2026-12-31",
-          "view_count": 4,
+          "view_count": 8,
           "title": "How Weaver Ants Stitch Leaves Using Larval Silk #Shorts #Science #Facts",
           "created_at": "2026-12-31 16:57:03",
           "rowid": 97
@@ -3818,7 +3818,7 @@
           "youtube_id": "_SqBzYojVBk",
           "status": "uploaded",
           "upload_date": "2026-12-29",
-          "view_count": 197,
+          "view_count": 195,
           "title": "How Venus Flytraps Count Action Potentials to Snap Shut #Shorts #Science #Facts",
           "created_at": "2026-12-29 03:50:05",
           "rowid": 96
@@ -4383,7 +4383,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26399185,
-      "last_run_date": "2026-12-31 16:57:34",
+      "last_run_date": "2026-12-31 17:27:45",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -5090,7 +5090,7 @@
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-31 16:59:02",
+      "last_run_date": "2026-12-31 17:29:14",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5821,7 +5821,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 289323,
-      "last_run_date": "2026-12-31 16:59:05",
+      "last_run_date": "2026-12-31 17:29:16",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -6199,7 +6199,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-31 16:59:42",
+      "last_run_date": "2026-12-31 17:29:45",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6590,7 +6590,7 @@
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-31 17:00:01",
+      "last_run_date": "2026-12-31 17:30:05",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6900,7 +6900,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757068,
-      "last_run_date": "2026-12-31 17:00:08",
+      "last_run_date": "2026-12-31 17:30:13",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -7156,7 +7156,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-31 17:27:11 UTC",
+    "timestamp": "2026-12-31 17:42:56 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
@@ -7371,7 +7371,7 @@
         "uploads_yesterday": 0,
         "missed_posting": true,
         "error_detail": "Channel is currently set to IDLE (Paused).",
-        "auto_heal_log": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": false,
         "action_title": null,
         "action_description": null,
@@ -7426,8 +7426,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: DreamyDings",
         "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
@@ -7510,8 +7510,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
@@ -7680,8 +7680,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: DreamyDings",
         "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
@@ -7764,8 +7764,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
