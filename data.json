@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2026-12-31 17:48:48 UTC",
+    "timestamp_utc": "2026-12-31 17:53:55 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -15,9 +15,9 @@
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
-    "content_low_channels": 0,
-    "content_alerts_count": 0,
-    "gh_pages_synced_at": "2026-12-31 17:52:49 UTC"
+    "content_low_channels": 1,
+    "content_alerts_count": 1,
+    "gh_pages_synced_at": "2026-12-31 17:56:37 UTC"
   },
   "channels": [
     {
@@ -62,7 +62,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 17:47:28 UTC",
+        "expires_at": "2026-12-31 18:45:21 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -780,7 +780,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 17:47:28 UTC",
+        "expires_at": "2026-12-31 18:45:21 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -792,7 +792,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 106562164,
-      "last_run_date": "2026-12-31 17:18:25",
+      "last_run_date": "2026-12-31 17:48:30",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_2.",
       "daily_sheet_10_days": [
@@ -1499,7 +1499,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 17:47:28 UTC",
+        "expires_at": "2026-12-31 18:45:21 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -1511,7 +1511,7 @@
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 3181987,
-      "last_run_date": "2026-12-31 17:19:26",
+      "last_run_date": "2026-12-31 17:49:31",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_3.",
       "daily_sheet_10_days": [
@@ -2206,7 +2206,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 17:47:28 UTC",
+        "expires_at": "2026-12-31 18:45:21 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -2914,7 +2914,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 17:47:27 UTC",
+        "expires_at": "2026-12-31 18:45:21 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -3598,38 +3598,25 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
-        "total_in_drive": 73,
-        "posted_count": 59,
-        "remaining_unposted": 14,
+        "total_in_drive": 50,
+        "posted_count": 49,
+        "remaining_unposted": 1,
         "videos_per_day": 1,
-        "days_buffer": 14.0,
-        "stock_status": "healthy",
-        "stock_label": "HEALTHY (14 videos ready)",
+        "days_buffer": 1.0,
+        "stock_status": "low_stock",
+        "stock_label": "LOW STOCK (1 videos left)",
         "unposted_videos": [
-          "How Wood Frogs Freeze Solid",
-          "Why Do You Blush When Embarrassed",
-          "Why Do You Get Butterflies In Your Stomach",
-          "Why Do You Get Goosebumps",
-          "Why Farmers Girdle Fruit Trees",
-          "Why Female Praying Mantises Eat Males",
-          "Why Honeybees Die After Stinging You",
-          "Why Houseflies Vomit On Food Before Eating",
-          "Why Shouldnt You Eat Watermelon On Empty Stomach",
-          "Why Sloths Move So Slowly",
-          "Why Sugarcane Is Burned Before Harvest",
-          "Why Woodpeckers Dont Get Brain Damage",
-          "Why You Cant Tickle Yourself",
-          "Why Your Foot Falls Asleep"
+          "How Wood Frogs Freeze Solid"
         ]
       },
       "content_inventory": {
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-        "stock_status": "healthy",
-        "remaining_unposted": 14,
-        "total_available": 73,
-        "days_buffer": 14.0,
-        "alert_message": null
+        "stock_status": "low_stock",
+        "remaining_unposted": 1,
+        "total_available": 50,
+        "days_buffer": 1.0,
+        "alert_message": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon."
       },
       "is_monetized": false,
       "monetized_date": null,
@@ -3647,7 +3634,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 17:47:28 UTC",
+        "expires_at": "2026-12-31 18:45:21 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -3808,7 +3795,7 @@
           "youtube_id": "PWRfoGKl9WU",
           "status": "uploaded",
           "upload_date": "2026-12-31",
-          "view_count": 8,
+          "view_count": 11,
           "title": "How Weaver Ants Stitch Leaves Using Larval Silk #Shorts #Science #Facts",
           "created_at": "2026-12-31 16:57:03",
           "rowid": 97
@@ -4088,7 +4075,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 595431,
+          "view_count": 595472,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4371,7 +4358,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 17:47:28 UTC",
+        "expires_at": "2026-12-31 18:45:21 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -6544,8 +6531,8 @@
       "gdrive_inventory": {
         "gdrive_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
         "folder_title": "Step By Fix - All Videos",
-        "total_in_drive": 0,
-        "posted_count": 0,
+        "total_in_drive": 1,
+        "posted_count": 1,
         "remaining_unposted": 0,
         "videos_per_day": 1,
         "days_buffer": 0.0,
@@ -7156,11 +7143,11 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2026-12-31 17:48:48 UTC",
+    "timestamp": "2026-12-31 17:53:55 UTC",
     "total_channels": 13,
     "healthy_count": 3,
     "auto_healed_count": 0,
-    "action_required_count": 9,
+    "action_required_count": 8,
     "channels": [
       {
         "channel_id": "channel_1",
@@ -7280,39 +7267,11 @@
         "profile_code": "",
         "source_type": "tiktok",
         "source_target": "fishing_tiktoks",
-        "status": "action_required",
-        "token_status": "valid",
-        "last_upload_date": "2026-12-31",
-        "uploads_today": 2,
-        "uploads_yesterday": 1,
-        "missed_posting": false,
-        "error_detail": null,
-        "auto_heal_log": null,
-        "user_action_needed": true,
-        "action_title": "Content Depleted: AI Emotional Shorts",
-        "action_description": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL.",
-        "action_button_type": "update_source",
-        "content_inventory": {
-          "source_type": "tiktok",
-          "source_url": "https://www.tiktok.com/@fishing_tiktoks",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 0,
-          "days_buffer": 0,
-          "alert_message": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL."
-        }
-      },
-      {
-        "channel_id": "channel_14",
-        "name": "Curiotomy",
-        "profile_code": "Behanzu",
-        "source_type": "gdrive",
-        "source_target": "N/A",
         "status": "healthy",
         "token_status": "valid",
         "last_upload_date": "2026-12-31",
-        "uploads_today": 1,
-        "uploads_yesterday": 0,
+        "uploads_today": 4,
+        "uploads_yesterday": 1,
         "missed_posting": false,
         "error_detail": null,
         "auto_heal_log": null,
@@ -7321,13 +7280,41 @@
         "action_description": null,
         "action_button_type": null,
         "content_inventory": {
+          "source_type": "tiktok",
+          "source_url": "https://www.tiktok.com/@fishing_tiktoks",
+          "stock_status": "healthy",
+          "remaining_unposted": null,
+          "total_available": null,
+          "days_buffer": null,
+          "alert_message": null
+        }
+      },
+      {
+        "channel_id": "channel_14",
+        "name": "Curiotomy",
+        "profile_code": "Behanzu",
+        "source_type": "gdrive",
+        "source_target": "N/A",
+        "status": "monitoring",
+        "token_status": "valid",
+        "last_upload_date": "2026-12-31",
+        "uploads_today": 1,
+        "uploads_yesterday": 0,
+        "missed_posting": false,
+        "error_detail": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon.",
+        "auto_heal_log": null,
+        "user_action_needed": false,
+        "action_title": null,
+        "action_description": null,
+        "action_button_type": null,
+        "content_inventory": {
           "source_type": "gdrive",
           "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
-          "stock_status": "healthy",
-          "remaining_unposted": 14,
-          "total_available": 73,
-          "days_buffer": 14.0,
-          "alert_message": null
+          "stock_status": "low_stock",
+          "remaining_unposted": 1,
+          "total_available": 50,
+          "days_buffer": 1.0,
+          "alert_message": "Only 1 unposted videos remaining in Google Drive (~1.0 days left). Add more videos soon."
         }
       },
       {
@@ -7493,7 +7480,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 1,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
@@ -7613,34 +7600,6 @@
         }
       },
       {
-        "channel_id": "channel_5",
-        "name": "AI Emotional Shorts",
-        "profile_code": "",
-        "source_type": "tiktok",
-        "source_target": "fishing_tiktoks",
-        "status": "action_required",
-        "token_status": "valid",
-        "last_upload_date": "2026-12-31",
-        "uploads_today": 2,
-        "uploads_yesterday": 1,
-        "missed_posting": false,
-        "error_detail": null,
-        "auto_heal_log": null,
-        "user_action_needed": true,
-        "action_title": "Content Depleted: AI Emotional Shorts",
-        "action_description": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL.",
-        "action_button_type": "update_source",
-        "content_inventory": {
-          "source_type": "tiktok",
-          "source_url": "https://www.tiktok.com/@fishing_tiktoks",
-          "stock_status": "depleted",
-          "remaining_unposted": 0,
-          "total_available": 0,
-          "days_buffer": 0,
-          "alert_message": "Source (Tiktok) has exhausted all available videos (all candidates already uploaded). Please update the source URL."
-        }
-      },
-      {
         "channel_id": "channel_20",
         "name": "Khizriways",
         "profile_code": "PF #14",
@@ -7747,7 +7706,7 @@
           "source_url": "https://drive.google.com/drive/folders/1zcwEvtSPZEcAT0W_xLAs-oI_GOkHKejh?usp=sharing",
           "stock_status": "depleted",
           "remaining_unposted": 0,
-          "total_available": 1,
+          "total_available": 0,
           "days_buffer": 0.0,
           "alert_message": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped."
         }
