@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2027-01-01 07:37:16 UTC",
+    "timestamp_utc": "2027-01-01 07:58:01 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
     "idle_channels": 8,
     "today_completed_channels": 0,
     "token_warnings": 0,
-    "error_channels": 0,
-    "health_rate_percent": 100.0,
+    "error_channels": 1,
+    "health_rate_percent": 75.0,
     "total_uploaded_videos": 1088,
-    "total_views_tracked": 211620726,
+    "total_views_tracked": 211621553,
     "total_subscribers": 98949,
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2027-01-01 07:39:02 UTC"
+    "gh_pages_synced_at": "2027-01-01 08:00:09 UTC"
   },
   "channels": [
     {
@@ -62,11 +62,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:45:21 UTC",
+        "expires_at": "2027-01-01 08:34:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -780,11 +780,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:45:21 UTC",
+        "expires_at": "2027-01-01 08:34:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
@@ -1455,7 +1455,7 @@
       "youtube_channel_url": "https://www.youtube.com/@babygiggles-j8o",
       "subscribers_count": 1610,
       "published_videos_count": 102,
-      "live_youtube_views": 3181987,
+      "live_youtube_views": 3182019,
       "owner_email": "mrsabdulmateen36@gmail.com",
       "channel_created_at": "Sep 01, 2026",
       "source_type": "gdrive",
@@ -1499,18 +1499,18 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:45:21 UTC",
+        "expires_at": "2027-01-01 08:34:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 103,
       "total_failed": 2,
       "total_pending_retry": 0,
-      "total_views": 3181987,
+      "total_views": 3182019,
       "last_run_date": "2027-01-01 07:34:51",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_3.",
@@ -2206,19 +2206,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:45:21 UTC",
+        "expires_at": "2027-01-01 08:34:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 71,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11974277,
-      "last_run_date": "2026-12-31 17:51:32",
+      "last_run_date": "2027-01-01 07:36:43",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_4.",
       "daily_sheet_10_days": [
@@ -2297,7 +2297,7 @@
         {
           "date": "2027-01-01",
           "short_date": "Jan 01",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -2807,7 +2807,7 @@
           "youtube_id": "fnlS7JeTxyA",
           "status": "uploaded",
           "upload_date": "2026-09-25",
-          "view_count": 2622065,
+          "view_count": 2622086,
           "title": "This automatic baby-care technology is incredible! 🤩 #BabyLove #Baby #FutureTech",
           "created_at": "2026-09-25 12:35:02",
           "rowid": 27
@@ -2827,7 +2827,7 @@
           "youtube_id": "ZMg68rtsy8U",
           "status": "uploaded",
           "upload_date": "2026-09-23",
-          "view_count": 29860,
+          "view_count": 29861,
           "title": "The future of baby care has arrived! 🤩#BabyLove #FutureTechnology #SmartTech",
           "created_at": "2026-09-23 16:06:31",
           "rowid": 25
@@ -2847,7 +2847,7 @@
           "youtube_id": "OswT2v6MD58",
           "status": "uploaded",
           "upload_date": "2026-09-22",
-          "view_count": 27529,
+          "view_count": 27532,
           "title": "Look How The Baby Copies Grandpa's Hunched Walk! His Tiny Shadow 👴😂 #FunnyBaby",
           "created_at": "2026-09-22 05:30:20",
           "rowid": 23
@@ -2914,11 +2914,11 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:45:21 UTC",
+        "expires_at": "2027-01-01 08:34:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
@@ -3589,7 +3589,7 @@
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3310,
       "published_videos_count": 91,
-      "live_youtube_views": 1252986,
+      "live_youtube_views": 1254241,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
       "source_type": "gdrive",
@@ -3647,18 +3647,18 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:45:21 UTC",
+        "expires_at": "2027-01-01 08:34:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
       "slot1_today": "not_run",
       "slot2_today": "not_run",
       "total_uploaded": 97,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 1253447,
+      "total_views": 1254241,
       "last_run_date": "2026-12-31 16:57:03",
       "last_run_status": "success",
       "last_run_message": "Uploaded YouTube ID: PWRfoGKl9WU",
@@ -4088,7 +4088,7 @@
           "youtube_id": "38Rn9RNDyMg",
           "status": "uploaded",
           "upload_date": "2026-11-10",
-          "view_count": 595739,
+          "view_count": 595773,
           "title": "Violet Cyber Bike Becomes Jet Ski & Drops Into Toronto Harbour 😱🌊",
           "created_at": "2026-11-10 04:07:36",
           "rowid": 69
@@ -4371,19 +4371,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:45:21 UTC",
+        "expires_at": "2027-01-01 08:34:17 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 134,
       "total_failed": 2,
       "total_pending_retry": 0,
       "total_views": 26399681,
-      "last_run_date": "2026-12-31 17:58:37",
+      "last_run_date": "2027-01-01 07:37:20",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found in primary or fallback Google Drive sources for channel_15.",
       "daily_sheet_10_days": [
@@ -4462,7 +4462,7 @@
         {
           "date": "2027-01-01",
           "short_date": "Jan 01",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -4532,7 +4532,7 @@
           "youtube_id": "KVx3RlbBeAQ",
           "status": "uploaded",
           "upload_date": "2026-12-31",
-          "view_count": 150,
+          "view_count": 156,
           "title": "Baby Teddy Surprise! Spot The Real Baby 🧸 #shorts #cutebaby #viral",
           "created_at": "2026-12-31 16:47:30",
           "rowid": 136
@@ -5084,13 +5084,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "failed",
       "slot2_today": "not_run",
       "total_uploaded": 81,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2026-12-31 18:00:10",
+      "last_run_date": "2027-01-01 07:38:05",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5169,7 +5169,7 @@
         {
           "date": "2027-01-01",
           "short_date": "Jan 01",
-          "slot1": "not_run",
+          "slot1": "failed",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -5755,7 +5755,7 @@
       ],
       "has_db": true,
       "linked_date": "Nov 12, 2026",
-      "overall_status": "active"
+      "overall_status": "error"
     },
     {
       "channel_id": "channel_21",
@@ -5809,19 +5809,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:43:48 UTC",
+        "expires_at": "2027-01-01 08:34:20 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 289438,
-      "last_run_date": "2026-12-31 18:00:12",
+      "total_views": 289439,
+      "last_run_date": "2027-01-01 07:38:07",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -5900,7 +5900,7 @@
         {
           "date": "2027-01-01",
           "short_date": "Jan 01",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6070,7 +6070,7 @@
           "youtube_id": "0FlulwwDjo4",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 10920,
+          "view_count": 10921,
           "title": "Don't Press the Red Doorbell 😨🔴",
           "created_at": "2026-11-14 05:21:24",
           "rowid": 6
@@ -6193,13 +6193,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 17,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2026-12-31 18:00:43",
+      "last_run_date": "2027-01-01 07:38:36",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6278,7 +6278,7 @@
         {
           "date": "2027-01-01",
           "short_date": "Jan 01",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6584,13 +6584,13 @@
         "has_refresh_token": true,
         "is_expired": true
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 9,
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2026-12-31 17:30:05",
+      "last_run_date": "2027-01-01 07:38:54",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6669,7 +6669,7 @@
         {
           "date": "2027-01-01",
           "short_date": "Jan 01",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -6888,19 +6888,19 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2026-12-31 18:44:17 UTC",
+        "expires_at": "2027-01-01 08:34:21 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
-        "is_expired": true
+        "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "no_content",
       "slot2_today": "not_run",
       "total_uploaded": 10,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757076,
-      "last_run_date": "2026-12-31 17:30:13",
+      "last_run_date": "2027-01-01 07:39:00",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -6979,7 +6979,7 @@
         {
           "date": "2027-01-01",
           "short_date": "Jan 01",
-          "slot1": "not_run",
+          "slot1": "no_content",
           "slot2": "not_run",
           "uploads_count": 0,
           "views_gained": 0
@@ -7156,7 +7156,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2027-01-01 07:37:16 UTC",
+    "timestamp": "2027-01-01 07:58:01 UTC",
     "total_channels": 13,
     "healthy_count": 0,
     "auto_healed_count": 0,
