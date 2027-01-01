@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2027-01-01 17:59:06 UTC",
+    "timestamp_utc": "2027-01-01 18:09:22 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -17,7 +17,7 @@
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2027-01-01 18:00:25 UTC"
+    "gh_pages_synced_at": "2027-01-01 18:15:29 UTC"
   },
   "channels": [
     {
@@ -223,7 +223,7 @@
           "youtube_id": "2PBSCFKmnjc",
           "status": "uploaded",
           "upload_date": "2027-01-01",
-          "view_count": 0,
+          "view_count": 1,
           "title": "This Chubby Cat Lives Than Most Humans 😺❤️ #chubbycat #adorablecats #catlife #cutepets #shorts #fyp",
           "created_at": "2027-01-01 17:14:26",
           "rowid": 162
@@ -5089,7 +5089,7 @@
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2027-01-01 17:27:44",
+      "last_run_date": "2027-01-01 17:58:16",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5820,7 +5820,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 289498,
-      "last_run_date": "2027-01-01 17:27:46",
+      "last_run_date": "2027-01-01 17:58:18",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -6198,7 +6198,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2027-01-01 17:28:15",
+      "last_run_date": "2027-01-01 17:58:48",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6589,7 +6589,7 @@
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2027-01-01 17:28:36",
+      "last_run_date": "2027-01-01 17:59:08",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6899,7 +6899,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757077,
-      "last_run_date": "2027-01-01 17:28:43",
+      "last_run_date": "2027-01-01 17:59:16",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -7155,7 +7155,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2027-01-01 17:59:06 UTC",
+    "timestamp": "2027-01-01 18:09:22 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7370,7 +7370,7 @@
         "uploads_yesterday": 0,
         "missed_posting": true,
         "error_detail": "Channel is currently set to IDLE (Paused).",
-        "auto_heal_log": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": false,
         "action_title": null,
         "action_description": null,
@@ -7425,8 +7425,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: DreamyDings",
         "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
@@ -7509,8 +7509,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
@@ -7679,8 +7679,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: DreamyDings",
         "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
@@ -7763,8 +7763,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
-        "auto_heal_log": null,
+        "error_detail": null,
+        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
