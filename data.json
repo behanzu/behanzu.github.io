@@ -1,6 +1,6 @@
 {
   "summary": {
-    "timestamp_utc": "2027-01-01 18:09:22 UTC",
+    "timestamp_utc": "2027-01-01 18:14:40 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
@@ -17,7 +17,7 @@
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2027-01-01 18:15:37 UTC"
+    "gh_pages_synced_at": "2027-01-01 18:16:06 UTC"
   },
   "channels": [
     {
@@ -223,7 +223,7 @@
           "youtube_id": "2PBSCFKmnjc",
           "status": "uploaded",
           "upload_date": "2027-01-01",
-          "view_count": 1,
+          "view_count": 2,
           "title": "This Chubby Cat Lives Than Most Humans 😺❤️ #chubbycat #adorablecats #catlife #cutepets #shorts #fyp",
           "created_at": "2027-01-01 17:14:26",
           "rowid": 162
@@ -1031,7 +1031,7 @@
           "youtube_id": "ftBj7XYoOL8",
           "status": "uploaded",
           "upload_date": "2026-11-19",
-          "view_count": 12561,
+          "view_count": 12563,
           "title": "Thick Oreo Milkshake, Mango Milkshake, Watermelon Juice & Banana Shake | ASMR 🧋🥭🍉 #milkshake",
           "created_at": "2026-11-19 16:49:39",
           "rowid": 155
@@ -1061,7 +1061,7 @@
           "youtube_id": "biYXrDhSXIU",
           "status": "uploaded",
           "upload_date": "2026-11-18",
-          "view_count": 60780,
+          "view_count": 60783,
           "title": "Baby Follows GRANDPA Walk! 🦯😂",
           "created_at": "2026-11-18 05:19:39",
           "rowid": 152
@@ -1111,7 +1111,7 @@
           "youtube_id": "Wv0eSBW_2-c",
           "status": "uploaded",
           "upload_date": "2026-11-17",
-          "view_count": 6221,
+          "view_count": 6222,
           "title": "Silky Butterscotch Pudding & Chocolate Pudding | Creamy Dessert ASMR 🍮🍫 #chocolatepudding",
           "created_at": "2026-11-17 18:23:41",
           "rowid": 147
@@ -4531,7 +4531,7 @@
           "youtube_id": "KVx3RlbBeAQ",
           "status": "uploaded",
           "upload_date": "2026-12-31",
-          "view_count": 177,
+          "view_count": 180,
           "title": "Baby Teddy Surprise! Spot The Real Baby 🧸 #shorts #cutebaby #viral",
           "created_at": "2026-12-31 16:47:30",
           "rowid": 136
@@ -4631,7 +4631,7 @@
           "youtube_id": "ZI6PXmbe9wI",
           "status": "uploaded",
           "upload_date": "2026-12-03",
-          "view_count": 8005,
+          "view_count": 8006,
           "title": "Newbron baby🥰🥰 #baby",
           "created_at": "2026-12-03 14:16:03",
           "rowid": 126
@@ -5808,7 +5808,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2027-01-01 18:13:50 UTC",
+        "expires_at": "2027-01-01 19:10:11 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -6887,7 +6887,7 @@
         "has_secret": true,
         "has_token": true,
         "token_status": "valid",
-        "expires_at": "2027-01-01 18:13:55 UTC",
+        "expires_at": "2027-01-01 19:10:39 UTC",
         "is_valid": true,
         "message": "Valid (Refresh Token present)",
         "has_refresh_token": true,
@@ -7155,7 +7155,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2027-01-01 18:09:22 UTC",
+    "timestamp": "2027-01-01 18:14:40 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
@@ -7370,7 +7370,7 @@
         "uploads_yesterday": 0,
         "missed_posting": true,
         "error_detail": "Channel is currently set to IDLE (Paused).",
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "auto_heal_log": null,
         "user_action_needed": false,
         "action_title": null,
         "action_description": null,
@@ -7425,8 +7425,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: DreamyDings",
         "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
@@ -7509,8 +7509,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
@@ -7679,8 +7679,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: DreamyDings",
         "action_description": "Google Drive folder is empty (0 unposted videos remaining). Daily automated uploads are stopped.",
@@ -7763,8 +7763,8 @@
         "uploads_today": 0,
         "uploads_yesterday": 0,
         "missed_posting": true,
-        "error_detail": null,
-        "auto_heal_log": "Automatically refreshed expired OAuth token and synced to GitHub.",
+        "error_detail": "No uploads recorded in the last 48 hours. Scheduled upload pending next slot.",
+        "auto_heal_log": null,
         "user_action_needed": true,
         "action_title": "Content Depleted: Five Second What If",
         "action_description": "Local queue folder (content/channel_24) is empty (0 unposted videos left). Add more video files.",
