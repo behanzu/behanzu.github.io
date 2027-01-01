@@ -1,23 +1,23 @@
 {
   "summary": {
-    "timestamp_utc": "2027-01-01 17:27:39 UTC",
+    "timestamp_utc": "2027-01-01 17:43:30 UTC",
     "total_channels": 13,
     "active_channels": 4,
     "disabled_channels": 8,
     "idle_channels": 8,
-    "today_completed_channels": 0,
+    "today_completed_channels": 1,
     "token_warnings": 0,
     "error_channels": 1,
     "health_rate_percent": 75.0,
-    "total_uploaded_videos": 1089,
-    "total_views_tracked": 211633112,
+    "total_uploaded_videos": 1090,
+    "total_views_tracked": 211633117,
     "total_subscribers": 98949,
     "total_pending_retries": 1,
     "underperforming_channels": 3,
     "content_depleted_channels": 0,
     "content_low_channels": 0,
     "content_alerts_count": 0,
-    "gh_pages_synced_at": "2027-01-01 17:30:21 UTC"
+    "gh_pages_synced_at": "2027-01-01 17:45:25 UTC"
   },
   "channels": [
     {
@@ -3588,7 +3588,7 @@
       "youtube_handle": "@curiotomy",
       "youtube_channel_url": "https://www.youtube.com/@curiotomy",
       "subscribers_count": 3310,
-      "published_videos_count": 91,
+      "published_videos_count": 92,
       "live_youtube_views": 1254579,
       "owner_email": "behanzu@gmail.com",
       "channel_created_at": "Sep 11, 2026",
@@ -3599,14 +3599,13 @@
         "gdrive_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "folder_title": "Curiotomy",
         "total_in_drive": 73,
-        "posted_count": 59,
-        "remaining_unposted": 14,
+        "posted_count": 60,
+        "remaining_unposted": 13,
         "videos_per_day": 1,
-        "days_buffer": 14.0,
+        "days_buffer": 13.0,
         "stock_status": "healthy",
-        "stock_label": "HEALTHY (14 videos ready)",
+        "stock_label": "HEALTHY (13 videos ready)",
         "unposted_videos": [
-          "How Wood Frogs Freeze Solid",
           "Why Do You Blush When Embarrassed",
           "Why Do You Get Butterflies In Your Stomach",
           "Why Do You Get Goosebumps",
@@ -3626,9 +3625,9 @@
         "source_type": "gdrive",
         "source_url": "https://drive.google.com/drive/folders/1Z80VWahTafQMiDU1S86M6z5mLnvo_CT3",
         "stock_status": "healthy",
-        "remaining_unposted": 14,
+        "remaining_unposted": 13,
         "total_available": 73,
-        "days_buffer": 14.0,
+        "days_buffer": 13.0,
         "alert_message": null
       },
       "is_monetized": false,
@@ -3653,15 +3652,15 @@
         "has_refresh_token": true,
         "is_expired": false
       },
-      "slot1_today": "not_run",
+      "slot1_today": "success",
       "slot2_today": "not_run",
-      "total_uploaded": 97,
+      "total_uploaded": 98,
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 1254579,
-      "last_run_date": "2026-12-31 16:57:03",
+      "last_run_date": "2027-01-01 17:25:29",
       "last_run_status": "success",
-      "last_run_message": "Uploaded YouTube ID: PWRfoGKl9WU",
+      "last_run_message": "Uploaded YouTube ID: CsqYjF62YhQ",
       "daily_sheet_10_days": [
         {
           "date": "2026-12-23",
@@ -3738,9 +3737,9 @@
         {
           "date": "2027-01-01",
           "short_date": "Jan 01",
-          "slot1": "not_run",
+          "slot1": "success",
           "slot2": "not_run",
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
@@ -3798,11 +3797,21 @@
           "short_date": "Jan 01",
           "day_name": "Fri",
           "is_today": true,
-          "uploads_count": 0,
+          "uploads_count": 1,
           "views_gained": 0
         }
       ],
       "recent_videos": [
+        {
+          "tiktok_id": "1Lx0x_uc9CGR-XAei60luhO6WU9QISG9u",
+          "youtube_id": "CsqYjF62YhQ",
+          "status": "uploaded",
+          "upload_date": "2027-01-01",
+          "view_count": 0,
+          "title": "How Wood Frogs Freeze Solid #Shorts #Science #Facts",
+          "created_at": "2027-01-01 17:25:29",
+          "rowid": 98
+        },
         {
           "tiktok_id": "1nPBz8nO1DL1oireF2IaRpG6k9RwPfp-1",
           "youtube_id": "PWRfoGKl9WU",
@@ -4292,16 +4301,6 @@
           "title": "How Tree Grafting Works Multicitrus #Shorts #Science #Facts",
           "created_at": "2026-10-24 12:12:43",
           "rowid": 49
-        },
-        {
-          "tiktok_id": "broadcast_newbron_1792738409_channel_14",
-          "youtube_id": "megGFIGotnM",
-          "status": "uploaded",
-          "upload_date": "2026-10-23",
-          "view_count": 9161,
-          "title": "Newbron baby🥰🥰 #baby",
-          "created_at": "2026-10-23 06:53:29",
-          "rowid": 48
         }
       ],
       "pending_retry_items": [],
@@ -4310,7 +4309,7 @@
       "underperforming_reasons": [],
       "has_db": true,
       "linked_date": "Sep 17, 2026",
-      "overall_status": "active"
+      "overall_status": "completed_today"
     },
     {
       "channel_id": "channel_15",
@@ -5085,12 +5084,12 @@
         "is_expired": true
       },
       "slot1_today": "failed",
-      "slot2_today": "not_run",
+      "slot2_today": "failed",
       "total_uploaded": 81,
       "total_failed": 0,
       "total_pending_retry": 1,
       "total_views": 56185890,
-      "last_run_date": "2027-01-01 08:08:48",
+      "last_run_date": "2027-01-01 17:27:44",
       "last_run_status": "failed",
       "last_run_message": "YouTube upload failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "daily_sheet_10_days": [
@@ -5170,7 +5169,7 @@
           "date": "2027-01-01",
           "short_date": "Jan 01",
           "slot1": "failed",
-          "slot2": "not_run",
+          "slot2": "failed",
           "uploads_count": 0,
           "views_gained": 0
         }
@@ -5820,8 +5819,8 @@
       "total_uploaded": 16,
       "total_failed": 0,
       "total_pending_retry": 0,
-      "total_views": 289493,
-      "last_run_date": "2027-01-01 08:08:52",
+      "total_views": 289498,
+      "last_run_date": "2027-01-01 17:27:46",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_21.",
       "daily_sheet_10_days": [
@@ -6070,7 +6069,7 @@
           "youtube_id": "0FlulwwDjo4",
           "status": "uploaded",
           "upload_date": "2026-11-14",
-          "view_count": 10927,
+          "view_count": 10932,
           "title": "Don't Press the Red Doorbell 😨🔴",
           "created_at": "2026-11-14 05:21:24",
           "rowid": 6
@@ -6199,7 +6198,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 11,
-      "last_run_date": "2027-01-01 08:09:20",
+      "last_run_date": "2027-01-01 17:28:15",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_22.",
       "daily_sheet_10_days": [
@@ -6590,7 +6589,7 @@
       "total_failed": 1,
       "total_pending_retry": 0,
       "total_views": 0,
-      "last_run_date": "2027-01-01 08:09:39",
+      "last_run_date": "2027-01-01 17:28:36",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_23.",
       "daily_sheet_10_days": [
@@ -6900,7 +6899,7 @@
       "total_failed": 0,
       "total_pending_retry": 0,
       "total_views": 757077,
-      "last_run_date": "2027-01-01 08:09:46",
+      "last_run_date": "2027-01-01 17:28:43",
       "last_run_status": "no_content",
       "last_run_message": "No unposted videos found for channel source channel_24.",
       "daily_sheet_10_days": [
@@ -7156,7 +7155,7 @@
     }
   ],
   "diagnostics": {
-    "timestamp": "2027-01-01 17:27:39 UTC",
+    "timestamp": "2027-01-01 17:43:31 UTC",
     "total_channels": 13,
     "healthy_count": 2,
     "auto_healed_count": 0,
